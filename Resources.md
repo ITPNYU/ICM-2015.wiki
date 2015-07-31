@@ -4,12 +4,9 @@
 * [p5.js on GitHub](https://github.com/lmccart/p5.js)
 * [p5.js CDN](http://cdnjs.com/libraries/p5.js)
 * [Getting Started with p5.js](http://www.amazon.com/Make-Interactive-Graphics-JavaScript-Processing/dp/1457186772) - O'Reilly book
-* [Intro to visual programming with p5.js](https://www.kadenze.com/courses/introduction-to-programming-for-the-visual-arts-with-p5-js) - online video tutorials (free with signup)
+* [Intro to Visual Programming with p5.js](https://www.kadenze.com/courses/introduction-to-programming-for-the-visual-arts-with-p5-js) - online video tutorials (free with signup)
 
-###Servi.js
-* [servi.js documentation](https://github.com/antiboredom/servi.js/wiki)
-
-###JS Learning / Intro
+##JS Learning / Intro
 * [CodeAcademy: JavaScript](http://www.codecademy.com/tracks/javascript)
 * [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
 * [JavaScript the right way](http://www.jstherightway.org/)
@@ -23,12 +20,12 @@
 * [HTML & CSS book](http://www.htmlandcssbook.com/)
 * [JavaScript book](http://www.javascriptbook.com/)
 
-###General
+##General
 * http://www.nyu.edu/lynda - lots of great tutorials here. Log in with your normal nyu net-id/password for full access.
 * [CodeAcademy](http://www.codecademy.com/)
 * [Flat Iron School](http://prework.flatironschool.com/web-development/)
 
-###Tools
+##Tools
 * [Github student developer pack](https://education.github.com/pack) - includes Digital Ocean $100 credit and more!
 * [Basic unix commands](http://www.webmonkey.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - We'll be using the command line regularly in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`. 
 * Checking code: [JSLint](http://www.jslint.com/) / [JSHint](http://www.jshint.com)
