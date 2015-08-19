@@ -7,8 +7,8 @@
 * [[Homework-Dano-Wednesdasy]]
 * [[Homework-Shiffman-Wednesday]]
 * [[Homework-Shawn-Wednesday]]
-* [[Homework-Dano-Thursday]]
-* [[Homework-Lauren-Thursday]]
+* [[Homework-Lauren-Thursday-1]] (12:10 class)
+* [[Homework-Lauren-Thursday-2]] (3:20 class)
 
 ### Final Project Samples: 
 * [[Final-Project-Samples]]
