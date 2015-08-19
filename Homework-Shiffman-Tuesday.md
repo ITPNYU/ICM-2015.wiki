@@ -1,0 +1,31 @@
+### Guidelines
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
+1. Do your assignment.
+2. Contribute a question.
+3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video.
+4. Post your sketch online. (Later in the semester, some things you make might not run in the browser, but everything will to start!)
+4. Place a **copy** of your p5.js project folder in our class' shared dropbox folder. (Look for it in email.)
+
+## Week 1
+* SET UP:
+   - [Download the p5.js editor](http://p5js.org/download/#editor)
+   - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
+   - Sign up for our [ICM Section's Google Group](link-to-come)
+   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+   - Accept invite to share Dropbox folder.
+
+* DO: 
+   - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
+
+* READ AND WATCH:
+   - video links coming soon
+
+* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+* question
+
+### Add Your Homework
+* Daniel Shiffman -- [documentation](), [sketch]() -- any other comments
+
