@@ -37,6 +37,7 @@
 ## Motion Graphics
 * [Robert Hodgin](http://flight404.com/)
 * [Big Screens: Beluga](https://vimeo.com/44995692)
+* Kenichi Yoneda, [Painting with Watercolours](http://www.creativeapplications.net/openframeworks/painting-with-watercolours-using-openframeworks-fbo-kenichi-yoneda-kynd/)
 
 ## Projection
 * [Jennifer Steinkamp](http://jsteinkamp.com/)
