@@ -4,7 +4,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Do your assignment.
 2. Contribute a question.
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video.  Put the URL to your post below.
-4. Post your sketch online. (Later in the semester, some things you make might not run in the browser, but everything will to start!)
+4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA). (Look for it in email.)
 
 ## Week 1
@@ -27,4 +27,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 ### Add Your Homework
-* Daniel Shiffman -- [documentation](), [sketch]() -- any other comments
+* Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/week1/sketch) -- any other comments
