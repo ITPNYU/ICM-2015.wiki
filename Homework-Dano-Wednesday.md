@@ -5,7 +5,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video.
 4. Post your sketch online. (Later in the semester, some things you make might not run in the browser, but everything will to start!)
-4. Place a **copy** of your p5.js project folder in our class' shared dropbox folder. (Look for it in email.)
+4. Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA). (Look for it in email.)
 
 ## Week 1
 * SET UP:
@@ -13,7 +13,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
    - Sign up for our [ICM Section's Google Group](link-to-come)
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
-   - Accept invite to share Dropbox folder.
+  
 
 * DO: 
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
