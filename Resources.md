@@ -41,3 +41,7 @@
 * Browser debugging: Chrome Developer Tools ([tutorial](https://developer.chrome.com/extensions/tut_debugging)) / Firebug ([tutorial](http://www.developerfusion.com/article/139949/debugging-javascript-with-firebug/))
 * Mobile debugging [jsconsole.com](http://jsconsole.com)
 * Sharing code snippets (useful for asking questions on the email list): [gist.github.com](http://gist.github.com)
+
+### Debugging
+* [A Brief Intro to Debugging](http://vimeo.com/channels/debugging) Video Series
+* [p5.js debugging tutorial]()
