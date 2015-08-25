@@ -8,7 +8,7 @@
 ### Homework documentation
 * [[Homework-Roopa-Tuesday]]
 * [[Homework-Shiffman-Tuesday]]
-* [[Homework-Dano-Wednesdasy]]
+* [[Homework-Dano-Wednesday]]
 * [[Homework-Shiffman-Wednesday]]
 * [[Homework-Shawn-Wednesday]]
 * [[Homework-Lauren-Thursday-1]] (12:10 class)
