@@ -1,5 +1,6 @@
 ### Tutorials
-* [[Resources]]
+* [[Additional Resources]]
+* [Uploading your sketch](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
 
 ### Interesting projects: 
 * [[Projects]]
