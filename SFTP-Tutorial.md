@@ -11,7 +11,7 @@ Once you have CyberDuck, follow these steps:
 
 1. Select "Open Connection".
 2. Change protocol to "SFTP".
-   - Server: You'll need to get this from your host.  For me, it's `caroline.dreamhost.com` b/c I have a dreamhost account.
+   - Server: You'll need to get this from your host.  For this example scenario, it's `caroline.dreamhost.com` b/c I have a dreamhost account.  You probably too but it might be `somethingelse.dreamhost.com`.
    - Username: your username
    - Password: your password
 
@@ -20,9 +20,9 @@ Once you have CyberDuck, follow these steps:
 3. Click "connect".
 4. If you get a message saying "unknown fingerprint" click "allow" (and select "always").
 5. Once connected follow these steps
-   - Find the folder where you put files to be viewed on the web.  For a dreamhost account, it'll be a folder with your domain (like "mydomainthing.com")
-   - Drag the files for your homework into a folder you make. Like "week1".
+   - Find the folder where you put files to be viewed on the web.  For a dreamhost account, it'll be a folder with your domain (like "yourdomain.com")
+   - Drag your sketch folder to the directory.  Perhaps your sketch folder is named "assignment1".
 
 ![homeworkcomplete](images/finishedsftp.png)
 
-You can then go to the URL: http://mydomainthing.com/week1/ to view your homework.
+You can then go to the URL: http://mydomainthing.com/assignment1/ to view your homework.
