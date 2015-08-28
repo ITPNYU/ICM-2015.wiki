@@ -3,9 +3,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 1. Do your assignment.
 2. Contribute a question.
-3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video.
-4. Post your sketch online. (Later in the semester, some things you make might not run in the browser, but everything will to start!)
-4. Place a **copy** of your p5.js project folder in our class' shared dropbox folder. (Look for it in email.)
+3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+4. Post your sketch online.
 
 ## Week 1
 * SET UP:
