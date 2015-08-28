@@ -3,25 +3,26 @@ In order to complete your first assignment, you'll need to upload your files to 
 ### Here is a video tutorial about this: 
 * [https://vimeo.com/137501397](https://vimeo.com/137501397)
 
-### [Download Cyberduck](https://cyberduck.io)
+### Get some FTP software
+* [Download Cyberduck](https://cyberduck.io)
+
 
 Once you have CyberDuck, follow these steps:
 
 1. Select "Open Connection".
 2. Change protocol to "SFTP".
-   - Server: server address is `caroline.dreamhost.com`
-   - Username: your netid
-   - Password: your password I gave you in class (e-mail me if you forget)
+   - Server: You'll need to get this from your host.  For me, it's `caroline.dreamhost.com` b/c I have a dreamhost account.
+   - Username: your username
+   - Password: your password
 
 ![CyberDuck](images/cyberduckconfig.png)
 
 3. Click "connect".
 4. If you get a message saying "unknown fingerprint" click "allow" (and select "always").
 5. Once connected follow these steps
-   - Move into the folder "netid.imnyuad.com"
-   - Create a new folder FILE → NEW FOLDER (&#8679;&#8984;N), maybe call it "assignment1"
-   - Drag the files for your homework into "week1"
+   - Find the folder where you put files to be viewed on the web.  For a dreamhost account, it'll be a folder with your domain (like "mydomainthing.com")
+   - Drag the files for your homework into a folder you make. Like "week1".
 
 ![homeworkcomplete](images/finishedsftp.png)
 
-You can then go to the URL: http://yournetid.imnyuad.com/assignment1/ to view your homework.  Here is [an example](http://shiffman.imnyuad.com/assignment1/).
+You can then go to the URL: http://mydomainthing.com/week1/ to view your homework.
