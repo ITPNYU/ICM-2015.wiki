@@ -1,5 +1,7 @@
 In order to complete your first assignment, you'll need to upload your files to your web server.  You'll need an FTP or SFTP ((secure) file transfer protocol) client application (Cyberduck, Fetch, Fugu, WS-FTP). [NYU's ITS group](https://www.nyu.edu/its/software/) has serveral pieces of software available for download for free including various text editors and SFTP clients.  For this class, I would recommend using Cyberduck which you can get for free.
 
+[Here is a video tutorial about this](https://vimeo.com/137501397)
+
 ### [Download Cyberduck](https://cyberduck.io)
 
 Once you have CyberDuck, follow these steps:
