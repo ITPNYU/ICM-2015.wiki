@@ -12,13 +12,12 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
    - Sign up for our [ICM Section's Google Group](link-to-come)
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
-   - Accept invite to share Dropbox folder.
 
 * DO: 
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 
 * READ AND WATCH:
-   - video links coming soon
+   - [Uploading your sketch](https://vimeo.com/137501397)
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
