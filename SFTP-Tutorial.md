@@ -13,7 +13,7 @@ Once you have CyberDuck, follow these steps:
 
 1. Select "Open Connection".
 2. Change protocol to "SFTP".
-   - Server: You'll need to get this from your host.  For this example scenario, it's `caroline.dreamhost.com` b/c I have a dreamhost account.  You probably do too but it might be `somethingelse.dreamhost.com`, or it could be your domain name, `like mywebsite.com`.
+   - Server: You'll need to get this from your host.  For this example scenario, it's `caroline.dreamhost.com` b/c I have a dreamhost account.  You probably do too but it might be `somethingelse.dreamhost.com`, or it could be your domain name, like 'mywebsite.com`.
    - Username: your SFTP user's username
    - Password: your SFTP user's password
 
