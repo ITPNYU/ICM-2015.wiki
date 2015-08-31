@@ -3,6 +3,9 @@ In order to complete your first assignment, you'll need to upload your files to 
 ### Here is a video tutorial about this: 
 * [https://vimeo.com/137501397](https://vimeo.com/137501397)
 
+### Residents' Doc Day tutorial
+* [How to set up your SFTP user](https://docs.google.com/presentation/d/15VqOqqfz8fM-P6pQjvcALjNv81jYJIipmLvOd6Lb7Rs/present?slide=id.g37fba4b09_0203) (These instructions assume you're using Dreamhost, but if you're using another hosting option, it should be similar)
+
 ### Get some FTP software
 * [Download Cyberduck](https://cyberduck.io)
 
@@ -10,9 +13,9 @@ Once you have CyberDuck, follow these steps:
 
 1. Select "Open Connection".
 2. Change protocol to "SFTP".
-   - Server: You'll need to get this from your host.  For this example scenario, it's `caroline.dreamhost.com` b/c I have a dreamhost account.  You probably too but it might be `somethingelse.dreamhost.com`.
-   - Username: your username
-   - Password: your password
+   - Server: You'll need to get this from your host.  For this example scenario, it's `caroline.dreamhost.com` b/c I have a dreamhost account.  You probably do too but it might be `somethingelse.dreamhost.com`, or it could be your domain name, `like mywebsite.com`.
+   - Username: your SFTP user's username
+   - Password: your SFTP user's password
 
 ![CyberDuck](images/cyberduckconfig.png)
 
