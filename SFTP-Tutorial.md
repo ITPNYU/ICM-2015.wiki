@@ -21,9 +21,15 @@ Once you have CyberDuck, follow these steps:
 
 3. Click "connect".
 4. If you get a message saying "unknown fingerprint" click "allow" (and select "always").
-5. Once connected follow these steps
-   - Find the folder where you put files to be viewed on the web.  For a dreamhost account, it'll be a folder with your domain (like "yourdomain.com")
-   - Drag your sketch folder to the directory.  Perhaps your sketch folder is named "assignment1".
+
+### Find your sketch folder
+
+From the p5.js editor you can get to your sketch folder by selecting VIEW → SHOW SELECT FOLDER (also command-K).  Your sketch folder will contain `index.html`, `sketch.js`, a `libraries` directory (and eventually more things too).
+
+![Sketch Folder](images/sketchfolder.png)
+
+This is the folder that you need to drag into cyberduck. You'll need to put it in your "public" web folder.  For a dreamhost account, this is a directory named with your domain (like "yourdomain.com")
+
 
 ![homeworkcomplete](images/finishedsftp.png)
 
