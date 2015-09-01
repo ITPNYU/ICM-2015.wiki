@@ -10,7 +10,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
-   - Sign up for our [ICM Section's Google Group](link-to-come)
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
 
 * DO: 
