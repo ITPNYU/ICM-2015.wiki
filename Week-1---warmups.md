@@ -5,7 +5,8 @@ An exercise inspired by the [Conditional Design group](http://conditionaldesign.
 * [hatching](http://conditionaldesign.org/workshops/hatching/)
 * [convex city plan](http://conditionaldesign.org/workshops/convex-city-plan/)
 
-
+1. Break into partners. As a team, devise a set of instructions to create a drawing. Write out the instructions on paper provided.
+2. Switch instructions with another pair. You create a drawing based on their instructions, and they create a drawing based on yours.
 
 ## Hack the browser
 
