@@ -11,8 +11,7 @@
 * [[Homework-Dano-Wednesday]]
 * [[Homework-Shiffman-Wednesday]]
 * [[Homework-Shawn-Wednesday]]
-* [[Homework-Lauren-Thursday-1]] (12:10 class)
-* [[Homework-Lauren-Thursday-2]] (3:20 class)
+* [[Homework-Lauren]] (both sections)
 
 ### Final Project Samples: 
 * [[Final-Project-Samples]]
