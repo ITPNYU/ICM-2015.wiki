@@ -15,7 +15,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Create a portrait of your neighbor. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your canvas.
 
 3. READ AND WATCH:
-  * [Uploading your sketch](https://vimeo.com/137501397)
+  * [Uploading your sketch - video tutorial](https://vimeo.com/137501397)
+  * [Uploading your sketch - notes](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
 
 4. ASK QUESTIONS: Contribute at least 1 question below (name optional). 
 
