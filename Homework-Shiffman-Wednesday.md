@@ -10,7 +10,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
-   - Sign up for our [ICM Section's Google Group](link-to-come)
+   - Sign up for our [ICM Section's Announce List](https://groups.google.com/a/nyu.edu/forum/#!managemembers/icm-shiffman-2015-wednesday-group/) -- I only use this list to communicate class announcements with you (scheduling, etc.).  The main google group is for questions and discussion about the course content.
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
 
 * DO: 
