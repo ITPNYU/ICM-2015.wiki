@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 4. ASK QUESTIONS: Contribute at least 1 question below (name optional). 
 
-### Questions ([examples questions](Example-Questions))
+### Questions ([example questions](Example-Questions))
 * question
 
 ### Homework Links
