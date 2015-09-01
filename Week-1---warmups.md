@@ -7,6 +7,12 @@ An exercise inspired by the [Conditional Design group](http://conditionaldesign.
 
 ## Hack the browser
 
+1. Visit http://lauren-mccarthy.com/test/p5, you should see a p5 program running.
+2. Right click on the drawing and choose "Inspect Element".
+3. In the window that pops up, click on "Sources" in the gray bar at the top.
+4. Click on `sketch.js` in the menu on the left, you should see some code show up on the right.
+5. Try changing some of the numbers inside the parts where it says `ellipse()`, `rect()`, `background()`, and `fill()`. Press `command+s` or `ctrl+s` to save. Notice what happens in the browser window.
+
 
 ## Play around
 
