@@ -16,6 +16,8 @@ An exercise inspired by the [Conditional Design group](http://conditionaldesign.
 
 ## Play around
 
+In the last part we realized we could mess with the code in the browser, let's look at how we can create this code ourselves from scratch.
+
 1. Download the [p5.js editor](http://p5js.org/download/).
 2. Try adding some of the lines of code from the list below into the places where it says `setup()` and `draw()`. Press the play button to run your code.
 3. Can you figure out what each of the lines does? What is the difference between `setup()` and `draw()`?
