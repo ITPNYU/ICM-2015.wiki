@@ -1,4 +1,4 @@
-```javascript
+```
 ellipse(x, y, w, h);
 
 rect(x, y, w, h);
