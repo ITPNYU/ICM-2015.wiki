@@ -30,7 +30,6 @@ From the p5.js editor you can get to your sketch folder by selecting VIEW → SH
 
 This is the folder that you need to drag into cyberduck. You'll need to put it in your "public" web folder.  For a dreamhost account, this is a directory named with your domain (like "yourdomain.com")
 
-
 ![homeworkcomplete](images/finishedsftp.png)
 
-You can then go to the URL: http://mydomainthing.com/assignment1/ to view your homework.
+You can then go to the URL: http://mydomainthing.com/assignment1/ to view your homework.  Here is the result of the example depicted here: http://http://shiffman.imnyuad.com/example_01_05_zoog/.
