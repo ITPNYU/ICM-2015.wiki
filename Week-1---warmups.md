@@ -16,9 +16,13 @@ An exercise inspired by the [Conditional Design group](http://conditionaldesign.
 
 ## Play around
 
-
+1. Download the [p5.js editor](http://p5js.org/download/).
+2. Try adding some of the lines of code from the list below into the places where it says `setup()` and `draw()`. 
+3. Can you figure out what each of the lines does? What is the difference between `setup()` and `draw()`?
 
 ```
+createCanvas(w, h);
+
 ellipse(x, y, w, h);
 
 rect(x, y, w, h);
