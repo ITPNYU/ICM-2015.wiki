@@ -23,5 +23,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * question
 
-### Add Your Homework
+### Homework Links
+**Section 2 (12:10pm to 2:40pm)**
+* Lauren McCarthy -- [documentation](http://), [sketch](http://) - any other comments
+
+**Section 4 (3:20pm to 5:50pm)**
 * Lauren McCarthy -- [documentation](http://), [sketch](http://) - any other comments
