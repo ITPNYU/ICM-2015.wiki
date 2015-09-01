@@ -1,3 +1,12 @@
+## Code as instructions for drawing
+
+
+
+## Hack the browser
+
+
+## Play around
+
 ```
 ellipse(x, y, w, h);
 
