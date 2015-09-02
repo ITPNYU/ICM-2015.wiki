@@ -1,9 +1,9 @@
-## Processing / p5.js
+### Processing / p5.js
 * [Processing Exhibition](http://processing.org/exhibition/)
 * [p5.js Gallery](http://p5js.org/gallery/)
 * [p5art.tumblr.com](http://p5art.tumblr.com/)
 
-## Generative
+### Generative
 * Martin Fuchs and Peter Bichsel, [Written Images](http://writtenimages.net/)
 * [Marius Watz](http://mariuswatz.com/category/works/)
 * [Camille Utterback](http://camilleutterback.com/) (ITP alum)
@@ -11,7 +11,7 @@
 * [Casey Reas](http://reas.com)
 * [Matthias Dörfelt](http://www.mokafolio.de/) - see [Weird Faces](http://www.mokafolio.de/works/Weird-Faces) and [Regurgitating](http://www.mokafolio.de/works/Regurgitating)
 
-## Visualization
+### Visualization
 * [Nicholas Felton](http://feltron.com/)
 * [Wind Map](http://hint.fm/wind/)
 * [Fathom Information Design](http://fathom.info/)
@@ -20,49 +20,84 @@
 * [Nuage Vert](http://hehe.org2.free.fr/?language=en), Hehe
 * [Dear Data](http://www.dear-data.com/), Georgia Luipi and Stephanie Posavec
 
-## Crowdsourcing
+### Crowdsourcing
 * [Bicycle Built for 2000](http://www.bicyclebuiltfortwothousand.com/) and [Sheep Market](http://www.thesheepmarket.com/), Aaron Koblin
 * [Fleshmap](http://www.fleshmap.com/), Fernanda Viégas and Martin Wattenberg
 * [Picture the Sky Berlin – August 16 at 11:59](http://www.nephologies.com/PictureSky/), Karolina Sobecka
 
-## Installations
+### Installations
 * [Oasis](http://everyware.kr/portfolio/contents/09_oasis/) by Yunsil Heo, Hyunwoo Bang
 * [Mud Tub](http://tomgerhardt.com/mudtub/)
 * [Scrollables by Filippo Vanucci](http://www.filippovanucci.com/work/scrollables/) (ITP alum)
 * [Key fleas](http://www.creativeapplications.net/processing/keyfleas-interactive-augmented-projection-by-miles-peyton/), Miles Peyton
 * [Color the Temple](https://www.youtube.com/watch?v=coef0Mk_xCU&feature=youtu.be)
 
-## Fabrication
+### Fabrication
  * [Nervous System](http://n-e-r-v-o-u-s.com/)
  * [Filament Sculptures](http://www.liaworks.com/theprojects/filament-sculptures/)
  * [Mary Huang Continuum](http://www.rhymeandreasoncreative.com/portfolio/index.php?project=continuum)
  * [Neri Oxman](http://www.creativeapplications.net/objects/wanderers-digitally-grown-3d-printed-wearables-that-could-embed-living-matter/)
 
-## Motion Graphics
+### Motion Graphics
 * [Robert Hodgin](http://flight404.com/)
 * [Big Screens: Beluga](https://vimeo.com/44995692)
 * [Painting with Watercolours](http://www.creativeapplications.net/openframeworks/painting-with-watercolours-using-openframeworks-fbo-kenichi-yoneda-kynd/), Kenichi Yoneda
 
-## Projection
+### Projection
 * [Jennifer Steinkamp](http://jsteinkamp.com/)
 * [Joanie Lemercier](http://joanielemercier.com/projects/)
 
-## Other(?)
+### Other(?)
 * [Kinograph](http://mepler.com/Kinograph) by Matt Epler
 
-## Performance
+### Performance
 * [Superposition](http://www.creativeapplications.net/events/superposition-5-84-quintillion-facets-of-the-digital-sublime/), Ryoji Ikeda
 
-## Intervention
+### Intervention
 * [F.A.T. Lab](http://fffff.at/about/)
 * [Face2Facebook](http://www.face-to-facebook.net/index.php), Paolo Cirio, Alessandro Ludivico
 * [Graffiti Research Lab](http://www.graffitiresearchlab.com)
 * [Newstweak](http://www.newstweak.org), Julian Oliver
 
-## Text / Typography
+### Text / Typography
 * [Sosolimited](http://sosolimited.com/reconstitution/)
 * [Office for Creative Research], [And That's the Way It Is](https://vimeo.com/51650488), [Shakespeare Machine](https://vimeo.com/55963191)
 
-## Computer Vision
+### Computer Vision
 * [Augmented Hand Series](http://www.flong.com/projects/augmented-hand-series/), Golan Levin, Kyle McDonald, Chris Sugrue
 * [Face Substitution](https://vimeo.com/29348533), Kyle McDonald, Arturo Castro
+
+### Hypertext / early net.art
+* Some inspiration on [Rhizome](http://rhizome.org/artbase/collections/2/) and [Dia](http://www.diaart.org/artist_web_projects). 
+* [MTAA Simple Net Art Diagram](http://www.mteww.com/images/netartdiagram.gif) - [context] (http://www.mtaa.net/mtaaRR/off-line_art/snad.html) "Art made online exists solely if realized by both author and viewer, since an experience of the work is possible only once, or if, it is accessed. Until then, its location remains undefined and unmapped, without any physical manifestation." (Tribe/Jana, 2006)
+* [Mouchette](http://www.mouchette.org/)
+* Olia Lialina, [My Boyfriend Came Back From The War](http://www.teleportacia.org/war/)
+* Olia Lialina, [Summer](http://jonaslund.biz/olia/summer/)
+* http://wwwwwwwww.jodi.org
+* Young-Hae Chang Heavy Industries, [BUST DOWN THE DOOR AGAIN!](http://yhchang.com/GATES_OF_HELL.html)
+* Zoe Quinn, [Depression Quest](http://www.depressionquest.com) (fyi some background on [#gamergate](http://deadspin.com/the-future-of-the-culture-wars-is-here-and-its-gamerga-1646145844), which this game was the initial flashpoint for)
+
+### More recent net art
+* Eva + Franco Mattes - http://0100101110101101.org/
+* [Image Atlas] (http://www.imageatlas.org/) by Aaron Swartz and Taryn Simon
+* [I'm Google] (http://dinakelberman.tumblr.com/) by Dina Kelberman
+* [We see in every direction] (http://ineverydirection.net/) by Jonas Lund
+* [Clement Valla](http://clementvalla.com/)
+* [Harm Van Den Dorpel] (http://harmvandendorpel.com/#websites), in particular [Ethereal Self] (http://etherealself.com/)
+* [Directions to Last Visitor](http://directionstolastvisitor.com/), Charles Broskowski 
+* [David Horvitz](http://davidhorvitz.com/)
+* [Ann Hirsch] (http://therealannhirsch.com/)
+* [Claudia Maté] (http://claudiamate.com/)
+* [Bunny Rogers] (http://meryn.ru/)
+* [Beck Interactive 360 music show] (www.hello-again.com/beck360/main/beck360.html)
+
+### GIFs, animations, glitch, video
+* [Rollin Leonard](http://rollinleonard.com/)
+* [Lorna Mills](http://www.digitalmediatree.com/sallymckay/LornaMillsImageDump/)
+* [Jeremiah Johnson](http://www.datacorruption.org/)
+* Rafaël Rozendaal http://www.newrafael.com/websites
+* [Petra Cortright](http://www.petracortright.com/)
+
+### Early artists working with computers
+* [VICE: The Computer-Generated Acid Trips of the '60s and '70s](http://motherboard.vice.com/blog/the-early-years-of-computer-generated-acid-trips)
+* 
