@@ -32,4 +32,4 @@ This is the folder that you need to drag into cyberduck. You'll need to put it i
 
 ![homeworkcomplete](images/finishedsftp.png)
 
-You can then go to the URL: http://mydomainthing.com/assignment1/ to view your homework.  Here is the result of the example depicted here: http://http://shiffman.imnyuad.com/example_01_05_zoog/.
+You can then go to the URL: http://mydomainthing.com/assignment1/ to view your homework.  Here is the result of the example depicted here: http://shiffman.imnyuad.com/example_01_05_zoog/.
