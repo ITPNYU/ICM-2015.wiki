@@ -17,17 +17,19 @@
 * [Fathom Information Design](http://fathom.info/)
 * [Jer Thorp](http://blog.blprnt.com/)
 * [Zoe Fraade-Blanar's "Current" visualization](http://www.binaryspark.com/current/) (ITP alum)
-* Hehe, [Nuage Vert](http://hehe.org2.free.fr/?language=en)
+* [Nuage Vert](http://hehe.org2.free.fr/?language=en), Hehe
+* [Dear Data](http://www.dear-data.com/), Georgia Luipi and Stephanie Posavec
 
 ## Crowdsourcing
-* Aaron Koblin, [Bicycle Built for 2000](http://www.bicyclebuiltfortwothousand.com/) and [Sheep Market](http://www.thesheepmarket.com/)
-* Fernanda Viégas and Martin Wattenberg, [Fleshmap](http://www.fleshmap.com/)
+* [Bicycle Built for 2000](http://www.bicyclebuiltfortwothousand.com/) and [Sheep Market](http://www.thesheepmarket.com/), Aaron Koblin
+* [Fleshmap](http://www.fleshmap.com/), Fernanda Viégas and Martin Wattenberg
+* [Picture the Sky Berlin – August 16 at 11:59](http://www.creativeapplications.net/events/picture-the-sky-berlin-august-16-at-1159/), Karolina Sobecka
 
 ## Installations
 * [Oasis](http://everyware.kr/portfolio/contents/09_oasis/) by Yunsil Heo, Hyunwoo Bang
 * [Mud Tub](http://tomgerhardt.com/mudtub/)
 * [Scrollables by Filippo Vanucci](http://www.filippovanucci.com/work/scrollables/) (ITP alum)
-* [Key fleas](http://www.creativeapplications.net/processing/keyfleas-interactive-augmented-projection-by-miles-peyton/)
+* [Key fleas](http://www.creativeapplications.net/processing/keyfleas-interactive-augmented-projection-by-miles-peyton/), Miles Peyton
 * [Color the Temple](https://www.youtube.com/watch?v=coef0Mk_xCU&feature=youtu.be)
 
 ## Fabrication
@@ -51,10 +53,13 @@
 
 ## Intervention
 * [F.A.T. Lab](http://fffff.at/about/)
-* Paolo Cirio, Alessandro Ludivico, [Face2Facebook](http://www.face-to-facebook.net/index.php)
+* [Face2Facebook](http://www.face-to-facebook.net/index.php), Paolo Cirio, Alessandro Ludivico
 * [Graffiti Research Lab](http://www.graffitiresearchlab.com)
-* Julian Oliver, [Newstweak](http://www.newstweak.org)
+* [Newstweak](http://www.newstweak.org), Julian Oliver
 
 ## Text / Typography
 * [Sosolimited](http://sosolimited.com/reconstitution/)
 * [Office for Creative Research], [And That's the Way It Is](https://vimeo.com/51650488), [Shakespeare Machine](https://vimeo.com/55963191)
+
+## Computer Vision
+* [Augmented Hand Series](http://www.flong.com/projects/augmented-hand-series/), Golan Levin, Kyle McDonald, Chris Sugrue
