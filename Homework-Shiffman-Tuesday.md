@@ -18,6 +18,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * READ AND WATCH:
    - [Uploading your sketch](https://vimeo.com/137501397)
+   - [Uploading your sketch - notes](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
