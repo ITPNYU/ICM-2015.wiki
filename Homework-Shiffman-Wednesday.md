@@ -27,4 +27,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
+* Your name [myblog](http://myblog.com), [sketch](http://asdfasdfasdffsad.com)
 
