@@ -27,6 +27,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * question
+Why does it not work if I say circle?
 
 ### Add Your Homework
-* Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/zoog) -- any other comments
+* Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/zoog) -- any other 
+* Jesse-- [I tried](http://itp.nyu.edu/dano/), [it tried ftp](http://itp.nyu.edu/dano/zoog) -- any other comments
