@@ -10,15 +10,15 @@ A big part of learning at ITP is learning from each other. So share your work an
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
-   - Sign up for our [ICM Section's Announce List](https://groups.google.com/a/nyu.edu/forum/#!managemembers/icm-shiffman-2015-wednesday-group/) -- I only use this list to communicate class announcements with you (scheduling, etc.).  The main google group is for questions and discussion about the course content.
+   - Sign up for our [ICM Section's Google Group](link-to-come)
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
 
 * DO: 
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use createCanvas() to specify the dimensions of your window.
-   - Add a link to something that has inspired you to the [Projects](https://github.com/ITPNYU/ICM-2015/wiki/Projects) wiki.
 
 * READ AND WATCH:
    - [Uploading your sketch](https://vimeo.com/137501397)
+   - [Uploading your sketch - notes](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
@@ -26,4 +26,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 ### Add Your Homework
-* Daniel Shiffman -- [documentation](), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/) -- any other comments
+* Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
+
