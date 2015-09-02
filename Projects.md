@@ -23,7 +23,7 @@
 ## Crowdsourcing
 * [Bicycle Built for 2000](http://www.bicyclebuiltfortwothousand.com/) and [Sheep Market](http://www.thesheepmarket.com/), Aaron Koblin
 * [Fleshmap](http://www.fleshmap.com/), Fernanda Viégas and Martin Wattenberg
-* [Picture the Sky Berlin – August 16 at 11:59](http://www.creativeapplications.net/events/picture-the-sky-berlin-august-16-at-1159/), Karolina Sobecka
+* [Picture the Sky Berlin – August 16 at 11:59](http://www.nephologies.com/PictureSky/), Karolina Sobecka
 
 ## Installations
 * [Oasis](http://everyware.kr/portfolio/contents/09_oasis/) by Yunsil Heo, Hyunwoo Bang
@@ -36,20 +36,22 @@
  * [Nervous System](http://n-e-r-v-o-u-s.com/)
  * [Filament Sculptures](http://www.liaworks.com/theprojects/filament-sculptures/)
  * [Mary Huang Continuum](http://www.rhymeandreasoncreative.com/portfolio/index.php?project=continuum)
+ * [Neri Oxman](http://www.creativeapplications.net/objects/wanderers-digitally-grown-3d-printed-wearables-that-could-embed-living-matter/)
 
 ## Motion Graphics
 * [Robert Hodgin](http://flight404.com/)
 * [Big Screens: Beluga](https://vimeo.com/44995692)
-* Kenichi Yoneda, [Painting with Watercolours](http://www.creativeapplications.net/openframeworks/painting-with-watercolours-using-openframeworks-fbo-kenichi-yoneda-kynd/)
+* [Painting with Watercolours](http://www.creativeapplications.net/openframeworks/painting-with-watercolours-using-openframeworks-fbo-kenichi-yoneda-kynd/), Kenichi Yoneda
 
 ## Projection
 * [Jennifer Steinkamp](http://jsteinkamp.com/)
-* [
+* [Joanie Lemercier](http://joanielemercier.com/projects/)
 
 ## Other(?)
 * [Kinograph](http://mepler.com/Kinograph) by Matt Epler
 
 ## Performance
+* [Superposition](http://www.creativeapplications.net/events/superposition-5-84-quintillion-facets-of-the-digital-sublime/), Ryoji Ikeda
 
 ## Intervention
 * [F.A.T. Lab](http://fffff.at/about/)
@@ -63,3 +65,4 @@
 
 ## Computer Vision
 * [Augmented Hand Series](http://www.flong.com/projects/augmented-hand-series/), Golan Levin, Kyle McDonald, Chris Sugrue
+* [Face Substitution](https://vimeo.com/29348533), Kyle McDonald, Arturo Castro
