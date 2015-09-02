@@ -24,5 +24,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 ### Add Your Homework
-* Shawn Van Every -- [documentation](), [sketch]() -- Something to say?
-* Daniel Shiffman -- [documentation](), [sketch]() -- any other comments
+* Shawn Van Every -- [documentation](http://www.walking-productions.com/notslop/), [sketch](http://www.walking-productions.com/drawing) -- Isn't it beautiful?
