@@ -43,6 +43,8 @@ strokeWeight(weight);
 
 background(r, g, b, a);
 
+print(s);
+
 random(max);
 
 second();
