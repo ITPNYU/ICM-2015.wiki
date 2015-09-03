@@ -29,7 +29,7 @@ ellipse(x, y, w, h);
 
 rect(x, y, w, h);
 
-line(x1, y2, x2, y2);
+line(x1, y1, x2, y2);
 
 triangle(x1, y1, x2, y2, x3, y3);
 
