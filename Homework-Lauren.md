@@ -34,11 +34,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 
 ## Week 2
-1. DO: 
-  * Create a sketch that includes (all of these):
-    * One element controlled by the mouse.
-    * One element that changes over time, independently of the mouse.
-    * One element that is different every time you run the sketch.
+1. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
 
 2. READ AND WATCH:
   * [Uploading your sketch - video tutorial](https://vimeo.com/137501397)
