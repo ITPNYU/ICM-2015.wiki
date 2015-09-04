@@ -31,9 +31,6 @@ KC Lathrop: If you are making a sketch with identical shapes, is there a way to 
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
-* Your name [myblog](http://myblog.com), [sketch](http://asdfasdfasdffsad.com)
-* Your name [myblog](http://myblog.com), [sketch](http://asdfasdfasdffsad.com)
-
-KC Lathrop -- [KC ITP](http://kclathrop.com), [monkey] (http://kclathrop.com/ICM/lathrop_week1/)
+* KC Lathrop -- [KC ITP](http://kclathrop.com), [monkey](http://kclathrop.com/ICM/lathrop_week1/)
 
 
