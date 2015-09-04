@@ -27,7 +27,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * question
 
+KC Lathrop: If you are making a sketch with identical shapes, is there a way to condense the code so you don't need to write the same code twice with one different argument?
+
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
 * Your name [myblog](http://myblog.com), [sketch](http://asdfasdfasdffsad.com)
+* Your name [myblog](http://myblog.com), [sketch](http://asdfasdfasdffsad.com)
+
+KC Lathrop -- [KC ITP](kclathrop.com), [monkey] (http://kclathrop.com/ICM/lathrop_week1/)
+
 
