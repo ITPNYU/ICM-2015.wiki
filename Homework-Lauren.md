@@ -18,8 +18,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. READ AND WATCH:
   * [Uploading your sketch - video tutorial](https://vimeo.com/137501397)
   * [Uploading your sketch - notes](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
-  * [Shiffman vid: Drawing](https://www.youtube.com/watch?v=D1ELEeIs0j8)
-  * [Shiffman vid: Color](https://www.youtube.com/watch?v=9mucjcrhFcM)
+  * [Optional supplementary reading/viewing](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-1).
 
 4. ASK QUESTIONS: Contribute at least 1 question below (name optional). 
 
