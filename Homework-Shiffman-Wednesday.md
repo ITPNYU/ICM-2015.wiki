@@ -16,9 +16,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 * DO: 
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use createCanvas() to specify the dimensions of your window.
 
-* READ AND WATCH:
+* READ / WATCH (if helpful):
    - [Uploading your sketch](https://vimeo.com/137501397)
    - [Uploading your sketch - notes](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
+   - [Drawing Shapes](https://vimeo.com/137979314)
+   - [Color Basics](https://vimeo.com/137979312)
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
