@@ -1,4 +1,4 @@
-### Guidelines
+## Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
 1. Do your assignment.
@@ -7,7 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online.
 5. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
 
-### Week 1
+## Week 1
 1. SET UP:
   * Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
   * Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 
 
-### Week 2
+## Week 2
 1. DO: 
   * Create a sketch that includes (all of these):
     * One element controlled by the mouse.
