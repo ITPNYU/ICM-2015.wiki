@@ -22,10 +22,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 4. ASK QUESTIONS: Contribute at least 1 question below (name optional). 
 
-### Questions ([example questions](Example-Questions))
+#### Questions ([example questions](Example-Questions))
 * question
 
-### Homework Links
+#### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 
@@ -47,10 +47,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 3. ASK QUESTIONS: Contribute at least 1 question below (name optional). 
 
-### Questions ([example questions](Example-Questions))
+#### Questions ([example questions](Example-Questions))
 * question
 
-### Homework Links
+#### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 
