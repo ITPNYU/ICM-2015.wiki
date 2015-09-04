@@ -34,6 +34,6 @@ KC Lathrop: If you are making a sketch with identical shapes, is there a way to 
 * Your name [myblog](http://myblog.com), [sketch](http://asdfasdfasdffsad.com)
 * Your name [myblog](http://myblog.com), [sketch](http://asdfasdfasdffsad.com)
 
-KC Lathrop -- [KC ITP](kclathrop.com), [monkey] (http://kclathrop.com/ICM/lathrop_week1/)
+KC Lathrop -- [KC ITP](http://kclathrop.com), [monkey] (http://kclathrop.com/ICM/lathrop_week1/)
 
 
