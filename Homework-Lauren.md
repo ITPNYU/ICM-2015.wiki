@@ -24,6 +24,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * question
+* When working with Arcs, is there a way (perhaps simple geometry, or Euclidean space?), to easily rotate the arc 90 degrees, or flip it 180 degrees? For example if I have an arc as
+
+' arc(390, 250, 90, 50, 0, PI);'
+
+Is there a way I can automate or calculate without having to use trial and error to flip the arc 180 degrees? Perhaps an understanding of how the canvas coordinates work? -dsb
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
