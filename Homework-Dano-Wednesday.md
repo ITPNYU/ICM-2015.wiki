@@ -32,3 +32,4 @@ Why does it not work if I say circle?
 ### Add Your Homework
 * Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/zoog) -- any other 
 * Jesse-- [I tried](http://itp.nyu.edu/dano/), [it tried ftp](http://itp.nyu.edu/dano/zoog) -- any other comments
+* Jordan -- [Here's](http://jordanfrand.com/jordanfrand_week1/) my finished project, and [here's](http://jordanfrand.com/2015/09/05/icm-week-1-drawing-in-p5/) the documentation
