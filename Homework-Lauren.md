@@ -37,7 +37,7 @@ Is there a way I can automate or calculate without having to use trial and error
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
-** Daniel Silber-Baker [documentation](http://danielsilber-baker.com/page6/), [sketch](http://danielsilber-baker.com/ICM1/)
+* Daniel Silber-Baker [documentation](http://danielsilber-baker.com/page6/), [sketch](http://danielsilber-baker.com/ICM1/)
 
 
 ## Week 2
