@@ -30,6 +30,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 Is there a way I can automate or calculate without having to use trial and error to flip the arc 180 degrees? Perhaps an understanding of how the canvas coordinates work? -dsb
 
+* How can I draw a triangle with rounded corners?  ---Yiting
+* How can I draw a ploygon(more than 4 edges) and fill it with color? When I use "line();" function to draw a ploygon, it only shows edges of the shape and I fail to fill it with color. ---Yiting
+
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
