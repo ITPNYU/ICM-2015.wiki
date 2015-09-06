@@ -32,11 +32,13 @@ Is there a way I can automate or calculate without having to use trial and error
 
 * How can I draw a triangle with rounded corners?  ---Yiting
 * How can I draw a ploygon(more than 4 edges) and fill it with color? When I use "line();" function to draw a ploygon, it only shows edges of the shape and I fail to fill it with color. ---Yiting
-
+* How to draw a quad with round corners? I mean why just rect can define the corner radius? --Melody
+* I tried to draw curve. But I don not understand the definition of the control point, neither the bezier. what the principle of draw a curve or a bezier? --Melody
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 * Yiting Liu - [documentation](http://www.yitingliu.com/icm/first-impression-of-p5-js/), [sketch](http://www.yitingliu.com/icm/week1_portrait) 
+* Yue(Melody) Hu - [documentation](http://anyemelody.com/2015/09/04/sketch-of-my-neighbor/), [sketch](http://anyemelody.com/ICM/firstWork/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
