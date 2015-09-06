@@ -33,10 +33,11 @@ Is there a way I can automate or calculate without having to use trial and error
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
-* Daniel Silber-Baker [documentation](http://danielsilber-baker.com/page6/), [sketch](http://danielsilber-baker.com/ICM1/)
+
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
+** Daniel Silber-Baker [documentation](http://danielsilber-baker.com/page6/), [sketch](http://danielsilber-baker.com/ICM1/)
 
 
 ## Week 2
