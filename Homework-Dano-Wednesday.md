@@ -29,8 +29,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 Why does it not work if I say circle?
 *At one point, P5 stopped generating any changes or new code I added to my project. What's the deal with that? I copied and pasted the code into a new project and it worked fine after that. - Jordan
+* Is there a better way to anticipate the bend of a curve? -- jason
 
 ### Add Your Homework
 * Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/zoog) -- any other 
 * Jesse-- [I tried](http://itp.nyu.edu/dano/), [it tried ftp](http://itp.nyu.edu/dano/zoog) -- any other comments
 * Jordan -- [Here's](http://jordanfrand.com/jordanfrand_week1/) my finished project, and [here's](http://jordanfrand.com/2015/09/05/icm-week-1-drawing-in-p5/) the documentation
+* Jason -- [JOB Self-Portrait](http://www.jasonbeck.info/ICM_Projects/JOBselfportrait9-3/) project for week 1, and [documentation](http://www.jasonbeck.info/2015/09/05/drawing-with-math/)
