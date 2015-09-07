@@ -2,10 +2,9 @@
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
 1. Do your assignment.
-2. Contribute a question.
-3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
-4. Post your sketch online.
-5. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
+2. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+3. Post your sketch online.
+4. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
 
 ## Week 1
 1. SET UP:
@@ -20,10 +19,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * [Uploading your sketch - notes](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
   * [Optional supplementary reading/viewing (week 1)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-1)
 
-4. ASK QUESTIONS: Contribute at least 1 question below (name optional). 
 
 #### Questions ([example questions](Example-Questions))
-* question
 * When working with Arcs, is there a way (perhaps simple geometry, or Euclidean space?), to easily rotate the arc 90 degrees, or flip it 180 degrees? For example if I have an arc as
 
 > ` arc(390, 250, 90, 50, 0, PI);`
@@ -57,8 +54,6 @@ Is there a way I can automate or calculate without having to use trial and error
 
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
-
-3. ASK QUESTIONS: Contribute at least 1 question below (name optional). 
 
 #### Questions ([example questions](Example-Questions))
 * question
