@@ -21,6 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Uploading your assignment: [Video](https://vimeo.com/channels/learningp5js/137501397)
    - Uploading your assignment: [Tutorial](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
    - [Videos 1.0-1.2 on the Learning p5.js Vimeo channel](https://vimeo.com/channels/learningp5js)
+   - [Optional reading & viewing for Week 1](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-1)
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
