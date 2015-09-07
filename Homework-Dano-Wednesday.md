@@ -32,6 +32,7 @@ Why does it not work if I say circle?
 *At one point, P5 stopped generating any changes or new code I added to my project. What's the deal with that? I copied and pasted the code into a new project and it worked fine after that. - Jordan
 * Is there a better way to anticipate the bend of a curve? -- jason
 * how can we set specific settings (color, coordinates, stroke weight etc) without having to repeat it for each shape? -- renata
+* Does anyone have a simple way of understanding drawing arcs? Specifically determining the radians start and stop parameters. -- Gustavo
 
 ### Add Your Homework
 * Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/zoog) -- any other 
