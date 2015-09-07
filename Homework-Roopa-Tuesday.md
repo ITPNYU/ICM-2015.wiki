@@ -18,7 +18,9 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window.
 
 * READ AND WATCH:
-   - video links coming soon
+   - Uploading your assignment: [Video](https://vimeo.com/channels/learningp5js/137501397)
+   - Uploading your assignment: [Tutorial](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
+   - [Videos 1.0-1.2 on the Learning p5.js Vimeo channel](https://vimeo.com/channels/learningp5js)
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
@@ -26,4 +28,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 ### Add Your Homework
-* Roopa Vasudevan -- [documentation](http://rouxpz.com), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
+* Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
