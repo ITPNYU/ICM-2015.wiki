@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mathura: The javascript calculations are sometimes very slow. Is there a way to write the code in a way to increase the speed?
 * CCannella: Is there a way for p5.js to prompt you to enter certain commands when you start typing?  
 * RutaK: Is there any way to have RGB palette on hand on p5.js?
-* DanaA: Why does the code work despite incorrect syntax - lacking an ';' at the end of each line?
+* DanaA: 1. Why does the code work despite incorrect syntax - lacking an ';' at the end of each line? 2. Why do the figures not have consistent starting points (ie. corner versus center)?
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
