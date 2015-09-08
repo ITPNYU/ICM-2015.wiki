@@ -23,6 +23,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [Uploading your sketch - notes](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
    - [Drawing Shapes](https://vimeo.com/137979314)
    - [Color Basics](https://vimeo.com/137979312)
+
+    Added
    - [Store Bought Variables](https://vimeo.com/channels/learningp5js/138327548)
    - [Home Made Variables](https://vimeo.com/channels/learningp5js/138331676)
 
