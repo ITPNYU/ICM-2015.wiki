@@ -67,4 +67,4 @@ Is there a way I can automate or calculate without having to use trial and error
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 
 **Section 4 (3:20pm to 5:50pm)**
-* Your Name - [documentation](http://), [sketch](http://) - any other comments
+* Jed Watson - [documentation](http://http://www.jeddwatson.com/category/icm/), [sketch](http://www.jeddwatson.com/Projects) - I am still problem solving some things on the sketch
