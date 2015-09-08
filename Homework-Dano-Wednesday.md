@@ -50,5 +50,5 @@ Is it internet speed? --Aaron
 * Marcela -- [Post on Blog](http://itp.marcelanowak.com/first-icm-classes/), + [documentation](http://itp.marcelanowak.com/ICM-2015/week_1_puppet/) and [Github files](https://github.com/marvela/ICM/tree/master/week_1_puppet)
 * Gustavo -- [Week 1 Sketch](http://www.bringyourownlasers.com/ICM/Week_1/)
 * Yan -- [week 1 documentation](http://www.yanzpro.com/?cat=3), [ftp sketch](http://www.yanzpro.com/Yan_week1/)
-* Aaron -- [documentation](http://www.aaronmontoyamoraga.com), [sketch](http://aaronmontoyamoraga.com/icm/week_01/index.html)
+* Aaron -- [documentation](http://www.aaronmontoyamoraga.com/index.php/2015/09/08/introduction-to-computational-media-week-01/), [sketch](http://aaronmontoyamoraga.com/icm/week_01/index.html)
 * Corbin -- [my blog post] (https://corbinordelforever.wordpress.com/2015/09/08/computational-media/), [Praise Ye, Worm God] (http://stevejr.net/thicktest/index.html)
