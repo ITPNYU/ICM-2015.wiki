@@ -36,4 +36,18 @@ Mathura: The javascript calculations are sometimes very slow. Is there a way to 
 * KC Lathrop -- [KC ITP](http://kclathrop.com), [monkey](http://kclathrop.com/ICM/lathrop_week1/)
 * Mathura MG -- [ITP Blog](http://mathuramg.com/itp/icm/2015/09/04/icm-1.html), [Lines](http://mathuramg.com/ICMWork/Class1/Final/index.html)
 
+## Week 2
+1. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+
+2. READ AND WATCH:
+  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Homework Links
+
 
