@@ -35,7 +35,7 @@ Why does it not work if I say circle?
 * Does anyone have a simple way of understanding drawing arcs? Specifically determining the radians start and stop parameters. -- Gustavo
 
 * Why shapes created by bezier cannot be colored if it is noStroked, but shapes created by quadraticVertex can be colored even though it is noStroked? --Yan
-* What is the difference between function setup() and function draw(), What do I put under function setup() and function draw()? If the element is static without interaction(for example, background image), is it necessary to put it under function draw()? --Yan
+* What is the difference between function setup() and function draw(), What do I put under them? If the element is static without interaction(for example, background image), is it necessary to put it under function draw()? --Yan
 * Is there a better way to draw organic shapes without so many parameters?(using math?)--Yan
 
 * What is the determinant of the minimum time of refresh of the drawing? Is it the server? Is it the browser?
