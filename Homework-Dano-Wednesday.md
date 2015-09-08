@@ -34,17 +34,24 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 Why does it not work if I say circle?
 *At one point, P5 stopped generating any changes or new code I added to my project. What's the deal with that? I copied and pasted the code into a new project and it worked fine after that. - Jordan
+
 * Is there a better way to anticipate the bend of a curve? -- jason
+
 * how can we set specific settings (color, coordinates, stroke weight etc) without having to repeat it for each shape? -- renata
+
 * Does anyone have a simple way of understanding drawing arcs? Specifically determining the radians start and stop parameters. -- Gustavo
 
 * Why shapes created by bezier cannot be colored if it is noStroked, but shapes created by quadraticVertex can be colored even though it is noStroked? --Yan
-* What is the difference between function setup() and function draw(), What do I put under them? If the element is static without interaction(for example, background image), is it necessary to put it under function draw()? --Yan
-* Is there a better way to draw organic shapes without so many parameters?(using math?)--Yan
 
-* What is the determinant of the minimum time of refresh of the drawing? Is it the server? Is it the browser?
-Is it internet speed? --Aaron
+* What is the difference between function setup() and function draw(), What do I put under them? If the element is static without interaction(for example, background image), is it necessary to put it under function draw()? --Yan
+
+* Is there a better way to draw organic shapes without so many parameters?(using math?)--Yan (+1 - Jess)
+
+* What is the determinant of the minimum time of refresh of the drawing? Is it the server? Is it the browser? Is it internet speed? --Aaron
+
 * What are the differences between some of the different coding environments we will use such as the p5.js text editor, sublime text, xcode. Is there something happening behind the scenes of each editor which makes one suited for specific applications? - Jesse D
+
+*How can I see the 
 
 ### Add Your Homework
 * Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/zoog) -- any other 
