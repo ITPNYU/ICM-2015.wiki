@@ -27,11 +27,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * KC Lathrop: If you are making a sketch with identical shapes, is there a way to condense the code so you don't need to write the same code twice with one different argument?
 * Mathura: The javascript calculations are sometimes very slow. Is there a way to write the code in a way to increase the speed?
+* CCannella: Is there a way for p5.js to prompt you to enter certain commands when you start typing?  
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
 * KC Lathrop -- [KC ITP](http://kclathrop.com), [monkey](http://kclathrop.com/ICM/lathrop_week1/)
 * Mathura MG -- [ITP Blog](http://mathuramg.com/itp/icm/2015/09/04/icm-1.html), [Lines](http://mathuramg.com/ICMWork/Class1/Final/index.html)
+* Cristina Cannella -- [CCannellaITP] (http://www.ccannella.com/2015/09/08/icm-week-1-drawing/), [owl] (http://ccannella.com/ICMweek1_owl/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
@@ -46,5 +48,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 #### Homework Links
-
 
