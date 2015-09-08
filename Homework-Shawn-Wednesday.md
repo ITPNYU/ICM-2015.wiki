@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
 ### Questions | [Examples](Example-Questions)
-* How do we use arc() ? I don't understand the start and stop angles. (i also do not entirely understand arcs! -rebecca)
+* How do we use arc() ? I don't understand the start and stop angles. (i also do not entirely understand arcs)
 *
 
 ### Add Your Homework
@@ -29,4 +29,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * EunJee Kim -- [documentation](http://eunjee-kim.com/2015/09/07/minion-sketch-with-p5/), [sketch](http://eunjee-kim.com/minion_joy/) -- I LOVE MINIONS!
 * Ian Gibson -- [documentation](http://www.iancgibson.com/2015/09/04/icm-week-1-hw/), [sketch](http://www.iancgibson.com/ICM_HW1/) -- Miss the weather most.
 * Kevin Stirnweis -- [documentation](http://www.itp.kevings.com/2015/09/08/2d-primitives-in-p5-js/), [sketch] (http://www.itp.kevings.com/week1icm/) -- A life goal is to somehow make it to space.
-* Rebecca (Marks) Leopold -- [documentation](http://oldobjectsnewideas.com/2015/09/08/math-draws/),[sketch](http://oldobjectsnewideas.com/_icm/09062015_riversmts/) -- 
+* Rebecca (Marks) Leopold -- [documentation](http://oldobjectsnewideas.com/2015/09/08/math-draws/), [sketch](http://oldobjectsnewideas.com/_icm/09062015_riversmts/) -- 
