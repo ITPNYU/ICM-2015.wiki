@@ -33,6 +33,8 @@ Is there a way I can automate or calculate without having to use trial and error
 * I tried to draw curve. But I don not understand the definition of the control point, neither the bezier. what the principle of draw a curve or a bezier? --Melody
 * It may be a topic to be covered in coming lectures but I couldn't work out the following function: mouseMoved() === TRUE; so I used keyPressed() instead for my assignment --- JAE WOO
 * Also, is there anyway I can see the grid while using the editor? It will save us a lot of time! --- JAE WOO
+* How does the draw() method handle memory?  Does it deallocate drawings that are no longer visible? I imagine if items are not deallocated, then more and more memory will be sucked up by even a simple animation if it runs for too long. - Jamie
+* Are there types in p5?  Like int, float, etc?  Or does it just infer type from context and all we have to do is declare var's? - Jamie
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
@@ -44,6 +46,7 @@ Is there a way I can automate or calculate without having to use trial and error
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 * Daniel Silber-Baker - [documentation](http://danielsilber-baker.com/page6/), [sketch](http://danielsilber-baker.com/ICM1/)
+* Jamie Charry - [documentation](http://itp.jcharry.com/portrait-of-a-classmate-or-first-p5-sketch/), [sketch](http://itp.jcharry.com/portraitOfAClassmate/)
 
 
 ## Week 2
