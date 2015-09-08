@@ -53,3 +53,4 @@ Is it internet speed? --Aaron
 * Aaron -- [documentation](http://www.aaronmontoyamoraga.com/index.php/2015/09/08/introduction-to-computational-media-week-01/), [sketch](http://aaronmontoyamoraga.com/icm/week_01/index.html)
 * Corbin -- [my blog post] (https://corbinordelforever.wordpress.com/2015/09/08/computational-media/), [Praise Ye, Worm God] (http://stevejr.net/thicktest/index.html)
 * Ondina -- [my blog post](http://ondinafrate.com/2015/09/08/drawing-your-self-portrait-in-p5-js/),  [sketch](http://ondinafrate.com/icm/Homework_Week_1/)
+* Eve - http://itpblog.evejweinberg.com/category/icm/
