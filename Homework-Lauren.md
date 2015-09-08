@@ -35,6 +35,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * Also, is there anyway I can see the grid while using the editor? It will save us a lot of time! --- JAE WOO
 * How does the draw() method handle memory?  Does it deallocate drawings that are no longer visible? I imagine if items are not deallocated, then more and more memory will be sucked up by even a simple animation if it runs for too long. - Jamie
 * Are there types in p5?  Like int, float, etc?  Or does it just infer type from context and all we have to do is declare var's? - Jamie
+* If I wanted to animate my drawing so that it draws one shape per frame? - Quest Kennelly
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
