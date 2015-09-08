@@ -60,4 +60,4 @@ Is it internet speed? --Aaron
 * Ondina -- [my blog post](http://ondinafrate.com/2015/09/08/drawing-your-self-portrait-in-p5-js/),  [sketch](http://ondinafrate.com/icm/Homework_Week_1/)
 * Eve - http://itpblog.evejweinberg.com/category/icm/
 * Jesse D - [Documentation / Blog] (http://pancake.wtf/2015/09/08/icm-week-1-assignment-2d-portrait/), [Sketch] (ftp://ftp.pancake.wtf/ICM%20Assignment%201/index.html)
-* Jess SD [documentation](http://itp.jscottdutcher.com/?p=1), [sketch](http://itp.jscottdutcher.com/bear_face/)
+* Jess SD -- [documentation](http://itp.jscottdutcher.com/?p=1), [sketch](http://itp.jscottdutcher.com/bear_face/)
