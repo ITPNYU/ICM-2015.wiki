@@ -49,6 +49,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * Daniel Silber-Baker - [documentation](http://danielsilber-baker.com/page6/), [sketch](http://danielsilber-baker.com/ICM1/)
 * Jamie Charry - [documentation](http://itp.jcharry.com/portrait-of-a-classmate-or-first-p5-sketch/), [sketch](http://itp.jcharry.com/portraitOfAClassmate/)
 * Jed Watson - [documentation](http://http://www.jeddwatson.com/category/icm/), [sketch](http://www.jeddwatson.com/Projects) - I am still problem solving some things on the sketch
+
 ## Week 2
 1. Create a sketch that includes (all of these):
   * One element controlled by the mouse.
