@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * RutaK -- [Ruta ITP](http://www.itpruta.com/first-icm-homework-impressions/), [lego face](http://itpruta.com/icm_week1_ruta/)
 * Dana Abrassart -- [dana does ITP](http://www.blondishmoment.com/), [monster mash](http://www.blondishmoment.com/icm/DanaDraws1/)
 * Sabrina Niu -- [document1](http://sabrinaaa.com/2015/09/08/code-a-portrait-using-js/),  [document2](http://sabrinaaa.com/2015/09/03/interesting-games-lead-to-the-first-understanding-of-programing/),  [Shiffman portrait](http://sabrinaaa.com/Sabrina_1%20week%20assignment/)
-*Michelle Alves -- [Techaboom Blog](http://http://www.techaboom.com/2015/09/05/first-time-using-p5-js/), [horse](www.techaboom.com/horse_week1/)
+* Michelle Alves -- [Techaboom Blog](http://http://www.techaboom.com/2015/09/05/first-time-using-p5-js/), [horse](www.techaboom.com/horse_week1/)
 
 
 ## Week 2
