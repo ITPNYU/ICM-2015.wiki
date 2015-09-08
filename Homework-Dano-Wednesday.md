@@ -44,6 +44,7 @@ Why does it not work if I say circle?
 
 * What is the determinant of the minimum time of refresh of the drawing? Is it the server? Is it the browser?
 Is it internet speed? --Aaron
+* What are the differences between some of the different coding environments we will use such as the p5.js text editor, sublime text, xcode. Is there something happening behind the scenes of each editor which makes one suited for specific applications? - Jesse D
 
 ### Add Your Homework
 * Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/zoog) -- any other 
