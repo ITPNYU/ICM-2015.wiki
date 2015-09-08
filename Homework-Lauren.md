@@ -43,6 +43,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * Yiting Liu - [documentation](http://www.yitingliu.com/icm/first-impression-of-p5-js/), [sketch](http://www.yitingliu.com/icm/week1_portrait) 
 * Yue(Melody) Hu - [documentation](http://anyemelody.com/2015/09/04/sketch-of-my-neighbor/), [sketch](http://anyemelody.com/ICM/firstWork/)
 * JAE WOO HA - [documentation](http://www.jaewooha.com/2015/09/07/icm-assignment-1/), [sketch](http://jaewooha.com/week1_ICM/)
+* William Kennelly - [documentation](http://www.questkennelly.com/index.php/icm-2/), [sketch](http://questkennelly.com/sketch01/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
