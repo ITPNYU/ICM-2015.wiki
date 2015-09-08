@@ -36,6 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mathura MG -- [ITP Blog](http://mathuramg.com/itp/icm/2015/09/04/icm-1.html), [Lines](http://mathuramg.com/ICMWork/Class1/Final/index.html)
 * Cristina Cannella -- [CCannellaITP] (http://www.ccannella.com/2015/09/08/icm-week-1-drawing/), [owl] (http://ccannella.com/ICMweek1_owl/)
 * Soyeon Chung --[ITP Blog](http://www.soyeonchung.net/), [self-portrait](http://soyeonchung.net/icm_week01/)
+* RutaK -- [Ruta ITP](http://www.itpruta.com/first-icm-homework-impressions/), [lego face](http://itpruta.com/icm_week1_ruta/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
