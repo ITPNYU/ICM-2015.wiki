@@ -33,6 +33,7 @@ Why does it not work if I say circle?
 * Is there a better way to anticipate the bend of a curve? -- jason
 * how can we set specific settings (color, coordinates, stroke weight etc) without having to repeat it for each shape? -- renata
 * Does anyone have a simple way of understanding drawing arcs? Specifically determining the radians start and stop parameters. -- Gustavo
+* Why shapes created by bezier cannot be colored if it is noStroked, but shapes created by quadraticVertex can be colored eventhough it is noStroked? --Yan
 
 ### Add Your Homework
 * Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/zoog) -- any other 
