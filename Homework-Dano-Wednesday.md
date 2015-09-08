@@ -47,3 +47,4 @@ Is it internet speed? --Aaron
 * Gustavo -- [Week 1 Sketch](http://www.bringyourownlasers.com/ICM/Week_1/)
 * Yan -- [week 1 documentation](http://www.yanzpro.com/?cat=3), [ftp sketch](http://www.yanzpro.com/Yan_week1/)
 * Aaron -- [documentation](http://www.aaronmontoyamoraga.com), [sketch](http://www.aaronmontoyamoraga.com)
+* COrbin -- [my blog post] (https://corbinordelforever.wordpress.com/2015/09/08/computational-media/), [a picture of a journey] (http://stevejr.net/thicktest/index.html)
