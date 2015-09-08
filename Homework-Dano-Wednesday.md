@@ -34,6 +34,8 @@ Why does it not work if I say circle?
 * how can we set specific settings (color, coordinates, stroke weight etc) without having to repeat it for each shape? -- renata
 * Does anyone have a simple way of understanding drawing arcs? Specifically determining the radians start and stop parameters. -- Gustavo
 * Why shapes created by bezier cannot be colored if it is noStroked, but shapes created by quadraticVertex can be colored eventhough it is noStroked? --Yan
+* What is the determinant of the minimum time of refresh of the drawing? Is it the server? Is it the browser?
+Is it internet speed? --Aaron
 
 ### Add Your Homework
 * Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/zoog) -- any other 
