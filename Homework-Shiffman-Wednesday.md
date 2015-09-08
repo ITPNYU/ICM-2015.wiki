@@ -25,11 +25,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
 ### Questions | [Examples](Example-Questions)
-* question
-
-KC Lathrop: If you are making a sketch with identical shapes, is there a way to condense the code so you don't need to write the same code twice with one different argument?
-
-Mathura: The javascript calculations are sometimes very slow. Is there a way to write the code in a way to increase the speed?
+* KC Lathrop: If you are making a sketch with identical shapes, is there a way to condense the code so you don't need to write the same code twice with one different argument?
+* Mathura: The javascript calculations are sometimes very slow. Is there a way to write the code in a way to increase the speed?
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
