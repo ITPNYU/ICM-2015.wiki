@@ -40,6 +40,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * RutaK -- [Ruta ITP](http://www.itpruta.com/first-icm-homework-impressions/), [lego face](http://itpruta.com/icm_week1_ruta/)
 * Dana Abrassart -- [dana does ITP](http://www.blondishmoment.com/), [monster mash](http://www.blondishmoment.com/icm/DanaDraws1/)
 * Sabrina Niu -- [ITP blog](http://www.sabrinaaa.com/), [Shiffman portrait](http://sabrinaaa.com/Sabrina_1%20week%20assignment/)
+
+
 ## Week 2
 1. Create a sketch that includes (all of these):
   * One element controlled by the mouse.
