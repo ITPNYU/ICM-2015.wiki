@@ -49,6 +49,8 @@ Why does it not work if I say circle?
 
 * What is the determinant of the minimum time of refresh of the drawing? Is it the server? Is it the browser? Is it internet speed? --Aaron
 
+* I used the ellipseMode(CENTER) for the head and when I tried to do the mouth with an arc() function, it wasn't centered like the head. I'm not sure why. Anyone knows why? - Ondina
+
 * What are the differences between some of the different coding environments we will use such as the p5.js text editor, sublime text, xcode. Is there something happening behind the scenes of each editor which makes one suited for specific applications? - Jesse D
 
 * Is there a way to add repetitive shapes without reentering the same line over and over and over again? - Satbir
