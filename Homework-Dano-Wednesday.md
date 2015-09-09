@@ -92,6 +92,8 @@ Why does it not work if I say circle?
 
 *is there an easy way to understand where objects start and stop? for example, what is considered the 1st,2nd,3rd,4th corner of a rectangle? Corbin
 
+* How can i import svgs? -Eve
+
 
 *How can I see the 
 
