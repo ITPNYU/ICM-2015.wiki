@@ -50,7 +50,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * William Kennelly - [documentation](http://www.questkennelly.com/index.php/icm-2/), [sketch](http://questkennelly.com/sketch01/)
 * Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/09/icm01/), [sketch](http://www.peiyu-luo.com/ICM-Week1HomeWork/)
 * Yuli Cai - [documentation](http://caiyuli.com/2015/09/09/icm-1st-week-drawing-a-portrait-with-p5/), [sketch](http://caiyuli.com/projects/drawPortrait_p5/)
-* Xuhui Xu - [documentation](http://www.alexxu1992.com/2015/09/09/the-portrait-of-my-neighbor-yiting/）,[sketch]
+* Xuhui Xu - [documentation](http://www.alexxu1992.com/2015/09/09/the-portrait-of-my-neighbor-yiting/), [sketch]
 (http://www.alexxu1992.com/icm/assignments/2.%20The%20portrait%20of%20the%20neighbor/The%20Portrait/)
 
 **Section 4 (3:20pm to 5:50pm)**
