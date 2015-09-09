@@ -48,7 +48,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Michelle Alves -- [Techaboom Blog](http://www.techaboom.com/first-time-using-p5-js/), [horse](http://techaboom.com/horse_week1/)
 * Xiqiao Zhou -- [ICMblog01](http://www.zhouxiqiao.com/?p=14), [JackInOffice](http://www.zhouxiqiao.com/itp/icm/01/jackinoffice/)
 * Paula Ceballos -- [Blog Post](http://www.itp.paulaceballos.com/2015/09/07/icm-week-1/), [Gnomes-abstract](http://www.itp.paulaceballos.com/ICM/ICM_Week_1/)
-* Danielle Butler -- [DanielleIsadora.com, ](http://www.danielleisadora.com/)[Creature](http://www.danielleisadora.com/creature2/)
 * Zoe Bachman -- [zoebachman.net, ](http://www.zoebachman.net/itp/2015/09/09/icm-wk-1-oh-hi-p5-js/)[Sol LeWitt Inspo](http://www.zoebachman.net/itp/ICM/bachman_week1)
 * Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Boo](http://emmanuelklein.com/Classes/ICM/HW1/)
 * Lindsey Johnson -- [Lindsey ITP](http://www.itp.lindseyfrances.com/2015/09/09/icm-first-impressions/), [Space](http://www.itp.lindseyfrances.com/ICM/Week1/)
