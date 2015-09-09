@@ -90,6 +90,8 @@ Why does it not work if I say circle?
 
 * Is there a way to duplicate a drawing while moving it along the x or y axis? I was trying to figure out how to do it without rewriting the whole project with new coordinates. - Jesse H
 
+*is there an easy way to understand where objects start and stop? for example, what is considered the 1st,2nd,3rd,4th corner of a rectangle? Corbin
+
 
 *How can I see the 
 
