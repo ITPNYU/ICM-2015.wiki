@@ -45,3 +45,17 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/category/icm/), [sketch](http://www.ravynwhitley.com/whitleyweek1/)
 * Christina Choi -- [documentation] (http://www.itp.christinabc.com/class/icm), [sketch] (http://itp.christinabc.com/projects/goldengate/)
 * Danielle Butler -- [DanielleIsadora.com, ](http://www.danielleisadora.com/)[Creature](http://www.danielleisadora.com/creature2/)
+
+## Week 2
+1. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+
+2. READ AND WATCH:
+  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Homework Links
