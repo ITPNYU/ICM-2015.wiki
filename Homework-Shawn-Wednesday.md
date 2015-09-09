@@ -34,3 +34,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Francesca Rodriguez S. -- [documentation] (http://www.franrodriguezsawaya.com/icm/), [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w1/) -- 
 * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=26), [sketch](http://xiweihuang.com/icm/hw/week1/) -- So cold on the floor.
 * Zach Coble -- [documentation](http://zachcoble.com/itp/icm/week1/documentation.html), [sketch](http://zachcoble.com/itp/icm/week1/)
+* Wangshu (Serena) Sun -- [documentation](http://www.sunwangshu.com/2015/09/09/icm-week-01-seven-petal-flower/), [sketch](http://www.sunwangshu.com/icm/week01/) -- I love the number seven!!
