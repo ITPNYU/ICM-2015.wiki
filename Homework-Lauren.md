@@ -31,7 +31,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * How can I draw a ploygon(more than 4 edges) and fill it with color? When I use "line();" function to draw a ploygon, it only shows edges of the shape and I fail to fill it with color. ---Yiting
 * How to draw a quad with round corners? I mean why just rect can define the corner radius? --Melody
 * I tried to draw curve. But I don not understand the definition of the control point, neither the bezier. what the principle of draw a curve or a bezier? --Melody
-*^^ I am also struggling with curves. How does the [mode] ("String: optional parameter") work? -Anne G
+* I am also struggling with curves. How does the [mode] ("String: optional parameter") work? -Anne G
 * It may be a topic to be covered in coming lectures but I couldn't work out the following function: mouseMoved() === TRUE; so I used keyPressed() instead for my assignment --- JAE WOO
 * Also, is there anyway I can see the grid while using the editor? It will save us a lot of time! --- JAE WOO
 * How does the draw() method handle memory?  Does it deallocate drawings that are no longer visible? I imagine if items are not deallocated, then more and more memory will be sucked up by even a simple animation if it runs for too long. - Jamie
