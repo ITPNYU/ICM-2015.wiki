@@ -53,13 +53,17 @@ A big part of learning at ITP is learning from each other. So share your work an
   * One element that is different every time you run the sketch.
 
 2. READ AND WATCH:
-  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+- [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
+- [variables video tutorial](https://vimeo.com/channels/learningp5js/138331676)
+- [JS objects video tutorial](https://vimeo.com/channels/learningp5js/138327558)
+- [random video tutorial](https://vimeo.com/channels/learningp5js/138327559)
+- [map video tutorial](https://vimeo.com/channels/learningp5js/138331801)
 
 #### Questions ([example questions](Example-Questions))
 * question
 
 #### Links/Inspiration/Examples
-* [Creature](http://www.danielleisadora.com/creature2/)
+* [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
 
 #### Homework Links
 * Shawn Van Every -- [documentation](http://www.walking-productions.com/notslop/), [sketch](http://www.walking-productions.com/icm_2015/week2/) -- Isn't it beautiful?
