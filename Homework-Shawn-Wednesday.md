@@ -27,6 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to combine shapes together? like square and ellipse? or Shapes like Pentagon? - Shir
 * Is there a way to change position of an object to a new place like Null object in AE? - Shir
 * What systems can I use to better to understand the outcomes of my curves and more efficiently place objects in relationship to one another? -Danielle
+* How can programatically repeat shapes across a line or curve? - Leslie
 
 ### Add Your Homework
 * Shawn Van Every -- [documentation](http://www.walking-productions.com/notslop/), [sketch](http://www.walking-productions.com/drawing) -- Isn't it beautiful?
