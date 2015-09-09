@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ian Gibson -- [documentation](http://www.iancgibson.com/icm-week-1-hw/), [sketch](http://www.iancgibson.com/ICM_HW1/) -- Miss the weather most.
 * Kevin Stirnweis -- [documentation](http://www.itp.kevings.com/2d-primitives-in-p5-js/), [sketch] (http://www.itp.kevings.com/week1icm/) -- A life goal is to somehow make it to space.
 * Rebecca (Marks) Leopold -- [documentation](http://oldobjectsnewideas.com/2015/09/08/math-draws/), [sketch](http://oldobjectsnewideas.com/_icm/09062015_riversmts/) -- 
-* Juan Jose Egusquiza -- [documentation](http://www.juanjoegusquiza.com/2015/09/07/week-1/), [sketch] (http://www.juanjoegusquiza.com/jose_week1/) --
+* Juan Jose Egusquiza -- [documentation](http://www.juanjoegusquiza.com/week-1/), [sketch] (http://www.juanjoegusquiza.com/jose_week1/) --
 * Francesca Rodriguez S. -- [documentation] (http://www.franrodriguezsawaya.com/icm/), [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w1/) -- 
 * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=26), [sketch](http://xiweihuang.com/icm/hw/week1/) -- So cold on the floor.
 * Zach Coble -- [documentation](http://zachcoble.com/itp/icm-week1-documentation/), [sketch](http://zachcoble.com/itp/icm-week1-sketch/)
