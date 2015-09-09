@@ -54,6 +54,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * Xuhui Xu - [documentation](http://www.alexxu1992.com/2015/09/09/the-portrait-of-my-neighbor-yiting/), [sketch]
 (http://www.alexxu1992.com/icm/assignments/2.%20The%20portrait%20of%20the%20neighbor/The%20Portrait/)
 * Jamal Combs - [documentation] (https://jamalcombs.wordpress.com/2015/09/09/classmate-portrait/), [sketch] (https://jamalcombs.wordpress.com/2015/09/09/classmate-portrait/)
+* Nicole He - [documentation] (http://nicole.pizza/itp/2015/09/09/icm-week-1-draw-a-portrait-using-code/), [sketch] (http://nicole.pizza/itp/icm/week1-portrait/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
