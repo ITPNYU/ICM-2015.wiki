@@ -24,6 +24,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How do we use arc() ? I don't understand the start and stop angles. (i also do not entirely understand arcs)
 * How can we flip arcs to flow right to left? 
 * How do we smooth lines that travel at an angle?
+* How to combine shapes together? like square and ellipse? or Shapes like Pentagon? - Shir
+* Is there a way to change position of an object to a new place like Null object in AE? - Shir
+
 
 ### Add Your Homework
 * Shawn Van Every -- [documentation](http://www.walking-productions.com/notslop/), [sketch](http://www.walking-productions.com/drawing) -- Isn't it beautiful?
