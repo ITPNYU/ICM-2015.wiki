@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Michelle Alves -- [Techaboom Blog](http://techaboom.com/2015/09/05/first-time-using-p5-js/), [horse](http://techaboom.com/horse_week1/)
 * Xiqiao Zhou -- [ICMblog01](http://www.zhouxiqiao.com/?p=14), [JackInOffice](http://www.zhouxiqiao.com/itp/icm/01/jackinoffice/)
 * Paula Ceballos -- [Blog Post](http://www.itp.paulaceballos.com/2015/09/07/icm-week-1/), [Gnomes-abstract](http://www.itp.paulaceballos.com/ICM/ICM_Week_1/)
-
+*Danielle Butler -- [Danielle Isadora Blog](danielleisadora.com)[Creature](http://www.danielleisadora.com/creature2/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
