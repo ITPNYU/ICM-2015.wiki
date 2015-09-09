@@ -85,7 +85,6 @@ Why does it not work if I say circle?
 
 ### Add Your Homework
 * Dan O'Sullivan -- [documentation](http://itp.nyu.edu/dano/), [sketch](http://itp.nyu.edu/dano/zoog) -- any other 
-* Jesse-- [I tried](http://itp.nyu.edu/dano/), [it tried ftp](http://itp.nyu.edu/dano/zoog) -- any other comments
 * Jordan -- [Here's](http://jordanfrand.com/jordanfrand_week1/) my finished project, and [here's](http://jordanfrand.com/2015/09/05/icm-week-1-drawing-in-p5/) the documentation
 * Jason -- [JOB Self-Portrait](http://www.jasonbeck.info/ICM_Projects/JOBselfportrait9-3/) project for week 1, and [documentation](http://www.jasonbeck.info/2015/09/05/drawing-with-math/)
 * Renata -- [week 01 notes] (http://www.gauirenata.com/2015/09/04/icm-week-01/), [week 01 sketch] (http://gauirenata.com/projects/renataweek01/)
