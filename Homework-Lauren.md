@@ -37,6 +37,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * Are there types in p5?  Like int, float, etc?  Or does it just infer type from context and all we have to do is declare var's? - Jamie
 * If I wanted to animate my drawing so that it draws one shape per frame what would be the best method to use? - Quest Kennelly
 * How do you make different elements move/react to your mouse's location on the page?
+* How to display a gif image in P5? -Yuli Cai
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
