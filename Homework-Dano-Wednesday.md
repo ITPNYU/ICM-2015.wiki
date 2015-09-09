@@ -14,7 +14,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * One element that is different every time you run the sketch.
 
 2.  [Start looking](https://github.com/ITPNYU/ICM-2015/wiki/Projects) for computational that interests you.  Add links below.
-  *
+*ooh la la
 
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
