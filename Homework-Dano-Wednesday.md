@@ -55,6 +55,10 @@ Why does it not work if I say circle?
 
 * Is there a way to add repetitive shapes without reentering the same line over and over and over again? - Satbir
 
+* Can I setup the position of an object relating to already existing object? - Marcela
+
+* How do I make multi-line comment? - Marcela
+
 *How can I see the 
 
 ### Add Your Homework
