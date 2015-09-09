@@ -71,3 +71,4 @@ Why does it not work if I say circle?
 * Jesse D - [Documentation / Blog] (http://pancake.wtf/2015/09/08/icm-week-1-assignment-2d-portrait/), [Sketch] (http://pancake.wtf/wp-content/uploads/2015/09/Screen-Shot-2015-09-08-at-10.24.13-PM.png)
 * Jess SD -- [documentation](http://itp.jscottdutcher.com/?p=1), [sketch](http://itp.jscottdutcher.com/bear_face/)
 * Satbir -- [documentation](http://www.ssmultani.com/category/icm), [sketch](http://www.ssmultani.com/ICM/week_1_hw/)
+* Osama Sehgol -- [Documentation] (http://www.osamasehgol.com/icm/), [Sketch](http://www.osamasehgol.com/moving-smile/)
