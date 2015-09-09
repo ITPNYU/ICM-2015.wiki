@@ -102,7 +102,7 @@ Why does it not work if I say circle?
 * Gustavo -- [Week 1 Documentation](http://www.bringyourownlasers.com/2015/09/06/icm_week_1/), [Week 1 Sketch](http://www.bringyourownlasers.com/ICM/Week_1/)
 * Yan -- [week 1 documentation](http://www.yanzpro.com/?cat=3), [ftp sketch](http://www.yanzpro.com/Yan_week1/)
 * Aaron -- [documentation](http://www.aaronmontoyamoraga.com/index.php/2015/09/08/introduction-to-computational-media-week-01/), [sketch](http://aaronmontoyamoraga.com/icm/week_01/index.html)
-* Corbin -- [my blog post] (https://corbinordelforever.wordpress.com/2015/09/08/computational-media/), [Praise Ye, Worm God] (http://stevejr.net/thicktest/index.html)
+* Corbin -- [my blog post] (https://corbinordelforever.wordpress.com/2015/09/08/computational-media/), [Praise Ye, Worm God] (http://stevejr.net/corbinordel/week1worm/index.html)
 * Ondina -- [my blog post](http://ondinafrate.com/2015/09/08/drawing-your-self-portrait-in-p5-js/),  [sketch](http://ondinafrate.com/icm/Homework_Week_1/)
 * Eve - http://itpblog.evejweinberg.com/category/icm/
 * Jesse D - [Documentation / Blog] (http://pancake.wtf/2015/09/08/icm-week-1-assignment-2d-portrait/), [Sketch] (http://pancake.wtf/wp-content/uploads/2015/09/Screen-Shot-2015-09-08-at-10.24.13-PM.png)
