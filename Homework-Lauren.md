@@ -41,6 +41,8 @@ Is there a way I can automate or calculate without having to use trial and error
 * How to display a gif image in P5? -Yuli Cai
 * How to define a series of items as an object? For example, if I draw a pair of eyes with circles and lines and curves, how to manipulate them at the same time, cause I find it's very frustrated to move a whole part of things by changing all the coordinate.
 * And why the picture will become blur if I put the code lines in the "draw" function? - Xuhui Xu
+* How exactly do the control points for curves work? - Nicole
+* When I line up two shapes of the same color exactly side by side on the same pixel, there still appears to be a thin line that "leaks" through to the background. Is there a way to prevent that? - Nicole
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
