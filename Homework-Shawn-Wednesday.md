@@ -22,7 +22,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * How do we use arc() ? I don't understand the start and stop angles. (i also do not entirely understand arcs)
-*
+* How can we flip arcs to flow right to left? 
+* How do we smooth lines that travel at an angle?
 
 ### Add Your Homework
 * Shawn Van Every -- [documentation](http://www.walking-productions.com/notslop/), [sketch](http://www.walking-productions.com/drawing) -- Isn't it beautiful?
@@ -38,3 +39,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Leslie Ruckman -- [documentation](http://www.leslieruckman.com/2015/09/09/sketching-with-code-portal/), [sketch](http://leslieruckman.com/projects/ruckman_week1/) -- It's a portal, click the button!
 * Shir David -- [documentation](http://www.shirdaviditp.com/2015/09/09/icm-week-1-drawing-with-p5-js/), [sketch](http://www.shirdaviditp.com/Projects/ICM/ShirDavid_01/).
 * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/2015/09/09/assignment-one-if-at-first-you-dont-succeed/)
+* Christina Choi -- [documentation] (http://www.itp.christinabc.com/2015/09/09/a-sketch)
