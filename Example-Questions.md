@@ -20,6 +20,7 @@ println("Position: " + x);
 ### Hows and Can Is
 * How do I create an alternating pattern?
 * How do I highlight something when I mouse over it?
+* How do I create a gradient?
 
 ### More examples please.
 * What are some other mouse effects?
