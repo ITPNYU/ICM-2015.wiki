@@ -43,3 +43,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Shir David -- [documentation](http://www.shirdaviditp.com/2015/09/09/icm-week-1-drawing-with-p5-js/), [sketch](http://www.shirdaviditp.com/Projects/ICM/ShirDavid_01/).
 * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/category/icm/)
 * Christina Choi -- [documentation] (http://www.itp.christinabc.com/2015/09/09/a-sketch)
+* Danielle Butler -- [DanielleIsadora.com, ](http://www.danielleisadora.com/)[Creature](http://www.danielleisadora.com/creature2/)
