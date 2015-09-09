@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Paula Ceballos -- [Blog Post](http://www.itp.paulaceballos.com/2015/09/07/icm-week-1/), [Gnomes-abstract](http://www.itp.paulaceballos.com/ICM/ICM_Week_1/)
 * Danielle Butler -- [DanielleIsadora.com, ](http://www.danielleisadora.com/)[Creature](http://www.danielleisadora.com/creature2/)
 * Zoe Bachman -- [zoebachman.net, ](http://www.zoebachman.net/itp/2015/09/09/icm-wk-1-oh-hi-p5-js/)[Sol LeWitt Inspo](http://www.zoebachman.net/itp/ICM/bachman_week1)
-
+* Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Boo](http://emmanuelklein.com/Classes/ICM/HW1/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
