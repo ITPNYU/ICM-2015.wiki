@@ -51,6 +51,8 @@ Why does it not work if I say circle?
 
 * What are the differences between some of the different coding environments we will use such as the p5.js text editor, sublime text, xcode. Is there something happening behind the scenes of each editor which makes one suited for specific applications? - Jesse D
 
+* Is there a way to add repetitive shapes without reentering the same line over and over and over again? - Satbir
+
 *How can I see the 
 
 ### Add Your Homework
@@ -68,3 +70,4 @@ Why does it not work if I say circle?
 * Eve - http://itpblog.evejweinberg.com/category/icm/
 * Jesse D - [Documentation / Blog] (http://pancake.wtf/2015/09/08/icm-week-1-assignment-2d-portrait/), [Sketch] (ftp://ftp.pancake.wtf/ICM%20Assignment%201/index.html)
 * Jess SD -- [documentation](http://itp.jscottdutcher.com/?p=1), [sketch](http://itp.jscottdutcher.com/bear_face/)
+* Satbir -- [documentation](http://www.ssmultani.com/category/icm), [sketch](http://www.ssmultani.com/ICM/week_1_hw/)
