@@ -51,7 +51,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Boo](http://emmanuelklein.com/Classes/ICM/HW1/)
 * Lindsey Johnson -- [Lindsey ITP](http://www.itp.lindseyfrances.com/2015/09/09/icm-first-impressions/), [Space](http://www.itp.lindseyfrances.com/ICM/Week1/)
 * Serena Parr -- [blog post,](http://serenaparr.com/itp/2015/09/08/icm-week-1/) [snowman](http://serenaparr.com/projects/itp/icm/serena_week1/)
-* Melanie Hoff -- [imgur link to sketch screenshot](http://imgur.com/l6Gh0jd)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
