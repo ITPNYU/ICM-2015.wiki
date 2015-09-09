@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * One element that is different every time you run the sketch.
 
 Homework Links
-* Shawn Van Every -- [documentation](http://www.walking-productions.com/notslop/), [sketch](http://www.walking-productions.com/icm_2015/week2/) -- Isn't it beautiful?
+ * Shawn Van Every -- [documentation](http://www.walking-productions.com/notslop/), [sketch](http://www.walking-productions.com/icm_2015/week2/) -- Isn't it beautiful?
 
 2. Read and Watch:
  * [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
@@ -63,8 +63,8 @@ Homework Links
  * [map video tutorial](https://vimeo.com/channels/learningp5js/138331801)
 
 3. Questions ([example questions](Example-Questions))
-* question
+ * question
 
 4. Links/Inspiration/Examples (Contribute at least 1 link below)
-* [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
+ * [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
 
