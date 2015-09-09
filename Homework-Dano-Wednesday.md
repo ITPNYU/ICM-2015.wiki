@@ -78,6 +78,9 @@ Why does it not work if I say circle?
 
 * How do I make multi-line comment? - Marcela
 
+* Is there a way to duplicate a drawing while moving it along the x or y axis? I was trying to figure out how to do it without rewriting the whole project with new coordinates. - Jesse H
+
+
 *How can I see the 
 
 ### Add Your Homework
@@ -97,3 +100,4 @@ Why does it not work if I say circle?
 * Jess SD -- [documentation](http://itp.jscottdutcher.com/?p=1), [sketch](http://itp.jscottdutcher.com/bear_face/)
 * Satbir -- [documentation](http://www.ssmultani.com/category/icm), [sketch](http://www.ssmultani.com/ICM/week_1_hw/)
 * Osama Sehgol -- [Documentation] (http://www.osamasehgol.com/icm/), [Sketch](http://www.osamasehgol.com/moving-smile/)
+* Jesse H -- [Documentation] (http://11bsouth.com/?p=11), [Sketch](http://www.11bsouth.com/FirstCodeingICM/)
