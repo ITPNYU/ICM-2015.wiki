@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Soyeon: I am missing my helmet! help me!!! - I tried to figure out how to draw a filled arch as a helmet but coundn't figure out how the radian thing works. 
 * Michelle: How do you make thicker lines? And also Ruta's question. 
 * Danielle: What systems can I use to better to understand the outcomes of my curves and more efficiently place objects in relationship to one another?  
+* Lindsey: How can shapes be grouped together? Is there a way to "subtract" shapes from each other?
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
@@ -49,6 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Danielle Butler -- [DanielleIsadora.com, ](http://www.danielleisadora.com/)[Creature](http://www.danielleisadora.com/creature2/)
 * Zoe Bachman -- [zoebachman.net, ](http://www.zoebachman.net/itp/2015/09/09/icm-wk-1-oh-hi-p5-js/)[Sol LeWitt Inspo](http://www.zoebachman.net/itp/ICM/bachman_week1)
 * Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Boo](http://emmanuelklein.com/Classes/ICM/HW1/)
+* Lindsey Johnson -- [Lindsey ITP](http://www.itp.lindseyfrances.com/2015/09/09/icm-first-impressions/), [Space](http://www.itp.lindseyfrances.com/ICM/Week1/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
