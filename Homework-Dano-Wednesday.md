@@ -6,6 +6,25 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video.  Put the URL to your post below.
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA). 
+## Week 2
+1. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+
+2. READ AND WATCH:
+  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Pairs 
+Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
+
+
+#### Homework Links
+**Section 2 (12:10pm to 2:40pm)**
+* Your Name - [documentation](http://), [sketch](http://) - any other comments
 
 ## Week 1
 * SET UP:
