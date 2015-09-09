@@ -47,6 +47,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * JAE WOO HA - [documentation](http://www.jaewooha.com/2015/09/07/icm-assignment-1/), [sketch](http://jaewooha.com/week1_ICM/)
 * William Kennelly - [documentation](http://www.questkennelly.com/index.php/icm-2/), [sketch](http://questkennelly.com/sketch01/)
 * Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/09/icm01/), [sketch](http://www.peiyu-luo.com/ICM-Week1HomeWork/)
+* Yuli Cai - [documentation](http://caiyuli.com/2015/09/09/icm-1st-week-drawing-a-portrait-with-p5/), [sketch](http://caiyuli.com/projects/drawPortrait_p5/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
@@ -54,6 +55,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * Jamie Charry - [documentation](http://itp.jcharry.com/portrait-of-a-classmate-or-first-p5-sketch/), [sketch](http://itp.jcharry.com/portraitOfAClassmate/)
 * Jed Watson - [documentation](http://www.jeddwatson.com/category/icm/), [sketch](http://www.jeddwatson.com/Projects%20ICM/watson_week_1_ICM/) - I am still problem solving some things on the sketch
 * Jared Friedman [documentation] (http://www.gemuse.org/2015/09/09/dipping-a-toe-into-code/), [sketch] (http://www.gemuse.org/AnnWork3/)
+
 
 ## Week 2
 1. Create a sketch that includes (all of these):
