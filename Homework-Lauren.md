@@ -38,6 +38,8 @@ Is there a way I can automate or calculate without having to use trial and error
 * If I wanted to animate my drawing so that it draws one shape per frame what would be the best method to use? - Quest Kennelly
 * How do you make different elements move/react to your mouse's location on the page?
 * How to display a gif image in P5? -Yuli Cai
+* How to define a series of items as an object? For example, if I draw a pair of eyes with circles and lines and curves, how to manipulate them at the same time, cause I find it's very frustrated to move a whole part of things by changing all the coordinate.
+* And why the picture will become blur if I put the code lines in the "draw" function? - Xuhui Xu
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
@@ -48,6 +50,8 @@ Is there a way I can automate or calculate without having to use trial and error
 * William Kennelly - [documentation](http://www.questkennelly.com/index.php/icm-2/), [sketch](http://questkennelly.com/sketch01/)
 * Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/09/icm01/), [sketch](http://www.peiyu-luo.com/ICM-Week1HomeWork/)
 * Yuli Cai - [documentation](http://caiyuli.com/2015/09/09/icm-1st-week-drawing-a-portrait-with-p5/), [sketch](http://caiyuli.com/projects/drawPortrait_p5/)
+* Xuhui Xu - [documentation](http://www.alexxu1992.com/2015/09/09/the-portrait-of-my-neighbor-yiting/）,[sketch]
+(http://www.alexxu1992.com/icm/assignments/2.%20The%20portrait%20of%20the%20neighbor/The%20Portrait/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
