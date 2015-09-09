@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Juan Jose Egusquiza -- [documentation](http://www.juanjoegusquiza.com/2015/09/07/week-1/), [sketch] (http://www.juanjoegusquiza.com/jose_week1/) --
 * Francesca Rodriguez S. -- [documentation] (http://www.franrodriguezsawaya.com/icm/), [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w1/) -- 
 * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=26), [sketch](http://xiweihuang.com/icm/hw/week1/) -- So cold on the floor.
-* Zach Coble -- [documentation](http://zachcoble.com/itp/icm/week1/documentation.html), [sketch](http://zachcoble.com/itp/icm/week1/)
+* Zach Coble -- [documentation](http://zachcoble.com/itp/icm-week1-documentation/), [sketch](http://zachcoble.com/itp/icm-week1-sketch/)
 * Wangshu (Serena) Sun -- [documentation](http://www.sunwangshu.com/2015/09/09/icm-week-01-seven-petal-flower/), [sketch](http://www.sunwangshu.com/category/fall-2015/icm/week01/flower2/) -- I love the number seven!!
 * Leslie Ruckman -- [documentation](http://www.leslieruckman.com/2015/09/09/sketching-with-code-portal/), [sketch](http://leslieruckman.com/projects/ruckman_week1/) -- It's a portal, click the button!
 * Shir David -- [documentation](http://www.shirdaviditp.com/2015/09/09/icm-week-1-drawing-with-p5-js/), [sketch](http://www.shirdaviditp.com/Projects/ICM/ShirDavid_01/).
