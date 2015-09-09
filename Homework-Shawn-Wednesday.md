@@ -62,9 +62,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * question
 
-* Contribute at least 1 link below. (Name optional.) 
-
-#### Links/Inspiration/Examples
+#### Links/Inspiration/Examples (Contribute at least 1 link below)
 * [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
 
 #### Homework Links
