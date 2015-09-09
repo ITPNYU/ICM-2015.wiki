@@ -14,7 +14,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * One element that is different every time you run the sketch.
 
 2. READ AND WATCH:
-  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+  * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
 
 #### Questions ([example questions](Example-Questions))
 * question
