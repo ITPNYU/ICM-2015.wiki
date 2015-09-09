@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Michelle: How do you make thicker lines? And also Ruta's question. 
 * Danielle: What systems can I use to better to understand the outcomes of my curves and more efficiently place objects in relationship to one another?  
 * Lindsey: How can shapes be grouped together? Is there a way to "subtract" shapes from each other?
+* Serena: Does a "radians and curves" guide exist somewhere?
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
