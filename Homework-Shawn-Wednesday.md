@@ -52,6 +52,9 @@ A big part of learning at ITP is learning from each other. So share your work an
   * One element that changes over time, independently of the mouse.
   * One element that is different every time you run the sketch.
 
+#### Homework Links
+* Shawn Van Every -- [documentation](http://www.walking-productions.com/notslop/), [sketch](http://www.walking-productions.com/icm_2015/week2/) -- Isn't it beautiful?
+
 2. READ AND WATCH:
 * [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
 * [variables video tutorial](https://vimeo.com/channels/learningp5js/138331676)
@@ -59,11 +62,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [random video tutorial](https://vimeo.com/channels/learningp5js/138327559)
 * [map video tutorial](https://vimeo.com/channels/learningp5js/138331801)
 
-#### Questions ([example questions](Example-Questions))
+3. Questions ([example questions](Example-Questions))
 * question
 
-#### Links/Inspiration/Examples (Contribute at least 1 link below)
+4. Links/Inspiration/Examples (Contribute at least 1 link below)
 * [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
 
-#### Homework Links
-* Shawn Van Every -- [documentation](http://www.walking-productions.com/notslop/), [sketch](http://www.walking-productions.com/icm_2015/week2/) -- Isn't it beautiful?
