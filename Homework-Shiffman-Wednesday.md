@@ -43,6 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sabrina Niu -- [document1](http://sabrinaaa.com/2015/09/08/code-a-portrait-using-js/),  [document2](http://sabrinaaa.com/2015/09/03/interesting-games-lead-to-the-first-understanding-of-programing/),  [Shiffman portrait](http://sabrinaaa.com/Sabrina_1%20week%20assignment/)
 * Michelle Alves -- [Techaboom Blog](http://techaboom.com/2015/09/05/first-time-using-p5-js/), [horse](http://techaboom.com/horse_week1/)
 * Xiqiao Zhou -- [ICMblog01](http://www.zhouxiqiao.com/?p=14), [JackInOffice](http://www.zhouxiqiao.com/itp/icm/01/jackinoffice/)
+* Paula Ceballos -- [Blog Post](http://www.itp.paulaceballos.com/2015/09/07/icm-week-1/), [Gnomes-abstract](http://www.itp.paulaceballos.com/ICM/ICM_Week_1/)
 
 
 ## Week 2
