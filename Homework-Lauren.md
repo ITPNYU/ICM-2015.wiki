@@ -53,7 +53,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * Daniel Silber-Baker - [documentation](http://danielsilber-baker.com/page6/), [sketch](http://danielsilber-baker.com/ICM1/)
 * Jamie Charry - [documentation](http://itp.jcharry.com/portrait-of-a-classmate-or-first-p5-sketch/), [sketch](http://itp.jcharry.com/portraitOfAClassmate/)
 * Jed Watson - [documentation](http://www.jeddwatson.com/category/icm/), [sketch](http://www.jeddwatson.com/Projects%20ICM/watson_week_1_ICM/) - I am still problem solving some things on the sketch
-* Jared Friedman [sketch] (http://www.gemuse.org/AnnWork3/)
+* Jared Friedman [documentation] (http://www.gemuse.org/2015/09/09/dipping-a-toe-into-code/), [sketch] (http://www.gemuse.org/AnnWork3/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
