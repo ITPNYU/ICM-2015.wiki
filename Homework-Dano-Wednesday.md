@@ -21,13 +21,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
-	- Jordan and Jess SD 
-	- Jason and Renata
-	- Marcela and Yan
-	- Gustavo and Osama
-	- Ondina and Jesse D 
-	- Eve  and Satbir 
-	- Aaron and Corbin and Jesse H
+	* Jordan and Jess SD 
+	* Jason and Renata
+	* Marcela and Yan
+	* Gustavo and Osama
+	* Ondina and Jesse D 
+	* Eve  and Satbir 
+	* Aaron and Corbin and Jesse H
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
