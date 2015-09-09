@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * RutaK: Is there any way to have RGB palette on hand on p5.js?
 * DanaA: 1. Why does the code work despite incorrect syntax - lacking an ';' at the end of each line? 2. Why do the figures not have consistent starting points (ie. corner versus center)?
 * Soyeon: I am missing my helmet! help me!!! - I tried to figure out how to draw a filled arch as a helmet but coundn't figure out how the radian thing works. 
-* Michelle: How do you make thicker lines? And also Ruta's question.   
+* Michelle: How do you make thicker lines? And also Ruta's question. And is it possible to add a "ruler" in your canvas?   
 * Lindsey: How can shapes be grouped together? Is there a way to "subtract" shapes from each other?
 * Serena: Does a "radians and curves" guide exist somewhere?
 
