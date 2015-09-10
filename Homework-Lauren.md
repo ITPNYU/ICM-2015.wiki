@@ -90,6 +90,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kylin Chen - [documentation] (http://kylinsays.com/icm/my-dear-neighbour/), [sketch] (http://kylinsays.com/projects/my_dear_neighbour/) - still needs to upload my neighbour's happy face
 * Katie Temrowski - [documentation] (http://www.katietworks.com/intro-to-computational-media-portaits/), [sketch] (http://www.katietworks.com/ICM_Assignment1/)
 * Regina Vetka - [documentation] (http://www.blog.reginavetka.com/2015/09/10/portrait-triangles-quads/), [sketch] (http://www.blog.reginavetka.com/projects/portrait/)
+* Fengyi Zhu - [documentation] (http://http://www.fengyizhu.com/archives/229), [sketch] (http://http://fengyizhu.com/project/ICM_A1_LE/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
