@@ -32,4 +32,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * your name and some links to your homeworkb bah
 
 *DOO YON KIM - http://doyoki.com/project/icm/icm_week1/
-
+* Jen Kagan -- [documentation](http://www.jkitppit.com/2015/09/09/static-screen-sketch/)[cyberduck duck sketch](http://jkitppit.com/icm/150909_duck/index.html)
