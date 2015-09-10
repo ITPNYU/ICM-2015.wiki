@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
 ### Questions | [Examples](Example-Questions)
-* question
+* Angela Perrone - I am having trouble with the arc () function and understanding start and end numbers and how they relate to PI and QUARTER_PI etc. Why can't I put in PI+30 and get PI plus 30 radions or what not?
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
