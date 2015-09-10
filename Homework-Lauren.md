@@ -88,6 +88,7 @@ sketch: http://bit.ly/1ieSIpT
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/09/10/p5-js-portrait-documentation/), [sketch](http://www.neon-sense.com/projects/ICMportrait/)
 * Xingjian An (An) - [documentation] (http://www.xingjianan.com/2015/09/10/icm-week1-portrait-with-p5/) , [sketch] (http://xingjianan.com/projects/icm_week1/)
 * Kritchaya Twitchsri (Kris) - [documentation] (http://ppaperplane.com/ICM/icmweek1/documentation.JPG) , [sketch] (http://ppaperplane.com/ICM/icmweek1/)
+* Jenn Tis - [documentation] (http://www.jennifertis.com/2015/09/10/icm-week-1/) , [sketch] (http://jennifertis.com/ICM_Partner_Portrait_Tis/)
 
 
 ## Week 2
