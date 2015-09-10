@@ -42,6 +42,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * And why the picture will become blur if I put the code lines in the "draw" function? - Xuhui Xu
 * How exactly do the control points for curves work? - Nicole
 * When I line up two shapes of the same color exactly side by side on the same pixel, there still appears to be a thin line that "leaks" through to the background. Is there a way to prevent that? - Nicole
+* I also am unsure of how to use curves and do not understand the meaning of control point. How do curves work? What is a control point? - Anne
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
@@ -65,6 +66,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * Jared Friedman [documentation] (http://www.gemuse.org/2015/09/09/dipping-a-toe-into-code/), [sketch] (http://www.gemuse.org/AnnWork3/)
 * Ella Dagan [documentation] (http://www.ella-dagan.com/category/icm), [sketch] (http://www.ella-dagan.com/portraitsketch.js/)
 * Becca Ricks - [documentation](http://rebecca-ricks.com/2015/09/09/portrait-of-a-classmate-with-p5-js/), [sketch](http://rebecca-ricks.com/blog/Assignment%201/)
+* Anne Goodfriend - [documentation](http://annekgoodfriend.com/icm-portrait/), [sketch](http://annekgoodfriend.com/icm/face/) 
 
 ## Week 2
 1. Create a sketch that includes (all of these):
