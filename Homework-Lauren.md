@@ -107,4 +107,4 @@ sketch: http://bit.ly/1ieSIpT
 * Jasmine Soltani - [documentation] (http://www.itp.jasminesoltani.com/2015/09/02/classmate-portrait/), [sketch](http://www.itp.jasminesoltani.com/ICM/homework01/)
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/09/10/p5-js-portrait-documentation/), [sketch](http://www.neon-sense.com/projects/ICMportrait/)
 * Xingjian An - [documentation] (http://www.xingjianan.com/2015/09/10/icm-week1-portrait-with-p5/), [sketch](http://xingjianan.com/projects/icm_week1/)
-
+* Jamie Ruddy - [documentation] (http://jamieruddyitp.com/?p=71), [sketch](http://jamieruddyitp.com/projects/ICM/Jed_the_Emoji/)
