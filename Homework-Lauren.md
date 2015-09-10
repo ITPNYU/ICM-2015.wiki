@@ -45,6 +45,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Please clarify how the curves work.. also I wondered if there is a system that could be easily followed to understand the grid of x&y and not need to go back and forth to try find the points wanted? - Ella
 * What tools/methods are there for organizing the code so it's easier (for a human) to read? Can I write notes to myself/my collaborators inside the code? Can I 'name layers' somehow? - David
 * How can we make shapes move forwards and backwards on the screen (clouds, cars)? -Jasmine
+* Are there keyboard shortcuts for 2D primitives? or for any functions in general? 
+      *Is there a way to make a coordinate or color value randomized so that each varible could be individually randomized with it's own parameters? i.e. fill(random((24-50,110,130,240-255))?
+      - Isabel
+
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
