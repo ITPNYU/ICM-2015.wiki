@@ -92,12 +92,14 @@ sketch: http://bit.ly/1ieSIpT
 
 
 ## Week 2
-1. Create a sketch that includes (all of these):
+1. Add two links of projects that you find inspiring to the [projects page](https://github.com/ITPNYU/ICM-2015/wiki/Projects).
+
+2. Create a sketch that includes (all of these):
   * One element controlled by the mouse.
   * One element that changes over time, independently of the mouse.
   * One element that is different every time you run the sketch.
 
-2. READ AND WATCH:
+3. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
 
 #### Questions ([example questions](Example-Questions))
