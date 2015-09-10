@@ -60,6 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jamal Combs - [documentation] (https://jamalcombs.wordpress.com/2015/09/09/classmate-portrait/), [sketch] (https://jamalcombs.wordpress.com/2015/09/09/classmate-portrait/)
 * Nicole He - [documentation] (http://nicole.pizza/itp/2015/09/09/icm-week-1-draw-a-portrait-using-code/), [sketch] (http://nicole.pizza/itp/icm/week1-portrait/)
 * Kylin Chen - [documentation] (http://kylinsays.com/icm/my-dear-neighbour/), [sketch] (http://kylinsays.com/projects/my_dear_neighbour/)
+* Katie Temrowski - [documentation] (http://www.katietworks.com/intro-to-computational-media-portaits/), [sketch] (http://www.katietworks.com/ICM_Assignment1/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
