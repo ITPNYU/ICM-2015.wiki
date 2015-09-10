@@ -87,7 +87,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 (http://www.alexxu1992.com/icm/assignments/2.%20The%20portrait%20of%20the%20neighbor/The%20Portrait/)
 * Jamal Combs - [documentation] (https://jamalcombs.wordpress.com/2015/09/09/classmate-portrait/), [sketch] (https://jamalcombs.wordpress.com/2015/09/09/classmate-portrait/)
 * Nicole He - [documentation] (http://nicole.pizza/itp/2015/09/09/icm-week-1-draw-a-portrait-using-code/), [sketch] (http://nicole.pizza/itp/icm/week1-portrait/)
-* Kylin Chen - [documentation] (http://kylinsays.com/icm/my-dear-neighbour/), [sketch] (http://kylinsays.com/projects/my_dear_neighbour/)
+* Kylin Chen - [documentation] (http://kylinsays.com/icm/my-dear-neighbour/), [sketch] (http://kylinsays.com/projects/my_dear_neighbour/) - still needs to upload my neighbour's happy face
 * Katie Temrowski - [documentation] (http://www.katietworks.com/intro-to-computational-media-portaits/), [sketch] (http://www.katietworks.com/ICM_Assignment1/)
 * Regina Vetka - [documentation] (http://www.blog.reginavetka.com/2015/09/10/portrait-triangles-quads/), [sketch] (http://www.blog.reginavetka.com/projects/portrait/)
 
