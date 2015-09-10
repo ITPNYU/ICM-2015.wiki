@@ -71,7 +71,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * David Lockard 
 Documentation: http://bit.ly/1NqQFfg
 sketch: http://bit.ly/1ieSIpT
-* Sunnie We - [documentation](http://http://www.sunniewe.com/neighbor-in-code/), [sketch](http://sunniewe.com/icm_week1/)
+* Sunnie We - [documentation](http://http://sunniewe.com/neighbor-in-code/), [sketch](http://sunniewe.com/icm_week1/)
 
 
 
