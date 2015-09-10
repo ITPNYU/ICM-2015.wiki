@@ -1,4 +1,4 @@
-# Guidelines
+## Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
 1. Do your assignment.
@@ -6,27 +6,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post your sketch online.
 4. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
 
-
-# Week 2
-1. Create a sketch that includes (all of these):
-  * One element controlled by the mouse.
-  * One element that changes over time, independently of the mouse.
-  * One element that is different every time you run the sketch.
-
-2. READ AND WATCH:
-  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
-
-#### Questions ([example questions](Example-Questions))
-* question
-
-#### Homework Links
-**Section 2 (12:10pm to 2:40pm)**
-* Your Name - [documentation](http://), [sketch](http://) - any other comments
-
-**Section 4 (3:20pm to 5:50pm)**
-* Your Name - [documentation](http://), [sketch](http://) - any other comments
-
-# Week 1
+## Week 1
 1. SET UP:
   * Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
   * Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
@@ -68,9 +48,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Are there keyboard shortcuts for 2D primitives? or for any functions in general? 
       *Is there a way to make a coordinate or color value randomized so that each varible could be individually randomized with it's own parameters? i.e. fill(random((24-50,110,130,240-255))?
       - Isabel
-* How can I draw continuous graphics ? 
-* Is there any way I can see the grid while using the editor? (the same question with somebody above) - Xingjian An
-
 
 
 #### Homework Links
@@ -89,7 +66,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kylin Chen - [documentation] (http://kylinsays.com/icm/my-dear-neighbour/), [sketch] (http://kylinsays.com/projects/my_dear_neighbour/)
 * Katie Temrowski - [documentation] (http://www.katietworks.com/intro-to-computational-media-portaits/), [sketch] (http://www.katietworks.com/ICM_Assignment1/)
 * Regina Vetka - [documentation] (http://www.blog.reginavetka.com/2015/09/10/portrait-triangles-quads/), [sketch] (http://www.blog.reginavetka.com/projects/portrait/)
-* Isabel Donlon - [documentation] (http://www.isabel-donlon.com/blob/2015/09/10/p5-js-portrait/) [sketch] (http://isabel-donlon.com/blob/p5jssketches/portrait/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
@@ -106,6 +82,23 @@ sketch: http://bit.ly/1ieSIpT
 * Sunnie We - [documentation](http://sunniewe.com/neighbor-in-code/), [sketch](http://sunniewe.com/icm_week1/)
 * Jasmine Soltani - [documentation] (http://www.itp.jasminesoltani.com/2015/09/02/classmate-portrait/), [sketch](http://www.itp.jasminesoltani.com/ICM/homework01/)
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/09/10/p5-js-portrait-documentation/), [sketch](http://www.neon-sense.com/projects/ICMportrait/)
-* Xingjian An - [documentation] (http://www.xingjianan.com/2015/09/10/icm-week1-portrait-with-p5/), [sketch](http://xingjianan.com/projects/icm_week1/)
 
 
+## Week 2
+1. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+
+2. READ AND WATCH:
+  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Homework Links
+**Section 2 (12:10pm to 2:40pm)**
+* Your Name - [documentation](http://), [sketch](http://) - any other comments
+
+**Section 4 (3:20pm to 5:50pm)**
+* Your Name - [documentation](http://), [sketch](http://) - any other comments
