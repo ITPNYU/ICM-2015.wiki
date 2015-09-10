@@ -67,10 +67,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ella Dagan [documentation] (http://www.ella-dagan.com/category/icm), [sketch] (http://www.ella-dagan.com/portraitsketch.js/)
 * Becca Ricks - [documentation](http://rebecca-ricks.com/2015/09/09/portrait-of-a-classmate-with-p5-js/), [sketch](http://rebecca-ricks.com/blog/Assignment%201/)
 * Anne Goodfriend - [documentation](http://annekgoodfriend.com/icm-portrait/), [sketch](http://annekgoodfriend.com/icm/face/) 
-
 * David Lockard 
-http://vocabularyproject.tumblr.com/post/128753803881
-
+Documentation: http://bit.ly/1NqQFfg
+sketch: http://bit.ly/1ieSIpT
 ## Week 2
 1. Create a sketch that includes (all of these):
   * One element controlled by the mouse.
