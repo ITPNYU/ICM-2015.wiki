@@ -30,3 +30,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
+
+* Naoki Ishizuka -- [documentation](http://www.naokiishizuka.com/?p=50), [sketch](http://www.naokiishizuka.com/projects/icm/first_assignment/) -- any other comments
