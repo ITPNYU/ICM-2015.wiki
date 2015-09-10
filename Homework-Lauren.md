@@ -48,6 +48,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Are there keyboard shortcuts for 2D primitives? or for any functions in general? 
       *Is there a way to make a coordinate or color value randomized so that each varible could be individually randomized with it's own parameters? i.e. fill(random((24-50,110,130,240-255))?
       - Isabel
+* How can I draw continuous graphics ? -Xingjian An
+* Is there any way I can see the grid while using the editor? (the same question with above)
+
 
 
 #### Homework Links
