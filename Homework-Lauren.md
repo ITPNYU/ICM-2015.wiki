@@ -25,8 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 > ` arc(390, 250, 90, 50, 0, PI);`
 
-Is there a way I can automate or calculate without having to use trial and error to flip the arc 180 degrees? Perhaps an understanding of how the canvas coordinates work? -dsb
-
+* Is there a way I can automate or calculate without having to use trial and error to flip the arc 180 degrees? Perhaps an understanding of how the canvas coordinates work? -dsb
 * How can I draw a triangle with rounded corners?  ---Yiting
 * How can I draw a ploygon(more than 4 edges) and fill it with color? When I use "line();" function to draw a ploygon, it only shows edges of the shape and I fail to fill it with color. ---Yiting
 * How to draw a quad with round corners? I mean why just rect can define the corner radius? --Melody
@@ -43,6 +42,7 @@ Is there a way I can automate or calculate without having to use trial and error
 * How exactly do the control points for curves work? - Nicole
 * When I line up two shapes of the same color exactly side by side on the same pixel, there still appears to be a thin line that "leaks" through to the background. Is there a way to prevent that? - Nicole
 * I also am unsure of how to use curves and do not understand the meaning of control point. How do curves work? What is a control point? - Anne
+* Please clarify how the curves work.. also I wondered if there is a system that could be easily followed to understand the grid of x&y and not need to go back and forth to try find the points wanted? - Ella
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
