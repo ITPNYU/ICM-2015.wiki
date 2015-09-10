@@ -89,6 +89,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kylin Chen - [documentation] (http://kylinsays.com/icm/my-dear-neighbour/), [sketch] (http://kylinsays.com/projects/my_dear_neighbour/)
 * Katie Temrowski - [documentation] (http://www.katietworks.com/intro-to-computational-media-portaits/), [sketch] (http://www.katietworks.com/ICM_Assignment1/)
 * Regina Vetka - [documentation] (http://www.blog.reginavetka.com/2015/09/10/portrait-triangles-quads/), [sketch] (http://www.blog.reginavetka.com/projects/portrait/)
+* Isabel Donlon - [documentation] (http://www.isabel-donlon.com/blob/2015/09/10/p5-js-portrait/) [sketch] (http://isabel-donlon.com/blob/p5jssketches/portrait/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
@@ -106,5 +107,5 @@ sketch: http://bit.ly/1ieSIpT
 * Jasmine Soltani - [documentation] (http://www.itp.jasminesoltani.com/2015/09/02/classmate-portrait/), [sketch](http://www.itp.jasminesoltani.com/ICM/homework01/)
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/09/10/p5-js-portrait-documentation/), [sketch](http://www.neon-sense.com/projects/ICMportrait/)
 * Xingjian An - [documentation] (http://www.xingjianan.com/2015/09/10/icm-week1-portrait-with-p5/), [sketch](http://xingjianan.com/projects/icm_week1/)
-* Isabel Donlon - [documentation] (http://www.isabel-donlon.com/blob/2015/09/10/p5-js-portrait/) [sketch] (http://isabel-donlon.com/blob/p5jssketches/portrait/)
+
 
