@@ -30,11 +30,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jen Kagan - How do you make things happen in sequence? I edited the p5 Loop reference to make a bar move from the bottom of the page to the top. After it reaches the top, I want another bar to the right of the first bar to move from the bottom of the page to the top. I couldn't figure out how to end one loop and start another one. Or, to stay with the shapes, how could I make one shape appear, then disappear, then make a different shape appear in the same canvas, etc.?
 
 ### Add Your Homework
-* Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
-* your name and some links to your homeworkb bah
-
-*DOO YON KIM - http://doyoki.com/project/icm/icm_week1/
-* Jen Kagan -- [documentation](http://www.jkitppit.com/2015/09/09/static-screen-sketch/), [cyberduck duck sketch](http://jkitppit.com/icm/150909_duck/index.html)
+* Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/) -- any other comments
+* DOO YON KIM - http://doyoki.com/project/icm/icm_week1/
 * Chino Kim -- http://itp.chino.kim/icm/icmweek1/
-
+* Jen Kagan -- [documentation](http://www.jkitppit.com/2015/09/09/static-screen-sketch/), [cyberduck duck sketch](http://jkitppit.com/icm/150909_duck/index.html)
 * Nai-Chen Yang --[documentation](http://www.ync616.com/2015/09/10/icmweek1_how-i-became-an-ancient-woman/) , [sketch] (http://ync616.com/ICM_NCYweek1/)
