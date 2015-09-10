@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * Angela Perrone - I am having trouble with the arc () function and understanding start and end numbers and how they relate to PI and QUARTER_PI etc. Why can't I put in PI+30 and get PI plus 30 radions or what not?
 * Chino Kim - Could you explain what is happening in the colorMode() examples on the p5 reference page?
-* Jen Kagan - How do you make things happen in sequence? I edited the p5 Loop reference to make a bar move from the bottom of the page to the top. After it reaches the top, I want another bar to the right of the first bar to move from the bottom of the page to the top. I couldn't figure out how to end one loop and start another one. Or, to stay with the shapes, how could I make one shape appear, then disappear, then make a different shape appear in the same canvas, etc.
+* Jen Kagan - How do you make things happen in sequence? I edited the p5 Loop reference to make a bar move from the bottom of the page to the top. After it reaches the top, I want another bar to the right of the first bar to move from the bottom of the page to the top. I couldn't figure out how to end one loop and start another one. Or, to stay with the shapes, how could I make one shape appear, then disappear, then make a different shape appear in the same canvas, etc.?
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
