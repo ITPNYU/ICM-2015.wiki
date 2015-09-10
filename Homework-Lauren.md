@@ -47,30 +47,29 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Is there a way I can automate or calculate without having to use trial and error to flip the arc 180 degrees? Perhaps an understanding of how the canvas coordinates work? -dsb
 * How can I draw a triangle with rounded corners?  ---Yiting
+* How can I draw a ploygon(more than 4 edges) and fill it with color? When I use "line();" function to draw a ploygon, it only shows edges of the shape and I fail to fill it with color. ---Yiting
 * How to draw a quad with round corners? I mean why just rect can define the corner radius? --Melody
-* What do the control points in a curve do? - Jenn 
 * I tried to draw curve. But I don not understand the definition of the control point, neither the bezier. what the principle of draw a curve or a bezier? --Melody
 * It may be a topic to be covered in coming lectures but I couldn't work out the following function: mouseMoved() === TRUE; so I used keyPressed() instead for my assignment --- JAE WOO
-* I also am unsure of how to use curves and do not understand the meaning of control point. How do curves work? What is a control point? - Anne
-* Please clarify how the curves work.. also I wondered if there is a system that could be easily followed to understand the grid of x&y and not need to go back and forth to try find the points wanted? - Ella
-* How exactly do the control points for curves work? - Nicole
-* How can I draw a ploygon(more than 4 edges) and fill it with color? When I use "line();" function to draw a ploygon, it only shows edges of the shape and I fail to fill it with color. ---Yiting
+* Also, is there anyway I can see the grid while using the editor? It will save us a lot of time! --- JAE WOO
 * How does the draw() method handle memory?  Does it deallocate drawings that are no longer visible? I imagine if items are not deallocated, then more and more memory will be sucked up by even a simple animation if it runs for too long. - Jamie
 * Are there types in p5?  Like int, float, etc?  Or does it just infer type from context and all we have to do is declare var's? - Jamie
+* If I wanted to animate my drawing so that it draws one shape per frame what would be the best method to use? - Quest Kennelly
+* How do you make different elements move/react to your mouse's location on the page?
 * How to display a gif image in P5? -Yuli Cai
 * How to define a series of items as an object? For example, if I draw a pair of eyes with circles and lines and curves, how to manipulate them at the same time, cause I find it's very frustrated to move a whole part of things by changing all the coordinate.
 * And why the picture will become blur if I put the code lines in the "draw" function? - Xuhui Xu
+* How exactly do the control points for curves work? - Nicole
 * When I line up two shapes of the same color exactly side by side on the same pixel, there still appears to be a thin line that "leaks" through to the background. Is there a way to prevent that? - Nicole
-* Also, is there anyway I can see the grid while using the editor? It will save us a lot of time! --- JAE WOO
-* Is there any way I can see the grid while using the editor? (the same question with somebody above) - Xingjian An
+* I also am unsure of how to use curves and do not understand the meaning of control point. How do curves work? What is a control point? - Anne
+* Please clarify how the curves work.. also I wondered if there is a system that could be easily followed to understand the grid of x&y and not need to go back and forth to try find the points wanted? - Ella
+* What tools/methods are there for organizing the code so it's easier (for a human) to read? Can I write notes to myself/my collaborators inside the code? Can I 'name layers' somehow? - David
+* How can we make shapes move forwards and backwards on the screen (clouds, cars)? -Jasmine
 * Are there keyboard shortcuts for 2D primitives? or for any functions in general? 
       *Is there a way to make a coordinate or color value randomized so that each varible could be individually randomized with it's own parameters? i.e. fill(random((24-50,110,130,240-255))?
       - Isabel
-* What tools/methods are there for organizing the code so it's easier (for a human) to read? Can I write notes to myself/my collaborators inside the code? Can I 'name layers' somehow? - David
-* How do you make different elements move/react to your mouse's location on the page?
-* How can we make shapes move forwards and backwards on the screen (clouds, cars)? -Jasmine
-* If I wanted to animate my drawing so that it draws one shape per frame what would be the best method to use? - Quest Kennelly
 * How can I draw continuous graphics ? 
+* Is there any way I can see the grid while using the editor? (the same question with somebody above) - Xingjian An
 
 
 
@@ -87,10 +86,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 (http://www.alexxu1992.com/icm/assignments/2.%20The%20portrait%20of%20the%20neighbor/The%20Portrait/)
 * Jamal Combs - [documentation] (https://jamalcombs.wordpress.com/2015/09/09/classmate-portrait/), [sketch] (https://jamalcombs.wordpress.com/2015/09/09/classmate-portrait/)
 * Nicole He - [documentation] (http://nicole.pizza/itp/2015/09/09/icm-week-1-draw-a-portrait-using-code/), [sketch] (http://nicole.pizza/itp/icm/week1-portrait/)
-* Kylin Chen - [documentation] (http://kylinsays.com/icm/my-dear-neighbour/), [sketch] (http://kylinsays.com/projects/my_dear_neighbour/) - still needs to upload my neighbour's happy face
+* Kylin Chen - [documentation] (http://kylinsays.com/icm/my-dear-neighbour/), [sketch] (http://kylinsays.com/projects/my_dear_neighbour/)
 * Katie Temrowski - [documentation] (http://www.katietworks.com/intro-to-computational-media-portaits/), [sketch] (http://www.katietworks.com/ICM_Assignment1/)
 * Regina Vetka - [documentation] (http://www.blog.reginavetka.com/2015/09/10/portrait-triangles-quads/), [sketch] (http://www.blog.reginavetka.com/projects/portrait/)
-* Fengyi Zhu - [documentation] (http://www.fengyizhu.com/archives/229), [sketch] (http://fengyizhu.com/project/ICM_A1_LE/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
@@ -108,4 +106,5 @@ sketch: http://bit.ly/1ieSIpT
 * Jasmine Soltani - [documentation] (http://www.itp.jasminesoltani.com/2015/09/02/classmate-portrait/), [sketch](http://www.itp.jasminesoltani.com/ICM/homework01/)
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/09/10/p5-js-portrait-documentation/), [sketch](http://www.neon-sense.com/projects/ICMportrait/)
 * Xingjian An - [documentation] (http://www.xingjianan.com/2015/09/10/icm-week1-portrait-with-p5/), [sketch](http://xingjianan.com/projects/icm_week1/)
-* Jamie Ruddy - [documentation] (http://jamieruddyitp.com/?p=71), [sketch](http://jamieruddyitp.com/projects/ICM/Jed_the_Emoji/)
+* Isabel Donlon - [documentation] (http://www.isabel-donlon.com/blob/2015/09/10/p5-js-portrait/) [sketch] (http://isabel-donlon.com/blob/p5jssketches/portrait/)
+
