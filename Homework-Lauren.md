@@ -71,6 +71,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * David Lockard 
 Documentation: http://bit.ly/1NqQFfg
 sketch: http://bit.ly/1ieSIpT
+* Sunnie We - [documentation](http://http://www.sunniewe.com/neighbor-in-code/), [sketch](http://sunniewe.com/icm_week1/)
+
+
+
 ## Week 2
 1. Create a sketch that includes (all of these):
   * One element controlled by the mouse.
