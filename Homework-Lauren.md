@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Are there keyboard shortcuts for 2D primitives? or for any functions in general? 
       *Is there a way to make a coordinate or color value randomized so that each varible could be individually randomized with it's own parameters? i.e. fill(random((24-50,110,130,240-255))?
       - Isabel
-
+*Is there a way to fill in a shape create by a curve or lines? - Jenn
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
