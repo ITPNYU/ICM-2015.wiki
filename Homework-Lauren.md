@@ -25,6 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
+
 ## Week 1
 1. SET UP:
   * Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
