@@ -36,3 +36,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 *DOO YON KIM - http://doyoki.com/project/icm/icm_week1/
 * Jen Kagan -- [documentation](http://www.jkitppit.com/2015/09/09/static-screen-sketch/), [cyberduck duck sketch](http://jkitppit.com/icm/150909_duck/index.html)
 * Chino Kim -- http://itp.chino.kim/icm/icmweek1/
+
+* Nai-Chen Yang --[documentation](http://www.ync616.com/2015/09/10/icmweek1_how-i-became-an-ancient-woman/) , [sketch] (http://ync616.com/ICM_NCYweek1/)
