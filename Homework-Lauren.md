@@ -72,6 +72,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Regina Vetka - [documentation] (http://www.blog.reginavetka.com/2015/09/10/portrait-triangles-quads/), [sketch] (http://www.blog.reginavetka.com/projects/portrait/)
 * Isabel Donlon - [documentation] (http://www.isabel-donlon.com/blob/2015/09/10/p5-js-portrait/) [sketch] (http://isabel-donlon.com/blob/p5jssketches/portrait/) 
 * Esther Hersh  - [documentation] (http://www.estherhershitp.com/?p=22&preview=true&preview_id=22&preview_nonce=9bbc7283ef&post_format=standard) [sketch] (http://www.estherhershitp.com/ICM/week1/) 
+* Fengyi Zhu - [documentation] (http://www.fengyizhu.com/archives/229), [sketch] (http://fengyizhu.com/project/ICM_A1_LE/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
