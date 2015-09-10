@@ -32,3 +32,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
 
 * Naoki Ishizuka -- [documentation](http://www.naokiishizuka.com/?p=50), [sketch](http://www.naokiishizuka.com/projects/icm/first_assignment/) -- any other comments
+
+* Kasia Pilat -- [documentation](https://icmkasia.edublogs.org/2015/09/10/assignment-one/), [sketch](http://unigeo.org/k4si4/homework_1/)
