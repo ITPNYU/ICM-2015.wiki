@@ -86,6 +86,7 @@ sketch: http://bit.ly/1ieSIpT
 * Sunnie We - [documentation](http://sunniewe.com/neighbor-in-code/), [sketch](http://sunniewe.com/icm_week1/)
 * Jasmine Soltani - [documentation] (http://www.itp.jasminesoltani.com/2015/09/02/classmate-portrait/), [sketch](http://www.itp.jasminesoltani.com/ICM/homework01/)
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/09/10/p5-js-portrait-documentation/), [sketch](http://www.neon-sense.com/projects/ICMportrait/)
+* Kritchaya Twitchsri (Kris) - [documentation] (http://ppaperplane.com/ICM/icmweek1/documentation.JPG) , [sketch] (http://ppaperplane.com/ICM/icmweek1/)
 
 
 ## Week 2
