@@ -43,6 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * When I line up two shapes of the same color exactly side by side on the same pixel, there still appears to be a thin line that "leaks" through to the background. Is there a way to prevent that? - Nicole
 * I also am unsure of how to use curves and do not understand the meaning of control point. How do curves work? What is a control point? - Anne
 * Please clarify how the curves work.. also I wondered if there is a system that could be easily followed to understand the grid of x&y and not need to go back and forth to try find the points wanted? - Ella
+* What tools/methods are there for organizing the code so it's easier (for a human) to read? Can I write notes to myself/my collaborators inside the code? Can I 'name layers' somehow? - David
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
