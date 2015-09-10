@@ -33,4 +33,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Naoki Ishizuka -- [documentation](http://www.naokiishizuka.com/?p=50), [sketch](http://www.naokiishizuka.com/projects/icm/first_assignment/) -- any other comments
 
-* Kasia Pilat -- [documentation](https://icmkasia.edublogs.org/2015/09/10/assignment-one/), [sketch](http://unigeo.org/k4si4/homework_1/)
+* Kasia Pilat -- [documentation](https://icmkasia.edublogs.org/2015/09/10/assignment-one/), [sketch](http://www.kasia.dreamhosters.com/homework/homework_1/)
