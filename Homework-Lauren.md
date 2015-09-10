@@ -44,6 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * I also am unsure of how to use curves and do not understand the meaning of control point. How do curves work? What is a control point? - Anne
 * Please clarify how the curves work.. also I wondered if there is a system that could be easily followed to understand the grid of x&y and not need to go back and forth to try find the points wanted? - Ella
 * What tools/methods are there for organizing the code so it's easier (for a human) to read? Can I write notes to myself/my collaborators inside the code? Can I 'name layers' somehow? - David
+* How can we make shapes move forwards and backwards on the screen (clouds, cars)? -Jasmine
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
@@ -72,7 +73,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 Documentation: http://bit.ly/1NqQFfg
 sketch: http://bit.ly/1ieSIpT
 * Sunnie We - [documentation](http://sunniewe.com/neighbor-in-code/), [sketch](http://sunniewe.com/icm_week1/)
-
+* Jasmine Soltani - [documentation] (http://www.itp.jasminesoltani.com/2015/09/02/classmate-portrait/), [sketch](http://www.itp.jasminesoltani.com/ICM/homework01/)
 
 
 ## Week 2
