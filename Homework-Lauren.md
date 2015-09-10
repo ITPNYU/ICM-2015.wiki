@@ -70,6 +70,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       - Isabel
 * How can I draw continuous graphics ? 
 * Is there any way I can see the grid while using the editor? (the same question with somebody above) - Xingjian An
+* What do the control points in a curve do? - Jenn 
 
 
 
