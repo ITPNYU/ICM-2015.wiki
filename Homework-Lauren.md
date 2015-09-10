@@ -65,7 +65,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 * Daniel Silber-Baker - [documentation](http://danielsilber-baker.com/page6/), [sketch](http://danielsilber-baker.com/ICM1/)
 * Jamie Charry - [documentation](http://itp.jcharry.com/portrait-of-a-classmate-or-first-p5-sketch/), [sketch](http://itp.jcharry.com/portraitOfAClassmate/)
-* Jed Watson - [documentation](http://www.jeddwatson.com/category/icm/), [sketch](http://www.jeddwatson.com/Projects%20ICM/watson_week_1_ICM/) - I am still problem solving some things on the sketch
+* Jed Watson - [documentation](http://www.jeddwatson.com/category/icm/), [sketch](http://www.jeddwatson.com/Projects%20ICM/watson_week_1_ICM/) 
 * Jared Friedman [documentation] (http://www.gemuse.org/2015/09/09/dipping-a-toe-into-code/), [sketch] (http://www.gemuse.org/AnnWork3/)
 * Ella Dagan [documentation] (http://www.ella-dagan.com/category/icm), [sketch] (http://www.ella-dagan.com/portraitsketch.js/)
 * Becca Ricks - [documentation](http://rebecca-ricks.com/2015/09/09/portrait-of-a-classmate-with-p5-js/), [sketch](http://rebecca-ricks.com/blog/Assignment%201/)
