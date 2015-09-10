@@ -6,6 +6,25 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post your sketch online.
 4. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
 
+
+## Week 2
+1. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+
+2. READ AND WATCH:
+  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Homework Links
+**Section 2 (12:10pm to 2:40pm)**
+* Your Name - [documentation](http://), [sketch](http://) - any other comments
+
+**Section 4 (3:20pm to 5:50pm)**
+* Your Name - [documentation](http://), [sketch](http://) - any other comments
 ## Week 1
 1. SET UP:
   * Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
@@ -87,22 +106,3 @@ sketch: http://bit.ly/1ieSIpT
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/09/10/p5-js-portrait-documentation/), [sketch](http://www.neon-sense.com/projects/ICMportrait/)
 * Xingjian An - [documentation] (http://www.xingjianan.com/2015/09/10/icm-week1-portrait-with-p5/), [sketch](http://xingjianan.com/projects/icm_week1/)
 
-
-## Week 2
-1. Create a sketch that includes (all of these):
-  * One element controlled by the mouse.
-  * One element that changes over time, independently of the mouse.
-  * One element that is different every time you run the sketch.
-
-2. READ AND WATCH:
-  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
-
-#### Questions ([example questions](Example-Questions))
-* question
-
-#### Homework Links
-**Section 2 (12:10pm to 2:40pm)**
-* Your Name - [documentation](http://), [sketch](http://) - any other comments
-
-**Section 4 (3:20pm to 5:50pm)**
-* Your Name - [documentation](http://), [sketch](http://) - any other comments
