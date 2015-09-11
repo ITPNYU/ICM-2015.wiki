@@ -36,6 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to fill the color within curves? Using bezierVertex or something else? I beg some hints.(Anqi Zhao)
 * I couldn't figure out how to select colors more accurately. I tried combinations of RGB, but is their a way to have a color picker to be able to illustrate something more complex?
 * How to draw an arc using the half_pi argument. Does an additional function need to be called to use this?
+* Why doesn't online documentation designate limits of xy values in 2D space?  would be helpful... 
 
 
 ### Add Your Homework
