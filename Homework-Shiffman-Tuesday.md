@@ -6,6 +6,24 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 4. Post your sketch online.
 
+## Week 2
+1. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+
+2. READ AND WATCH:
+  * These are not required, just watch if you find them helpful!
+  * [Variation basics: setup, draw, events, mouseX, mouseY](https://vimeo.com/channels/learningp5js/138327548)
+  * [Create your own variables](https://vimeo.com/channels/learningp5js/138331676)
+  * [Objects in JS](https://vimeo.com/channels/learningp5js/138327558)
+  * [random() function](https://vimeo.com/channels/learningp5js/138327559)
+  * [map() function](https://vimeo.com/channels/learningp5js/138331801)
+
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Homework Links
 ## Week 1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
@@ -48,16 +66,3 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yun Li --documentation yet to come,[sketch](http://www.yunllii.com/Portrait/);
 * Viniyata - http://itp.viniyatapany.com/?p=53&preview=true
 
-## Week 2
-1. Create a sketch that includes (all of these):
-  * One element controlled by the mouse.
-  * One element that changes over time, independently of the mouse.
-  * One element that is different every time you run the sketch.
-
-2. READ AND WATCH:
-  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
-
-#### Questions ([example questions](Example-Questions))
-* question
-
-#### Homework Links
