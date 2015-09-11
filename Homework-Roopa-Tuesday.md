@@ -29,6 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * What do each of the numbers in the code for a curve stand for?
 * How do arcs work? (I think it's the same question as above) Did a bunch of googling, but still not fully getting it. (Lisa)
 * When your are about to finish up on your project and realize you want to move the entire drawing lower or to the bottom of your canvas, is there a way to move it without changing every single code? (Yuan Xue)
+* Is there another way to upload files through the FTP server if you only have a free wordpress blog? Or is there another alternative? (eric)
 
 ### Add Your Homework
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
@@ -37,5 +38,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lisa Jamhoury -- [documentation](http://lmj.io/whale-in-p5/), [sketch](http://lmj.io/projects/icm/09102015/week_1/)
 * Sicong Chen -- [documentation](http://www.sicongchen.com/), [sketch]
 * Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/10/thegirl-theicecreamcone/), [sketch](http://www.bucketlistxdesign.com/wp-content/uploads/2015/09/ICM-HW1-for-blog-1024x631.jpg) -- Please let me know your thoughts. Thx :)
-
+* Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/11/coding-myself/),[sketch](https://ericfrenchmonge.files.wordpress.com/2015/09/screen-shot-2015-09-10-at-11-06-04-pm.png)
 
