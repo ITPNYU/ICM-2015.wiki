@@ -115,3 +115,4 @@ sketch: http://bit.ly/1ieSIpT
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
+* Kendra - [documentation](http://facebook.com), [sketch](http://) - any other comments
