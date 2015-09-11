@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 (http://www.sicongchen.com/2015/09/11/first-week-homework/‎)
 * Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/10/thegirl-theicecreamcone/), [sketch](http://www.bucketlistxdesign.com/wp-content/uploads/2015/09/ICM-HW1-for-blog-1024x631.jpg) -- Please let me know your thoughts. Thx :)
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/11/coding-myself/), [sketch](https://ericfrenchmonge.files.wordpress.com/2015/09/screen-shot-2015-09-10-at-11-06-04-pm.png)
-* Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/128824050808/assignment-one), [sketch](http://www.jasmineclee.net/assignment1/)
+* Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/128824050808/assignment-one), [sketch](http://jasmineclee.net/projects/icm/assignment1/)
 * Anqi Zhao -- [documentation](http://angelinazhao.com/week1_HW/week1_HW.html),[sketch] (http://angelinazhao.com/week1_HW/)
 * Nikita Huggins -- [documentation]( http://www.nikitahuggins.com/2015/09/11/2d-primitive-shapes/), [sketch] (http://www.nikitahuggins.com/Projects/ICM/Homework1/) -- Wish I had more time to make this more realistic.
 * Xinyao Wang -- [documentation]( http://www.wangxinyao-design.com/?p=19&preview=true), [sketch] (http://www.wangxinyao-design.com/wp-content/uploads/2015/09/sketch.js)
