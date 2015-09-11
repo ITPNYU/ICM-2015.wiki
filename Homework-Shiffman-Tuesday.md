@@ -39,3 +39,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yue Zhang -- [documentation](http://www.carrie-yuezhang.com/2015/09/10/documentation_icm-week-1/), 
 [pattern](http://carrie-yuezhang.com/pattern/)
 * Leon Eckert -- documentation yet to come, [self portrait at london graduation](http://itp.leoneckert.com/icm/week1/)
+* Yuchi Ma --[documentation](http://www.yuchima.com/2015/09/11/hello-pink-floyd/), [Dark Side](http://www.yuchima.com/projects/dark%20side/)
