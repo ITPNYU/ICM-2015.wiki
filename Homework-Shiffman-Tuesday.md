@@ -47,3 +47,17 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Gal Nissim -- [sketch](http://galnissim.github.io/1/); [code](https://github.com/GalNissim/1/blob/gh-pages/sketch.js)
 * Yun Li --documentation yet to come,[sketch](http://www.yunllii.com/Portrait/);
 * Viniyata - http://itp.viniyatapany.com/?p=53&preview=true
+
+## Week 2
+1. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+
+2. READ AND WATCH:
+  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Homework Links
