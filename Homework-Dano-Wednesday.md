@@ -18,11 +18,12 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Jazz.Computer - http://jazz.computer/
   * Fibers - http://variable.io/fibers/
   * Wired UK 09 / DNA data vis - http://blog.blprnt.com/blog/blprnt/wired-uk-july-09-visualizing-a-nations-dna
+
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
 
 #### Questions ([example questions](Example-Questions))
-* question
+* Why can't we declare the variable values when we initialize it? -- Renata
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
@@ -36,6 +37,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
+* Renata Gaui - [documentation](http://www.gauirenata.com/2015/09/10/icm-week02/), [sketch](http://www.gauirenata.com/projects/renataweek02/)
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 
 ## Week 1
