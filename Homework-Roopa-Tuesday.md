@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there another way to upload files through the FTP server if you only have a free wordpress blog? Or is there another alternative? (eric)
 * Is there an inspect element function for within the p5 editor? Or, a way to add a grid that can help you when positioning objects? (Jasmine)
 * Is there an easier way to determine the coordinates for the placement of shapes, etc.? I guessed for most of mine. (Nikita)
-
+* How to fill the color within curves? Using bezierVertex or something else? I beg some hints.(Anqi Zhao)
 
 ### Add Your Homework
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
