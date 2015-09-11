@@ -43,3 +43,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yuchi Ma --[documentation](http://www.yuchima.com/2015/09/11/hello-pink-floyd/), [Dark Side](http://www.yuchima.com/projects/dark%20side/)
 * Fan-Hao Tseng -- [documentation](http://www.haodoyouturnthison.com/2015/09/icm_hw1-dilemma/) , [sketch] (http://www.haodoyouturnthison.com/ICM/Week1_Hao_dilema/)
 * Olivia Cueva -- [sketch](http://cuevainteractive.com/triangle%20sketch/); [code](http://www.cuevainteractive.com/?cat=14)
+* Ying He --[Documentation](http://www.heying.info/alexander-calder_icm-week-1/);[Alexander Calder](http://heying.info/heying_week1/)
