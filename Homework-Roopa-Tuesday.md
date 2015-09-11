@@ -56,4 +56,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nilomee Jesrani -- [Documentation](http://www.nilomeejesrani.com/itp/2015/09/11/computational-media-assignment-1/),[Sketch]___
 * Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=44), [sketch](http://www.aaronparsekian.com/projects/ICMassignment1/)
 * Nicola Carpeggiani -- [documentation](http://www.nicolacarpeggiani.com/?p=79), [sketch](http:www.nicolacarpeggiani.com/wp-content/uploads/2015/09/Screen-Shot-2015-09-11-at-11.54.38.png)
-* Andrew Telichan-Phillips -- [documentation](http://www.http://telichan.com/homework-1/), [sketch](ftp://anon%40telichan.com:anon0@telichan.com/ATP_ICM_hw1.3.zip)
+* Andrew Telichan-Phillips -- [documentation](http://www.http://telichan.com/homework-1/), [sketch](ftp://anon%40telichan.com:anon0@telichan.com/ME_ATP_hw1)
