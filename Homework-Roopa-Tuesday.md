@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * What do each of the numbers in the code for a curve stand for?
-* How do arcs work? (I think it's the same question as above) Did a bunch of googling, but still not getting fully getting it. (Lisa)
+* How do arcs work? (I think it's the same question as above) Did a bunch of googling, but still not fully getting it. (Lisa)
 
 ### Add Your Homework
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
@@ -35,3 +35,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Naoki Ishizuka -- [documentation](http://www.naokiishizuka.com/?p=50), [sketch](http://www.naokiishizuka.com/projects/icm/first_assignment/) -- any other comments
 
 * Kasia Pilat -- [documentation](https://icmkasia.edublogs.org/2015/09/10/assignment-one/), [sketch](http://www.kasia.dreamhosters.com/homework/homework_1/)
+
+* Lisa Jamhoury -- [documentation](http://lmj.io/whale-in-p5/), [sketch](http://lmj.io/projects/icm/09102015/week_1/)
