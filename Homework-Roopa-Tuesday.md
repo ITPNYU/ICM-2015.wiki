@@ -7,6 +7,38 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' shared Dropbox folder. 
 
+## Week 2
+1. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+
+2.  [Start looking](https://github.com/ITPNYU/ICM-2015/wiki/Projects) for computational that interests you.  Add links below.
+*ooh la la
+  * Jazz.Computer - http://jazz.computer/
+  * Fibers - http://variable.io/fibers/
+  * Wired UK 09 / DNA data vis - http://blog.blprnt.com/blog/blprnt/wired-uk-july-09-visualizing-a-nations-dna
+
+2. READ AND WATCH:
+  * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
+
+#### Questions ([example questions](Example-Questions))
+* add a question here
+
+#### Pairs 
+Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
+* Nilomee and Nicola
+* Sicong and Aaron
+* Xinyao and Eric
+* Jasmine and Serena
+* Andrew and Nikita
+* Kasia and Lisa
+* Adi and Angie
+* Naoki and Madeline
+
+#### Add your homework here
+* Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
+
 ## Week 1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
