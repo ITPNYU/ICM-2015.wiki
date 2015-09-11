@@ -13,7 +13,12 @@ A big part of learning at ITP is learning from each other. So share your work an
   * One element that is different every time you run the sketch.
 
 2. READ AND WATCH:
-  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+  * These are not required, just watch if you find them helpful!
+  * [Variatian basics](https://vimeo.com/channels/learningp5js/138327548)
+  * [Create your own variables](https://vimeo.com/channels/learningp5js/138331676)
+  * [Objects in JS](https://vimeo.com/channels/learningp5js/138327558)
+  * [random() function](https://vimeo.com/channels/learningp5js/138327559)
+  * [map() function](https://vimeo.com/channels/learningp5js/138331801)
 
 #### Questions ([example questions](Example-Questions))
 * question
