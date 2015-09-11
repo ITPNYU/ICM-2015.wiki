@@ -14,7 +14,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 2. READ AND WATCH:
   * These are not required, just watch if you find them helpful!
-  * [Variatian basics](https://vimeo.com/channels/learningp5js/138327548)
+  * [Variation basics: setup, draw, events, mouseX, mouseY](https://vimeo.com/channels/learningp5js/138327548)
   * [Create your own variables](https://vimeo.com/channels/learningp5js/138331676)
   * [Objects in JS](https://vimeo.com/channels/learningp5js/138327558)
   * [random() function](https://vimeo.com/channels/learningp5js/138327559)
