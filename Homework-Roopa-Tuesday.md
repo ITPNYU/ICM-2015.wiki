@@ -78,7 +78,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Lisa Jamhoury -- [documentation](http://lmj.io/whale-in-p5/), [sketch](http://lmj.io/projects/icm/09102015/week_1/)
 * Sicong Chen -- [documentation](http://www.sicongchen.com/), [sketch]
 (http://www.sicongchen.com/2015/09/11/first-week-homework/‎)
-* Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/10/thegirl-theicecreamcone/), [sketch](http://www.bucketlistxdesign.com/wp-content/uploads/2015/09/ICM-HW1-for-blog-1024x631.jpg) -- Please let me know your thoughts. Thx :)
+* Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/10/thegirl-theicecreamcone/), [sketch](http://bucketlistxdesign.com/HW1_YuanXue/) -- Please let me know your thoughts. Thx :)
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/11/coding-myself/), [sketch](https://ericfrenchmonge.files.wordpress.com/2015/09/screen-shot-2015-09-10-at-11-06-04-pm.png)
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/128824050808/assignment-one), [sketch](http://jasmineclee.net/projects/icm/assignment1/)
 * Anqi Zhao -- [documentation](http://angelinazhao.com/week1_HW/week1_HW.html),[sketch] (http://angelinazhao.com/week1_HW/)
