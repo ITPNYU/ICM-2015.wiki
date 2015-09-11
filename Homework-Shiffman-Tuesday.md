@@ -35,4 +35,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chino Kim -- http://itp.chino.kim/icm/icmweek1/
 * Jen Kagan -- [documentation](http://www.jkitppit.com/2015/09/09/static-screen-sketch/), [cyberduck duck sketch](http://jkitppit.com/icm/150909_duck/index.html)
 * Nai-Chen Yang --[documentation](http://www.ync616.com/2015/09/10/icmweek1_how-i-became-an-ancient-woman/) , [sketch] (http://ync616.com/ICM_NCYweek1/)
+
 *Angela Perrone --  [Francis the Poodle] (http://angelaitp.com/PROJECTS/ICMHomeWorkWeek1.js/)
