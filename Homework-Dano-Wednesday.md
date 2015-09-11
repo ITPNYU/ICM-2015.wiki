@@ -15,7 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 2.  [Start looking](https://github.com/ITPNYU/ICM-2015/wiki/Projects) for computational that interests you.  Add links below.
 *ooh la la
-*Jazz.Computer - http://jazz.computer/
+  * Jazz.Computer - http://jazz.computer/
 
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
