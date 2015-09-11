@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Angela Perrone - I am having trouble with the arc () function and understanding start and end numbers and how they relate to PI and QUARTER_PI etc. Why can't I put in PI+30 and get PI plus 30 radions or what not?
 * Chino Kim - Could you explain what is happening in the colorMode() examples on the p5 reference page?
 * Jen Kagan - How do you make things happen in sequence? I edited the p5 Loop reference to make a bar move from the bottom of the page to the top. After it reaches the top, I want another bar to the right of the first bar to move from the bottom of the page to the top. I couldn't figure out how to end one loop and start another one. Or, to stay with the shapes, how could I make one shape appear, then disappear, then make a different shape appear in the same canvas, etc.?
+* Olivia Cueva - Can you make colors glitter or shimmer? Is there a ways to create a sort of hologram effect on the coloring? 
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/) -- any other comments
@@ -41,3 +42,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Leon Eckert -- documentation yet to come, [self portrait at london graduation](http://itp.leoneckert.com/icm/week1/)
 * Yuchi Ma --[documentation](http://www.yuchima.com/2015/09/11/hello-pink-floyd/), [Dark Side](http://www.yuchima.com/projects/dark%20side/)
 * Fan-Hao Tseng -- [documentation](http://www.haodoyouturnthison.com/2015/09/icm_hw1-dilemma/) , [sketch] (http://www.haodoyouturnthison.com/ICM/Week1_Hao_dilema/)
+* Olivia Cueva -- [sketch](http://cuevainteractive.com/triangle%20sketch/); documentation blog post on the way. 
