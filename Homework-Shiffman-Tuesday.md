@@ -64,5 +64,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ying He --[Documentation](http://www.heying.info/alexander-calder_icm-week-1/);[Alexander Calder](http://heying.info/heying_week1/)
 * Gal Nissim -- [sketch](http://galnissim.github.io/1/); [code](https://github.com/GalNissim/1/blob/gh-pages/sketch.js)
 * Yun Li --documentation yet to come,[sketch](http://www.yunllii.com/Portrait/);
-* Viniyata - http://itp.viniyatapany.com/?p=53&preview=true
+* Viniyata - [Goal](http://itp.viniyatapany.com/icm/week1/)
 
