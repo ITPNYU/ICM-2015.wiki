@@ -36,5 +36,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kasia Pilat -- [documentation](https://icmkasia.edublogs.org/2015/09/10/assignment-one/), [sketch](http://www.kasia.dreamhosters.com/homework/homework_1/)
 * Lisa Jamhoury -- [documentation](http://lmj.io/whale-in-p5/), [sketch](http://lmj.io/projects/icm/09102015/week_1/)
 * Sicong Chen -- [documentation](http://www.sicongchen.com/), [sketch]
+* Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/10/thegirl-theicecreamcone/),[sketch](http://www.bucketlistxdesign.com/wp-content/uploads/2015/09/ICM-HW1-for-blog-1024x631.jpg)
 
 
