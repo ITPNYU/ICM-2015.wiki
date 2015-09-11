@@ -6,6 +6,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 4. Post your sketch online.
 
+## Week 2
+1. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+
+2. READ AND WATCH:
+  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Homework Links
+* 
+
 ## Week 1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
@@ -51,17 +66,3 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Boo](http://emmanuelklein.com/Classes/ICM/HW1/)
 * Lindsey Johnson -- [Lindsey ITP](http://www.itp.lindseyfrances.com/2015/09/09/icm-first-impressions/), [Space](http://www.itp.lindseyfrances.com/ICM/Week1/)
 * Serena Parr -- [blog post,](http://serenaparr.com/itp/2015/09/08/icm-week-1/) [snowman](http://serenaparr.com/projects/itp/icm/serena_week1/)
-
-## Week 2
-1. Create a sketch that includes (all of these):
-  * One element controlled by the mouse.
-  * One element that changes over time, independently of the mouse.
-  * One element that is different every time you run the sketch.
-
-2. READ AND WATCH:
-  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
-
-#### Questions ([example questions](Example-Questions))
-* question
-
-#### Homework Links
