@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/) -- any other comments
-* DOO YON KIM - [SKETCH](http://doyoki.com/project/icm/icm_week1/), [BLOG](https://doohickyy.wordpress.com/category/intro2icm/) http://doyoki.com/project/icm/icm_week1/
+* DOO YON KIM - [SKETCH](http://doyoki.com/project/icm/icm_week1/), [BLOG](https://doohickyy.wordpress.com/category/intro2icm/) 
          
 * Chino Kim -- http://itp.chino.kim/icm/icmweek1/
 * Jen Kagan -- [documentation](http://www.jkitppit.com/2015/09/09/static-screen-sketch/), [cyberduck duck sketch](http://jkitppit.com/icm/150909_duck/index.html)
