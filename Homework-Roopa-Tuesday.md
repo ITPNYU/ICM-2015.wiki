@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * What do each of the numbers in the code for a curve stand for?
 * How do arcs work? (I think it's the same question as above) Did a bunch of googling, but still not fully getting it. (Lisa)
+* When your are about to finish up on your project and realize you want to move the entire drawing lower or to the bottom of your canvas, is there a way to move it without changing every single code? (Yuan Xue)
 
 ### Add Your Homework
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
