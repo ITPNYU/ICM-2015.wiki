@@ -45,3 +45,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Olivia Cueva -- [sketch](http://cuevainteractive.com/triangle%20sketch/); [code](http://www.cuevainteractive.com/?cat=14)
 * Ying He --[Documentation](http://www.heying.info/alexander-calder_icm-week-1/);[Alexander Calder](http://heying.info/heying_week1/)
 * Gal Nissim -- [sketch](http://galnissim.github.io/1/); [code](https://github.com/GalNissim/1/blob/gh-pages/sketch.js)
+* Yun Li --[sketch](http://www.yunllii.com/Portrait/);
