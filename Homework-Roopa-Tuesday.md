@@ -28,10 +28,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * What do each of the numbers in the code for a curve stand for?
 * How do arcs work? (I think it's the same question as above) Did a bunch of googling, but still not fully getting it. (Lisa)
+*With arcs, is there was a way create a "fill all" in between two open arcs that are within a larger shape? (madeline) or an order of operations to remember?
 * When your are about to finish up on your project and realize you want to move the entire drawing lower or to the bottom of your canvas, is there a way to move it without changing every single code? (Yuan Xue)
 * Is there another way to upload files through the FTP server if you only have a free wordpress blog? Or is there another alternative? (eric)
 * Is there an inspect element function for within the p5 editor? Or, a way to add a grid that can help you when positioning objects? (Jasmine)
 * Is there an easier way to determine the coordinates for the placement of shapes, etc.? I guessed for most of mine. (Nikita)
+
 
 ### Add Your Homework
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
