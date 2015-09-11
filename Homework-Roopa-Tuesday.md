@@ -43,4 +43,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/11/coding-myself/), [sketch](https://ericfrenchmonge.files.wordpress.com/2015/09/screen-shot-2015-09-10-at-11-06-04-pm.png)
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/128824050808/assignment-one), [sketch](http://www.jasmineclee.net/assignment1/)
 * Anqi Zhao -- [sketch] (http://angelinazhao.com/week1_HW/)
-* Nikita Huggins -- [documentation](), [sketch] (http://www.nikitahuggins.com/Projects/ICM/Homework1/) -- Wish I had more time to make this more realistic.
+* Nikita Huggins -- [documentation]( http://www.nikitahuggins.com/2015/09/11/2d-primitive-shapes/), [sketch] (http://www.nikitahuggins.com/Projects/ICM/Homework1/) -- Wish I had more time to make this more realistic.
