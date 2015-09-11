@@ -3,7 +3,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 1. Do your assignment.
 2. Contribute a question.
-3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+[code](http://www.cuevainteractive.com/?cat=14)3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 4. Post your sketch online.
 
 ## Week 1
@@ -42,4 +42,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Leon Eckert -- documentation yet to come, [self portrait at london graduation](http://itp.leoneckert.com/icm/week1/)
 * Yuchi Ma --[documentation](http://www.yuchima.com/2015/09/11/hello-pink-floyd/), [Dark Side](http://www.yuchima.com/projects/dark%20side/)
 * Fan-Hao Tseng -- [documentation](http://www.haodoyouturnthison.com/2015/09/icm_hw1-dilemma/) , [sketch] (http://www.haodoyouturnthison.com/ICM/Week1_Hao_dilema/)
-* Olivia Cueva -- [sketch](http://cuevainteractive.com/triangle%20sketch/); documentation blog post on the way. 
+* Olivia Cueva -- [sketch](http://cuevainteractive.com/triangle%20sketch/); [code](http://www.cuevainteractive.com/?cat=14)
