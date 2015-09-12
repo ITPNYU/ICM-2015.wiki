@@ -13,7 +13,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * One element that changes over time, independently of the mouse.
   * One element that is different every time you run the sketch.
 
-2.  [Start looking](https://github.com/ITPNYU/ICM-2015/wiki/Projects) for computational that interests you.  Add links below.
+2.  [Start looking](https://github.com/ITPNYU/ICM-2015/wiki/Projects) for computational projects that interest or inspire you.  Add links below.
   * Staggering Beauty - http://www.staggeringbeauty.com/
   * Jazz.Computer - http://jazz.computer/
   * Fibers - http://variable.io/fibers/
