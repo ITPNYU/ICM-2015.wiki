@@ -33,7 +33,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Jasmine and Serena
 * Andrew and Nikita
 * Kasia and Lisa
-* Adi and Angie
+* Adi and Anqi
 * Naoki and Madeline
 
 #### Add your homework here
