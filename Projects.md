@@ -62,6 +62,8 @@
 * [Face2Facebook](http://www.face-to-facebook.net/index.php), Paolo Cirio, Alessandro Ludivico
 * [Graffiti Research Lab](http://www.graffitiresearchlab.com)
 * [Newstweak](http://www.newstweak.org), Julian Oliver
+* [Future of Storytelling](http://futureofstorytelling.org/), Xuhui Xu
+
 
 ### Text / Typography
 * [Sosolimited](http://sosolimited.com/reconstitution/)
