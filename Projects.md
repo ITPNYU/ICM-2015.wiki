@@ -20,6 +20,7 @@
 * [Nuage Vert](http://hehe.org2.free.fr/?language=en), Hehe
 * [Dear Data](http://www.dear-data.com/), Georgia Luipi and Stephanie Posavec
 * [NYC Street Trees](http://jillhubley.com/project/nyctrees/)
+* [Urban Layers](http://io.morphocode.com/urban-layers/)
 
 ### Crowdsourcing
 * [Bicycle Built for 2000](http://www.bicyclebuiltfortwothousand.com/) and [Sheep Market](http://www.thesheepmarket.com/), Aaron Koblin
@@ -32,12 +33,14 @@
 * [Scrollables by Filippo Vanucci](http://www.filippovanucci.com/work/scrollables/) (ITP alum)
 * [Key fleas](http://www.creativeapplications.net/processing/keyfleas-interactive-augmented-projection-by-miles-peyton/), Miles Peyton
 * [Color the Temple](https://www.youtube.com/watch?v=coef0Mk_xCU&feature=youtu.be)
+* [Recalling 1993](http://www.adweek.com/adfreak/droga5s-recalling-1993-project-turns-nyc-pay-phones-geo-located-time-capsules-148159)
 
 ### Fabrication
  * [Nervous System](http://n-e-r-v-o-u-s.com/)
  * [Filament Sculptures](http://www.liaworks.com/theprojects/filament-sculptures/)
  * [Mary Huang Continuum](http://www.rhymeandreasoncreative.com/portfolio/index.php?project=continuum)
  * [Neri Oxman](http://www.creativeapplications.net/objects/wanderers-digitally-grown-3d-printed-wearables-that-could-embed-living-matter/)
+ * [Augmented Reality Sandbox](http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/)
 
 ### Motion Graphics
 * [Robert Hodgin](http://flight404.com/)
