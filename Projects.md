@@ -19,6 +19,7 @@
 * [Zoe Fraade-Blanar's "Current" visualization](http://www.binaryspark.com/current/) (ITP alum)
 * [Nuage Vert](http://hehe.org2.free.fr/?language=en), Hehe
 * [Dear Data](http://www.dear-data.com/), Georgia Luipi and Stephanie Posavec
+* [NYC Street Trees](http://jillhubley.com/project/nyctrees/)
 
 ### Crowdsourcing
 * [Bicycle Built for 2000](http://www.bicyclebuiltfortwothousand.com/) and [Sheep Market](http://www.thesheepmarket.com/), Aaron Koblin
