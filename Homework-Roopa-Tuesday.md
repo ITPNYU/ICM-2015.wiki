@@ -83,7 +83,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/128824050808/assignment-one), [sketch](http://jasmineclee.net/projects/icm/assignment1/)
 * Anqi Zhao -- [documentation](http://angelinazhao.com/week1_HW/week1_HW.html),[sketch] (http://angelinazhao.com/week1_HW/)
 * Nikita Huggins -- [documentation]( http://www.nikitahuggins.com/2015/09/11/2d-primitive-shapes/), [sketch] (http://www.nikitahuggins.com/Projects/ICM/Homework1/) -- Wish I had more time to make this more realistic.
-* Xinyao Wang -- [documentation]( http://www.wangxinyao-design.com/?p=19&preview=true), [sketch] (http://www.wangxinyao-design.com/wp-content/uploads/2015/09/sketch.js)
+* Xinyao Wang -- [documentation]( http://www.wangxinyao-design.com/?p=19&preview=true), [sketch] (http://www.wangxinyao-design.com/icm/week1)
 * Madeline Welsh -- [documentation] (http://www.madelinewelsh.com/2015/09/11/icm-week-1-pizza-pizza/), [sketch] (http://madelinewelsh.com/projects/homework_1/)
 * Nilomee Jesrani -- [Documentation](http://www.nilomeejesrani.com/itp/2015/09/11/computational-media-assignment-1/),[Sketch]___
 * Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=44), [sketch](http://www.aaronparsekian.com/projects/ICMassignment1/)
