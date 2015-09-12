@@ -24,6 +24,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 #### Homework Links
+Doo Yon Kim : [Sketch](http://www.doyoki.com/project/icm/icm_week2/)
+
+
+
 ## Week 1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
