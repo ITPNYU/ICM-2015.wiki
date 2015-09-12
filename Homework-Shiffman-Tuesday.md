@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 #### Homework Links
-Doo Yon Kim : [Sketch](http://www.doyoki.com/project/icm/icm_week2/)
+Doo Yon Kim : [Sketch](http://www.doyoki.com/project/icm/icm_week2/) [Code,Blog](https://doohickyy.wordpress.com/2015/09/12/50/)
 
 
 
