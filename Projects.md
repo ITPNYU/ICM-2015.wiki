@@ -52,7 +52,6 @@
 * [Jennifer Steinkamp](http://jsteinkamp.com/)
 * [Joanie Lemercier](http://joanielemercier.com/projects/)
 * [Advection by Robert Seidel](https://vimeo.com/78254212)
-### Other(?)
 * [Kinograph](http://mepler.com/Kinograph) by Matt Epler
 
 ### Performance
