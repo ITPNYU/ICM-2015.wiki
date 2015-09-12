@@ -116,4 +116,4 @@ sketch: http://bit.ly/1ieSIpT
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 * Kendra - [documentation](http://facebook.com), [sketch](http://) - any other comments
-* Jed Watson - [documentation], [sketch](http://www.jeddwatson.com/Projects%20ICM/watson_week_2_ICM/) - Working on the documentation
+* Jed Watson - [documentation](http://www.jeddwatson.com/2015/09/12/week-2-icm/), [sketch](http://www.jeddwatson.com/Projects%20ICM/watson_week_2_ICM/) - Working on the documentation
