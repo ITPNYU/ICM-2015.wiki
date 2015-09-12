@@ -63,6 +63,7 @@
 * [Graffiti Research Lab](http://www.graffitiresearchlab.com)
 * [Newstweak](http://www.newstweak.org), Julian Oliver
 * [Future of Storytelling](http://futureofstorytelling.org/), Xuhui Xu
+* [Hologram Desktop](http://www.tomsguide.com/us/Microsoft-Holodesk-Hologram-3D-Interaction,news-12963.html)
 
 
 ### Text / Typography
