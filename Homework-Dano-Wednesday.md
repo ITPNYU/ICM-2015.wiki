@@ -40,7 +40,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
 * Renata Gaui - [documentation](http://www.gauirenata.com/2015/09/10/icm-week02/), [sketch](http://www.gauirenata.com/projects/renataweek02/)
-* Your Name - [documentation](http://), [sketch](http://) - any other comments
+* Eve Weinberg - http://itpblog.evejweinberg.com/category/icm/
 
 ## Week 1
 * SET UP:
