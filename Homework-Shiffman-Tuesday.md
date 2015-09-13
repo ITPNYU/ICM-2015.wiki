@@ -69,4 +69,4 @@ Doo Yon Kim : [Sketch](http://www.doyoki.com/project/icm/icm_week2/), [Code&Blog
 * Gal Nissim -- [sketch](http://galnissim.github.io/1/); [code](https://github.com/GalNissim/1/blob/gh-pages/sketch.js)
 * Yun Li --documentation yet to come,[sketch](http://www.yunllii.com/Portrait/);
 * Viniyata - [Goal](http://itp.viniyatapany.com/icm/week1/)
-
+* Chelsea - [documentation](http://www.chelseapfohl.nyc/2015/09/13/icm-animated-sketch/)
