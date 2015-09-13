@@ -18,6 +18,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Jazz.Computer - http://jazz.computer/
   * Fibers - http://variable.io/fibers/
   * Wired UK 09 / DNA data vis - http://blog.blprnt.com/blog/blprnt/wired-uk-july-09-visualizing-a-nations-dna
+  * Google's new project. - http://bit.ly/1MC9Jnd - Ondina
+  * Projection-Mapped Performances - http://bit.ly/1L9tfJv - Ondina
 
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
