@@ -26,6 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * Why can't we declare the variable values when we initialize it? -- Renata
+* How can I access information (such as weather) from websites? -- Aaron
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
