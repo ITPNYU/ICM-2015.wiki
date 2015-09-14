@@ -69,3 +69,4 @@ Homework Links
 
 4. Links/Inspiration/Examples (Contribute at least 1 link below)
  * [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
+ * [Loved](http://www.kongregate.com/games/alexanderocias/loved) and [Antichamber](https://www.youtube.com/watch?v=pRBySyYITfY)
