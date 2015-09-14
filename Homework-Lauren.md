@@ -117,6 +117,7 @@ sketch: http://bit.ly/1ieSIpT
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 * Nicole He - [documentation](http://nicole.pizza/itp/2015/09/13/icm-week-2-the-beach/), [sketch](http://nicole.pizza/itp/icm/week2-beach/)
 * Yiting Liu - [documentation](http://www.yitingliu.com/icm/icm-week2-homework/), [sketch](http://www.yitingliu.com/icm/week2_homework)
+* Regina Vetka - [documentation](http://www.blog.reginavetka.com/2015/09/14/animation-i/),[sketch](http://www.blog.reginavetka.com/projects/animation/) 
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
