@@ -107,11 +107,13 @@ sketch: http://bit.ly/1ieSIpT
   * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
 
 #### Questions ([example questions](Example-Questions))
-* question
+* How can I make something move randomly without it jumping around crazily? - Nicole
+* Is there a way to make a color gradient that's not as blocky as lerpColor()? - Nicole
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
+* Nicole He - [documentation](http://nicole.pizza/itp/2015/09/13/icm-week-2-the-beach/), [sketch](http://nicole.pizza/itp/icm/week2-beach/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
