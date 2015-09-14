@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nai-Chen --
 * Angela --
 * Yue Zhang --
-* Leon --
+* Leon -- [sketch](http://itp.leoneckert.com/icm/week2/) ,[documentation](https://github.com/leoneckert/week2_sketch/blob/master/sketch.js)
 * Yuchi --
 * Olivia --
 * Ying --
