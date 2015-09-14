@@ -114,6 +114,7 @@ sketch: http://bit.ly/1ieSIpT
 **Section 2 (12:10pm to 2:40pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 * Nicole He - [documentation](http://nicole.pizza/itp/2015/09/13/icm-week-2-the-beach/), [sketch](http://nicole.pizza/itp/icm/week2-beach/)
+* Yiting Liu - [documentation](http://www.yitingliu.com/icm/icm-week2-homework/), [sketch](http://www.yitingliu.com/icm/week2_homework)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
