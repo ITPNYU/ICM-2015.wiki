@@ -25,6 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * add a question here
+* can we only use RGB color to select/define colors in p5.js? Nikita
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
@@ -39,6 +40,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 
 #### Add your homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
+* Nikita Huggins -- [documentation](http://www.nikitahuggins.com/animation-with-p5-js/), [sketch]  (http://nikitahuggins.com/Projects/ICM/Homework2_Nikita/) -- I am in the process of adding to this sketch (fyi).
 
 ## Week 1
 * SET UP:
