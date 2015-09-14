@@ -26,6 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * add a question here
 - Is only RGB color used to select/define colors in p5.js? Nikita
+* Is there a way for p5 to count how many times an element (i.e. a sphere) appears? For example, if I wanted 600 spheres to appear and then stop when it got to that limit, how could I make that happen? (Kasia)
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
@@ -41,6 +42,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 #### Add your homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
 * Nikita Huggins -- [documentation](http://www.nikitahuggins.com/animation-with-p5-js), [sketch]  (http://nikitahuggins.com/Projects/ICM/Homework2_Nikita/) -- I am in the process of adding to this sketch.
+* Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/09/14/itp-assignment-2/), [sketch](http://kasia.dreamhosters.com/homework/homework_2/homework_02_1/homework_02_1/)
 
 ## Week 1
 * SET UP:
