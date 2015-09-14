@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * add a question here
-* can we only use RGB color to select/define colors in p5.js? Nikita
+- Is only RGB color used to select/define colors in p5.js? Nikita
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
