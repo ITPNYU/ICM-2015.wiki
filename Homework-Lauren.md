@@ -109,6 +109,8 @@ sketch: http://bit.ly/1ieSIpT
 #### Questions ([example questions](Example-Questions))
 * How can I make something move randomly without it jumping around crazily? - Nicole
 * Is there a way to make a color gradient that's not as blocky as lerpColor()? - Nicole
+* How to restart the program in a easy way? - Xuhui
+  By the way, Nicole's work is awesome!
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
