@@ -19,6 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Fibers - http://variable.io/fibers/
   * Wired UK 09 / DNA data vis - http://blog.blprnt.com/blog/blprnt/wired-uk-july-09-visualizing-a-nations-dna
   * Cell Flight (works best on your phone) - http://cell-flight.com/
+  * Out of Sight, Out of Mind - http://drones.pitchinteractive.com/
 
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
