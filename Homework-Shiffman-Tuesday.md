@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yue Zhang --http://carrie-yuezhang.com/binge/
 * Leon -- [sketch](http://itp.leoneckert.com/icm/week2/) ,[documentation](https://github.com/leoneckert/week2_sketch/blob/master/sketch.js)
 * Yuchi --[sketch](http://yuchima.com/projects/week2/)
-* Olivia --[having trouble accessing my live link], [code](http://www.cuevainteractive.com/?p=84)
+* Olivia --[having trouble accessing my live link], [code](https://gist.github.com/8edd62995d06191b9ba8.git)
 * Ying --[Erase Alexander Calder](http://heying.info/heying_icm_week2_02) , [blog](http://www.heying.info/play-with-alexander-calder_icm-week-2/)
 * Gal --
 * Yun --[sketch](http://www.yunllii.com/ICM/week2/),[Code](https://gist.github.com/yunllii/d4ae391a36e0309046a5)
