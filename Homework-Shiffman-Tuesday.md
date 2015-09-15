@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ](http://www.haodoyouturnthison.com/2015/09/icm_hw1-animation/)
 * Chino -- http://itp.chino.kim/icm/icmweek2/
 * Jen -- [sketch](http://jkitppit.com/icm/150912_periwinkle_block_in_thunderstorm/), [documentation](http://www.jkitppit.com/2015/09/13/61/)
-* Nai-Chen --[blog]（http://www.ync616.com/2015/09/15/icmweek2_colorful-icarus/）, [sketch] （http://www.ync616.com/Star/） 
+* Nai-Chen --[blog](http://www.ync616.com/2015/09/15/icmweek2_colorful-icarus/), [sketch] （http://www.ync616.com/Star/） 
 * Angela -- [blog](http://www.angelaitp.com/category/icm/), [sketch] (http://angelaitp.com/PROJECTS/Week2Full/)
 * Yue Zhang --http://carrie-yuezhang.com/binge/
 * Leon -- [sketch](http://itp.leoneckert.com/icm/week2/) ,[documentation](https://github.com/leoneckert/week2_sketch/blob/master/sketch.js)
