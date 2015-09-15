@@ -93,6 +93,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * I couldn't figure out how to select colors more accurately. I tried combinations of RGB, but is their a way to have a color picker to be able to illustrate something more complex?
 * How to draw an arc using the half_pi argument. Does an additional function need to be called to use this?
 * Why doesn't online documentation designate limits of xy values in 2D space?  would be helpful... 
+* How do the Bezier curves work? //Adi
 
 
 ### Add Your Homework
@@ -113,3 +114,4 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=44), [sketch](http://www.aaronparsekian.com/projects/ICMassignment1/)
 * Nicola Carpeggiani -- [documentation](http://www.nicolacarpeggiani.com/?p=79), [sketch](http:www.nicolacarpeggiani.com/wp-content/uploads/2015/09/Screen-Shot-2015-09-11-at-11.54.38.png)
 * Andrew Telichan-Phillips -- [documentation](http://www.http://telichan.com/homework-1/), [sketch](ftp://anon%40telichan.com:anon0@telichan.com/ME_ATP_hw1)
+* Adi Wiedersheim -- [documentation] (http://www.chivaches.com/2015/09/15/icmweek-1/)
