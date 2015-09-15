@@ -22,7 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * question
-* Angela -- How can you do the mouseX,mouseY feature with a square or quad...? I feel like the answer is easy and I'm just not seeing it. 
+* Angela -- How can you do the mouseX,mouseY feature with a square or quad...? I feel like the answer is easy and I'm just not seeing it. Also related...how can we have multiple shapes moving simultaneously with each other?
 
 #### Homework Links
 * Doo Yon Kim : [Sketch(Changed2)At the bottom of the post](http://www.doyoki.com/2015/09/14/icm/), [Code&Blog](https://doohickyy.wordpress.com/2015/09/12/50/)
