@@ -47,6 +47,8 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Eve Weinberg - http://itpblog.evejweinberg.com/category/icm/
 * Satbir - [documentation] (http://www.ssmultani.com/2015/09/14/week-2-stuff-that-changes/), [sketch] (http://ssmultani.com/ICM/week2_hw/)
 * Ondina - [documentation] (http://ondinafrate.com/2015/09/13/the-only-thing-thats-changed-is-everything/), [sketch] (http://ondinafrate.com/icm/ICM_Homework_2/)
+
+
 ## Week 1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
