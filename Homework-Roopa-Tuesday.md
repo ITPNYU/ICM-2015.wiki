@@ -63,6 +63,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Angie Zhao -- [documentation], [sketch] (http://angelinazhao.com/Week2_HW/)
 * Adi Wiedersheim -- [documentation] (http://www.chivaches.com/2015/09/15/icmweek2/), [sketch] (http://www.chivaches.com/wp-content/uploads/2015/09/sketch.js## Week 1)
 * Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=60), [sketch](http://www.aaronparsekian.com/projects/ICMassignment2/) 
+* Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/15/exploding-shapes/), [sketch] 
 
 ## Week 1
 * SET UP:
