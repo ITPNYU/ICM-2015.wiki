@@ -16,7 +16,13 @@ A big part of learning at ITP is learning from each other. So share your work an
   * One element that is different every time you run the sketch.
 
 3. READ AND WATCH:
-  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+  * These are not required, just watch if you find them helpful!
+  * [Variation basics: setup, draw, events, mouseX, mouseY](https://vimeo.com/channels/learningp5js/138327548)
+  * [Create your own variables](https://vimeo.com/channels/learningp5js/138331676)
+  * [Objects in JS](https://vimeo.com/channels/learningp5js/138327558)
+  * [random() function](https://vimeo.com/channels/learningp5js/138327559)
+  * [map() function](https://vimeo.com/channels/learningp5js/138331801)
+
 
 #### Questions ([example questions](Example-Questions))
 * How can I make something move randomly without it jumping around crazily? - Nicole
@@ -45,11 +51,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. DO: 
   * Create a portrait of your neighbor. Use **only** 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your canvas.
 
-3. READ AND WATCH:
-  * [Uploading your sketch - video tutorial](https://vimeo.com/137501397)
-  * [Uploading your sketch - notes](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
-  * [Optional supplementary reading/viewing (week 1)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-1)
-
+3. READ AND WATCH (if helpful):
+   * [Uploading your sketch](https://vimeo.com/137501397)
+   * [Uploading your sketch - notes](https://github.com/ITPNYU/ICM-2015/wiki/SFTP-Tutorial)
+   * [Drawing Shapes](https://vimeo.com/137979314)
+   * [Color Basics](https://vimeo.com/137979312)
+   * [Optional supplementary reading/viewing (week 1)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-1)
 
 #### Questions ([example questions](Example-Questions))
 * When working with Arcs, is there a way (perhaps simple geometry, or Euclidean space?), to easily rotate the arc 90 degrees, or flip it 180 degrees? For example if I have an arc as
