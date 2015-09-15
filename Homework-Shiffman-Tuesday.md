@@ -25,6 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Angela -- How can you do the mouseX,mouseY feature with a square or quad...? I feel like the answer is easy and I'm just not seeing it. Also related...how can we have multiple shapes moving simultaneously with each other?
 * Chino -- So I have one component in my sketch that's technically different each time the program starts but it's constantly changing as the program runs. How do you make something static that is random each time you start? When I try to run random() outside of the draw() loop, I get "Uncaught ReferenceError: random is not defined," but when I run it inside the draw() loop it's constantly changing.
 * Skylar -- What is the best and most efficient way to have a randomization in the sizes of my shapes?
+* Chelsea -- I played around with but had trouble generating a way to make a shape go thru a color range when the mouse is hovered. Any ideas?
 
 #### Homework Links
 * Doo Yon Kim : [Sketch(Changed2)At the bottom of the post](http://www.doyoki.com/2015/09/14/icm/), [Code&Blog](https://doohickyy.wordpress.com/2015/09/12/50/)
@@ -42,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Gal --
 * Yun --[sketch](http://www.yunllii.com/ICM/week2/)
 * Viniyata --
-* Chelsea --
+* Chelsea --http://www.chelseapfohl.nyc/category/itp1/icm/
 * Skylar -- [sketch](http://skylarjessenitp.com/sjessen_ICM_assignment2/) [blog](http://www.skylarjessenitp.com/intro-to-computational-media/)
 
 ## Week 1
