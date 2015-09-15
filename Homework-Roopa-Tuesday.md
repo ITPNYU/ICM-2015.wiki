@@ -48,6 +48,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/09/14/itp-assignment-2/), [sketch](http://kasia.dreamhosters.com/homework/homework_2/homework_02_2/)
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/129105997498/a-bunch-of-bouncing-things-assignment-2), [sketch](http://jasmineclee.net/projects/icm/assignment2/)
 * Naoki Ishizuka -- [documentation](http://www.naokiishizuka.com/?p=61), [sketch](http://www.naokiishizuka.com/projects/icm/second_assignment/) -- any other comments
+* Nicola Carpeggiani --[documentation](http://www.nicolacarpeggiani.com/?p=90), [sketch](http://http://www.nicolacarpeggiani.com/projects/ICM/week2/) -- 
 
 ## Week 1
 * SET UP:
