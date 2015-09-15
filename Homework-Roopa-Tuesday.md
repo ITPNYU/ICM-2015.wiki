@@ -26,7 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
 
 #### Questions ([example questions](Example-Questions))
-* add a question here
+* Can you make an object rotate whilst moving?//Adi
 - Is only RGB color used to select/define colors in p5.js? Nikita
 * Is there a way for p5 to count how many times an element (i.e. a sphere) appears? For example, if I wanted 600 spheres to appear and then stop when it got to that limit, how could I make that happen? (Kasia)
 * Is there a way to use noLoop()/loop() to affect some things but not affect others? (Jasmine)
@@ -35,8 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Can we create our own function? if so, how? (Yuan Serena Xue)
 * What is the difference between parameters, attributes and arguments? //Nilomee
 * How can I use a loop to make the same animation reflect in multiple places? Will this require temporary variables? //Nilomee 
-*Can you make an object rotate whilst moving?//Adi
-
+*
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
