@@ -23,6 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * question
 * Angela -- How can you do the mouseX,mouseY feature with a square or quad...? I feel like the answer is easy and I'm just not seeing it. Also related...how can we have multiple shapes moving simultaneously with each other?
+* Chino -- So I have one component in my sketch that's technically different each time the program starts but it's constantly changing as the program runs. How do you make something static that is random each time you start? When I try to run random() outside of the draw() loop, I get "Uncaught ReferenceError: random is not defined," but when I run it inside the draw() loop it's constantly changing.
 
 #### Homework Links
 * Doo Yon Kim : [Sketch(Changed2)At the bottom of the post](http://www.doyoki.com/2015/09/14/icm/), [Code&Blog](https://doohickyy.wordpress.com/2015/09/12/50/)
