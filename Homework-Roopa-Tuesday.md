@@ -60,7 +60,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Lisa Jamhoury -- [documentation](http://lmj.io/syria-just-numbers/), [sketch](http://lmj.io/projects/icm/09152015/week_2/)
 * Nilomee Jesrani -- [[documentation](http://www.nilomeejesrani.com/itp/2015/09/15/ computational-media-assignment2 /)]
 * Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/15/day-and-night/), [sketch](http://bucketlistxdesign.com/HW2_YuanXue/) -- click on the drinks if you want to get a refill! XD
-* Angie Zhao -- [documentation], [sketch] (http://angelinazhao.com/Week2_HW/)
+* Angie Zhao -- [documentation](http://angelinazhao.com/Week2_HW/My%20blog/week2_HW.html), [sketch] (http://angelinazhao.com/Week2_HW/)
 * Adi Wiedersheim -- [documentation] (http://www.chivaches.com/2015/09/15/icmweek2/), [sketch] (http://www.chivaches.com/wp-content/uploads/2015/09/sketch.js## Week 1)
 * Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=60), [sketch](http://www.aaronparsekian.com/projects/ICMassignment2/) 
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/15/exploding-shapes/), [sketch] 
