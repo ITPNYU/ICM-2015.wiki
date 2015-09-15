@@ -22,6 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Projection-Mapped Performances - http://bit.ly/1L9tfJv - Ondina
   * Tame Impala artwork for album covers and videos - https://www.youtube.com/watch?v=hefh9dFnChY
   * Chopin, Etude, opus 25 no. 1, A-flat major Visualized https://www.youtube.com/watch?t=99&v=BzNjgGvqBJw
+  * Who Wins the Nobel Prize http://www.fastcodesign.com/1671359/infographic-who-wins-the-nobel-prize#1
 
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
