@@ -50,6 +50,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Naoki Ishizuka -- [documentation](http://www.naokiishizuka.com/?p=61), [sketch](http://www.naokiishizuka.com/projects/icm/second_assignment/) -- any other comments
 * Nicola Carpeggiani --[documentation](http://www.nicolacarpeggiani.com/?p=90), [sketch](http://www.nicolacarpeggiani.com/projects/ICM/week2/) 
 * Xinyao Wang -- [documentation](), [sketch](http://wangxinyao-design.com/icm/assignment2/) 
+* Andrew Telichan -- [documentation](http://telichan.com/icm-homework-2/), [sketch](http://telichan.com/icm-homework-2/) 
 
 ## Week 1
 * SET UP:
