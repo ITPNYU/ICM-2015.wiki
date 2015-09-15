@@ -7,6 +7,36 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' shared Dropbox folder. 
 
+## Week 3
+* READ AND WATCH:
+   - ["Hackers and Painters"](http://www.paulgraham.com/hp.html) by Paul Graham
+   - [Videos 3.1 - 4.2](https://vimeo.com/channels/learningp5js/138935676) in the Learning p5.js series.
+
+* DO:
+   - Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. Some ideas:
+     - Recreate [Pong](http://en.wikipedia.org/wiki/Pong). Remember, start by thinking about all of the small elements you need in order to make the game and only combine them into a larger program when you have each part working.
+     - Create a GUI (Graphical User Interface). Some examples of elements you can build are buttons, sliders, and rollovers. [Examples on Github here.](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week3-exercises/Traditional%20GUI)
+     - Create an algorithmic design with simple parameters. A good model is 10PRINT based on the [examples provided here](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week3-exercises/10print). There is also a [nice discussion on the Processing forum](https://forum.processing.org/topic/challenge-processing-variations-of-10-print-chr-205-5-rnd-1-goto-10). You can also read the [10 Print book online as a PDF](http://10print.org/).
+     - Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
+     - Invent your own exercise related to animation and interaction.
+
+#### Questions ([example questions](Example-Questions))
+- Post your question here
+
+#### Pairs 
+Arrange to spend a half hour working side by side to start your assignments together.  You can do separate projects or continue on together with a single project.
+* Nilomee and Madeline
+* Sicong and Nicola
+* Xinyao and Aaron
+* Jasmine and Eric
+* Andrew and Serena
+* Kasia and Nikita
+* Adi and Lisa
+* Naoki and Angie
+
+#### Add your homework here
+* Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch]
+
 ## Week 2
 1. Create a sketch that includes (all of these):
   * One element controlled by the mouse.
