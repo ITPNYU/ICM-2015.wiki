@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Can we create our own function? if so, how? (Yuan Serena Xue)
 * What is the difference between parameters, attributes and arguments? //Nilomee
 * How can I use a loop to make the same animation reflect in multiple places? Will this require temporary variables? //Nilomee 
-*
+* Is there a way to reverse speed but randomize the degree at which the reverse happens? i.e. instead of -1*speed could you have it rotate and reverse at the same time? (madeline)
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
@@ -64,6 +64,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Adi Wiedersheim -- [documentation] (http://www.chivaches.com/2015/09/15/icmweek2/), [sketch] (http://www.chivaches.com/wp-content/uploads/2015/09/sketch.js## Week 1)
 * Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=60), [sketch](http://www.aaronparsekian.com/projects/ICMassignment2/) 
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/15/exploding-shapes/), [sketch] 
+* Madeline Welsh -- [documentation](http://www.madelinewelsh.com/2015/09/15/icm-week-two-follow-the-bouncing-ball/), [sketch] (http://www.madelinewelsh.com/projects/homework_2/)
 
 ## Week 1
 * SET UP:
