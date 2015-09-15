@@ -30,6 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a way for p5 to count how many times an element (i.e. a sphere) appears? For example, if I wanted 600 spheres to appear and then stop when it got to that limit, how could I make that happen? (Kasia)
 * Is there a way to use noLoop()/loop() to affect some things but not affect others? (Jasmine)
 * How do you slow down the process of figures/shapes auto generating (through random sizing) by frame? (eric)
+*How do you randomize background on click without erasing what's in draw? (lisa)
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
