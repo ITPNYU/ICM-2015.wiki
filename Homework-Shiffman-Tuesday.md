@@ -22,6 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * question
+Angela - How can you do the mouseX,mouseY feature with a square or quad...? I feel like the answer is easy and I'm just not seeing it. 
 
 #### Homework Links
 * Doo Yon Kim : [Sketch(Changed2)At the bottom of the post](http://www.doyoki.com/2015/09/14/icm/), [Code&Blog](https://doohickyy.wordpress.com/2015/09/12/50/)
@@ -30,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chino --
 * Jen -- 
 * Nai-Chen --
-* Angela --
+* Angela -- 
 * Yue Zhang --
 * Leon -- [sketch](http://itp.leoneckert.com/icm/week2/) ,[documentation](https://github.com/leoneckert/week2_sketch/blob/master/sketch.js)
 * Yuchi --
