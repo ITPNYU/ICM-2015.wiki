@@ -32,6 +32,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How do you slow down the process of figures/shapes auto generating (through random sizing) by frame? (eric)
 *How do you randomize background on click without erasing what's in draw? (lisa)
 * Can we create our own function? if so, how? (Yuan Serena Xue)
+* What is the difference between parameters, attributes and arguments? //Nilomee
+* How can I use a loop to make the same animation reflect in multiple places? Will this require temporary variables? //Nilomee 
+
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
@@ -54,6 +57,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Xinyao Wang -- [documentation](http://www.wangxinyao-design.com/?p=49), [sketch](http://wangxinyao-design.com/icm/assignment2/) 
 * Andrew Telichan -- [documentation](http://telichan.com/icm-homework-2/), [sketch](http://telichan.com/icm-homework-2/) 
 * Lisa Jamhoury -- [documentation](http://lmj.io/syria-just-numbers/), [sketch](http://lmj.io/projects/icm/09152015/week_2/)
+* Nilomee Jesrani -- [[documentation](http://www.nilomeejesrani.com/itp/2015/09/15/ computational-media-assignment2 /)]
 * Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/15/day-and-night/), [sketch](http://bucketlistxdesign.com/HW2_YuanXue/) -- click on the drinks if you want to get a refill! XD
 * Angie Zhao -- [documentation], [sketch] (http://angelinazhao.com/Week2_HW/)
 
