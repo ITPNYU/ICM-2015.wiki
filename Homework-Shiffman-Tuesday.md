@@ -6,6 +6,15 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 4. Post your sketch online.
 
+* Angela, Yun
+* Leon, Carrie
+* Chelsea, Jen
+* Nai-Chen, Yuchi
+* Chino, Ying
+* Olivia, Gal
+* Don, Viniyata
+* Skylar, Hao
+
 ## Week 2
 1. Create a sketch that includes (all of these):
   * One element controlled by the mouse.
