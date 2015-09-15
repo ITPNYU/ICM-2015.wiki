@@ -24,7 +24,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * RutaK: when I assign mouseX=mouseX+1 the ellipse moves by itself; however, if I move my mouse, it can still control where ellipse is: how do I do that the ellipse moves ONLY by itself?
 
 #### Homework Links
-* 
+* Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
+* Sabrina Niu -- [documentation](http://sabrinaaa.com/2015/09/15/bubbles-variation_icm_week_2/), [sketch](http://sabrinaaa.com/ICM_week_2/) -- any other comments
 
 ## Week 1
 * SET UP:
