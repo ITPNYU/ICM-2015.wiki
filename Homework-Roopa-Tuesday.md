@@ -55,6 +55,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Andrew Telichan -- [documentation](http://telichan.com/icm-homework-2/), [sketch](http://telichan.com/icm-homework-2/) 
 * Lisa Jamhoury -- [documentation](http://lmj.io/syria-just-numbers/), [sketch](http://lmj.io/projects/icm/09152015/week_2/)
 * Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/15/day-and-night/), [sketch](http://bucketlistxdesign.com/HW2_YuanXue/) -- click on the drinks if you want to get a refill! XD
+* Angie Zhao -- [documentation], [sketch] (http://angelinazhao.com/Week2_HW/)
 
 ## Week 1
 * SET UP:
@@ -106,4 +107,3 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=44), [sketch](http://www.aaronparsekian.com/projects/ICMassignment1/)
 * Nicola Carpeggiani -- [documentation](http://www.nicolacarpeggiani.com/?p=79), [sketch](http:www.nicolacarpeggiani.com/wp-content/uploads/2015/09/Screen-Shot-2015-09-11-at-11.54.38.png)
 * Andrew Telichan-Phillips -- [documentation](http://www.http://telichan.com/homework-1/), [sketch](ftp://anon%40telichan.com:anon0@telichan.com/ME_ATP_hw1)
-* Angie Zhao -- [documentation], [sketch] (http://angelinazhao.com/Week2_HW/)
