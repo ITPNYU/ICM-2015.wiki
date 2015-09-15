@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Doo Yon Kim : [Sketch(Changed2)At the bottom of the post](http://www.doyoki.com/2015/09/14/icm/), [Code&Blog](https://doohickyy.wordpress.com/2015/09/12/50/)
 * Fan-Hao Tseng : [Sketch](http://www.haodoyouturnthison.com/ICM/Week2_Hao_animation/), [Documentation
 ](http://www.haodoyouturnthison.com/2015/09/icm_hw1-animation/)
-* Chino --
+* Chino -- http://itp.chino.kim/icm/icmweek2/
 * Jen -- 
 * Nai-Chen --
 * Angela -- [blog](http://www.angelaitp.com/category/icm/), [sketch] (http://angelaitp.com/PROJECTS/Week2Full/)
