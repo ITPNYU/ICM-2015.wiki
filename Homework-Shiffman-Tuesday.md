@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Olivia --
 * Ying --
 * Gal --
-* Yun --
+* Yun --[sketch](http://www.yunllii.com/ICM/week2/)
 * Viniyata --
 * Chelsea --
 * Skylar -- 
