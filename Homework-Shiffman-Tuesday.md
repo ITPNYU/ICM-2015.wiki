@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Olivia --[having trouble accessing my live link], [code](http://www.cuevainteractive.com/?p=84)
 * Ying --[Erase Alexander Calder](http://heying.info/heying_icm_week2_02) , [blog](http://www.heying.info/play-with-alexander-calder_icm-week-2/)
 * Gal --
-* Yun --[sketch](http://www.yunllii.com/ICM/week2/)
+* Yun --[sketch](http://www.yunllii.com/ICM/week2/),[Code](https://gist.github.com/yunllii/d4ae391a36e0309046a5)
 * Viniyata -- [sketch](http://itp.viniyatapany.com/icm/week2/), blog
 * Chelsea --http://www.chelseapfohl.nyc/category/itp1/icm/
 * Skylar -- [Sketch](http://skylarjessenitp.com/sjessen_ICM_assignment2/), [Documentation](http://www.skylarjessenitp.com/intro-to-computational-media/)
