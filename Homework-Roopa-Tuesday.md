@@ -52,6 +52,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Nicola Carpeggiani --[documentation](http://www.nicolacarpeggiani.com/?p=90), [sketch](http://www.nicolacarpeggiani.com/projects/ICM/week2/) 
 * Xinyao Wang -- [documentation](), [sketch](http://wangxinyao-design.com/icm/assignment2/) 
 * Andrew Telichan -- [documentation](http://telichan.com/icm-homework-2/), [sketch](http://telichan.com/icm-homework-2/) 
+* Lisa Jamhoury -- [documentation](http://lmj.io/syria-just-numbers/), [sketch](http://lmj.io/projects/icm/09152015/week_2/)
 
 ## Week 1
 * SET UP:
@@ -103,4 +104,3 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=44), [sketch](http://www.aaronparsekian.com/projects/ICMassignment1/)
 * Nicola Carpeggiani -- [documentation](http://www.nicolacarpeggiani.com/?p=79), [sketch](http:www.nicolacarpeggiani.com/wp-content/uploads/2015/09/Screen-Shot-2015-09-11-at-11.54.38.png)
 * Andrew Telichan-Phillips -- [documentation](http://www.http://telichan.com/homework-1/), [sketch](ftp://anon%40telichan.com:anon0@telichan.com/ME_ATP_hw1)
-* Lisa Jamhoury -- [documentation](http://lmj.io/syria-just-numbers/), [sketch](http://lmj.io/projects/icm/09152015/week_2/)
