@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chino --
 * Jen -- 
 * Nai-Chen --
-* Angela -- 
+* Angela -- [blog](), [sketch] (http://angelaitp.com/PROJECTS/Week2Full/)
 * Yue Zhang --
 * Leon -- [sketch](http://itp.leoneckert.com/icm/week2/) ,[documentation](https://github.com/leoneckert/week2_sketch/blob/master/sketch.js)
 * Yuchi --
