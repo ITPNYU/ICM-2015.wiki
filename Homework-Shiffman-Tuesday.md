@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yun --[sketch](http://www.yunllii.com/ICM/week2/)
 * Viniyata --
 * Chelsea --
-* Skylar -- [sketch](http://skylarjessenitp.com/sjessen_ICM_assignment2/)
+* Skylar -- [sketch](http://skylarjessenitp.com/sjessen_ICM_assignment2/) [blog](http://www.skylarjessenitp.com/intro-to-computational-media/)
 
 ## Week 1
 * SET UP:
