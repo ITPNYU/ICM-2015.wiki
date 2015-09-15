@@ -18,8 +18,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Jazz.Computer - http://jazz.computer/
   * Fibers - http://variable.io/fibers/
   * Wired UK 09 / DNA data vis - http://blog.blprnt.com/blog/blprnt/wired-uk-july-09-visualizing-a-nations-dna
-  * Google's new project. - http://bit.ly/1MC9Jnd - Ondina
-  * Projection-Mapped Performances - http://bit.ly/1L9tfJv - Ondina
+  * Google's new project. - http://bit.ly/1MC9Jnd 
+  * Projection-Mapped Performances - http://bit.ly/1L9tfJv
   * Tame Impala artwork for album covers and videos - https://www.youtube.com/watch?v=hefh9dFnChY
   * Chopin, Etude, opus 25 no. 1, A-flat major Visualized https://www.youtube.com/watch?t=99&v=BzNjgGvqBJw
   * Who Wins the Nobel Prize http://www.fastcodesign.com/1671359/infographic-who-wins-the-nobel-prize#1
@@ -46,7 +46,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Renata Gaui - [documentation](http://www.gauirenata.com/2015/09/10/icm-week02/), [sketch](http://www.gauirenata.com/projects/renataweek02/)
 * Eve Weinberg - http://itpblog.evejweinberg.com/category/icm/
 * Satbir - [documentation] (http://www.ssmultani.com/2015/09/14/week-2-stuff-that-changes/), [sketch] (http://ssmultani.com/ICM/week2_hw/)
-
+* Ondina - [documentation] (http://ondinafrate.com/2015/09/13/the-only-thing-thats-changed-is-everything/), [sketch] (http://ondinafrate.com/icm/ICM_Homework_2/)
 ## Week 1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
