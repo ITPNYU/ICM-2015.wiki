@@ -6,8 +6,24 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 4. Post your sketch online.
 
-### Week 3
+## Week 3
+1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
+   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
+   * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](). 
+   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
 
+2. READ AND WATCH:
+  * Stay tuned for a PDF link to Getting Started with p5.js
+  * These are not required, just watch if you find them helpful!
+  * [Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
+  * [Solving the bouncing ball](https://vimeo.com/channels/learningp5js/138935675)
+  * [else, else if, AND, and OR](https://vimeo.com/channels/learningp5js/138935678)
+  * [boolean variables, buttons, etc.](https://vimeo.com/channels/learningp5js/138935677)
+  * [loops](https://vimeo.com/channels/learningp5js/139013336)
+  * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
+
+#### Questions ([example questions](Example-Questions))
+* question
 * Angela, Yun
 * Leon, Carrie
 * Chelsea, Jen
