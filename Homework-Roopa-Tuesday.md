@@ -46,6 +46,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Nikita Huggins -- [documentation](http://www.nikitahuggins.com/animation-with-p5-js), [sketch]  (http://nikitahuggins.com/Projects/ICM/Homework2_Nikita/) & [sketch](http://nikitahuggins.com/Projects/ICM/Homework2.1_Nikita/).
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/09/14/itp-assignment-2/), [sketch](http://kasia.dreamhosters.com/homework/homework_2/homework_02_2/)
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/129105997498/a-bunch-of-bouncing-things-assignment-2), [sketch](http://jasmineclee.net/projects/icm/assignment2/)
+* Naoki Ishizuka -- [documentation](http://www.naokiishizuka.com/?p=61), [sketch](http://www.naokiishizuka.com/projects/icm/second_assignment/) -- any other comments
 
 ## Week 1
 * SET UP:
