@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * [map() function](https://vimeo.com/channels/learningp5js/138331801)
 
 #### Questions ([example questions](Example-Questions))
-* question
+* RutaK: when I assign mouseX=mouseX+1 the ellipse moves by itself; however, if I move my mouse, it can still control where ellipse is: how do I do that the ellipse moves ONLY by itself?
 
 #### Homework Links
 * 
