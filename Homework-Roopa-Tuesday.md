@@ -20,6 +20,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Wired UK 09 / DNA data vis - http://blog.blprnt.com/blog/blprnt/wired-uk-july-09-visualizing-a-nations-dna
   * Cell Flight (works best on your phone) - http://cell-flight.com/
   * Out of Sight, Out of Mind - http://drones.pitchinteractive.com/
+* 
 
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
@@ -34,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Can we create our own function? if so, how? (Yuan Serena Xue)
 * What is the difference between parameters, attributes and arguments? //Nilomee
 * How can I use a loop to make the same animation reflect in multiple places? Will this require temporary variables? //Nilomee 
+*Can you make an object rotate whilst moving?//Adi
 
 
 #### Pairs 
@@ -60,6 +62,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Nilomee Jesrani -- [[documentation](http://www.nilomeejesrani.com/itp/2015/09/15/ computational-media-assignment2 /)]
 * Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/15/day-and-night/), [sketch](http://bucketlistxdesign.com/HW2_YuanXue/) -- click on the drinks if you want to get a refill! XD
 * Angie Zhao -- [documentation], [sketch] (http://angelinazhao.com/Week2_HW/)
+* Adi Wiedersheim -- [documentation] (http://www.chivaches.com/2015/09/15/icmweek2/), [sketch] (http://www.chivaches.com/wp-content/uploads/2015/09/sketch.js## Week 1)
 
 ## Week 1
 * SET UP:
