@@ -54,7 +54,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Xinyao Wang -- [documentation](http://www.wangxinyao-design.com/?p=49), [sketch](http://wangxinyao-design.com/icm/assignment2/) 
 * Andrew Telichan -- [documentation](http://telichan.com/icm-homework-2/), [sketch](http://telichan.com/icm-homework-2/) 
 * Lisa Jamhoury -- [documentation](http://lmj.io/syria-just-numbers/), [sketch](http://lmj.io/projects/icm/09152015/week_2/)
-* Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/15/day-and-night/), [sketch](http://bucketlistxdesign.com/HW2_YuanXue/) -- click on the drinks you want to refill! XD
+* Yuan Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/15/day-and-night/), [sketch](http://bucketlistxdesign.com/HW2_YuanXue/) -- click on the drinks if you want to get a refill! XD
 
 ## Week 1
 * SET UP:
