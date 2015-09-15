@@ -12,15 +12,18 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](). 
    * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
 
-2. READ AND WATCH:
+
+2. READ / WATCH
+  * Nothing required, read or watch what you find most helpful
   * Stay tuned for a PDF link to Getting Started with p5.js
-  * These are not required, just watch if you find them helpful!
-  * [Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
-  * [Solving the bouncing ball](https://vimeo.com/channels/learningp5js/138935675)
-  * [else, else if, AND, and OR](https://vimeo.com/channels/learningp5js/138935678)
-  * [boolean variables, buttons, etc.](https://vimeo.com/channels/learningp5js/138935677)
-  * [loops](https://vimeo.com/channels/learningp5js/139013336)
-  * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
+  * [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html)
+  * Videos
+      * [Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
+      * [Solving the bouncing ball](https://vimeo.com/channels/learningp5js/138935675)
+      * [else, else if, AND, and OR](https://vimeo.com/channels/learningp5js/138935678)
+      * [boolean variables, buttons, etc.](https://vimeo.com/channels/learningp5js/138935677)
+      * [loops](https://vimeo.com/channels/learningp5js/139013336)
+      * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
 
 #### Questions ([example questions](Example-Questions))
 * question
