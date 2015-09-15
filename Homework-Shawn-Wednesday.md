@@ -57,6 +57,7 @@ Homework Links
  * Ian Gibson -- [documentation](http://www.iancgibson.com/drawing-program-icm-week-2-hw/), [sketch](http://www.iancgibson.com/ICM-HW2/) -- You're fired!
  * Kevin Stirnweis -- [documentation](http://www.itp.kevings.com/scrolling-colors/), [sketch](http://www.itp.kevings.com/week2icm/) -- FYI Moon is really helpful.
  * EunJee Kim -- [documentation](http://eunjee-kim.com/2015/09/14/162/), [sketch](http://eunjee-kim.com/Origami/) -- I agree, Moon is super helpful.
+* Xiwei Huang -- [documentation](http://xiweihuang.com/?p=93), [sketch]( http://xiweihuang.com/icm/hw/week2/) -- move then press!
 
 2. Read and Watch:
  * [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
