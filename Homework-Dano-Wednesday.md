@@ -45,7 +45,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
 * Renata Gaui - [documentation](http://www.gauirenata.com/2015/09/10/icm-week02/), [sketch](http://www.gauirenata.com/projects/renataweek02/)
-* Eve Weinberg - http://itpblog.evejweinberg.com/category/icm/
+* Eve Weinberg - [sketch] (http://itpblog.evejweinberg.com/Homework/Dragon2/)[Blog] (http://itpblog.evejweinberg.com/category/icm/)
 * Satbir - [documentation] (http://www.ssmultani.com/2015/09/14/week-2-stuff-that-changes/), [sketch] (http://ssmultani.com/ICM/week2_hw/)
 * Ondina - [documentation] (http://ondinafrate.com/2015/09/13/the-only-thing-thats-changed-is-everything/), [sketch] (http://ondinafrate.com/icm/ICM_Homework_2/)
 
