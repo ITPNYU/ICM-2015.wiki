@@ -42,7 +42,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 
 #### Add your homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://itp.nyu.edu/~rv670/ICM/week1/) -- any other comments
-* Nikita Huggins -- [documentation](http://www.nikitahuggins.com/animation-with-p5-js), [sketch]  (http://nikitahuggins.com/Projects/ICM/Homework2_Nikita/) -- I am in the process of adding to this sketch.
+* Nikita Huggins -- [documentation](http://www.nikitahuggins.com/animation-with-p5-js), [sketchs]  (http://nikitahuggins.com/Projects/ICM/Homework2_Nikita/)&(http://nikitahuggins.com/Projects/ICM/Homework2.1_Nikita/).
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/09/14/itp-assignment-2/), [sketch](http://kasia.dreamhosters.com/homework/homework_2/homework_02_2/)
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/129105997498/a-bunch-of-bouncing-things-assignment-2), [sketch](http://jasmineclee.net/projects/icm/assignment2/)
 
