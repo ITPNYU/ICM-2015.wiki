@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Fan-Hao Tseng : [Sketch](http://www.haodoyouturnthison.com/ICM/Week2_Hao_animation/), [Documentation
 ](http://www.haodoyouturnthison.com/2015/09/icm_hw1-animation/)
 * Chino -- http://itp.chino.kim/icm/icmweek2/
-* Jen -- 
+* Jen -- [sketch](http://jkitppit.com/icm/150912_periwinkle_block_in_thunderstorm/), [documentation](http://www.jkitppit.com/2015/09/13/61/)
 * Nai-Chen --
 * Angela -- [blog](http://www.angelaitp.com/category/icm/), [sketch] (http://angelaitp.com/PROJECTS/Week2Full/)
 * Yue Zhang --http://carrie-yuezhang.com/binge/
