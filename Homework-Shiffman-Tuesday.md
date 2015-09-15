@@ -12,9 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](). 
    * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
 
-
-2. READ / WATCH
-  * Nothing required, read or watch what you find most helpful
+2. READ / WATCH (Nothing required, read or watch what you find most helpful)
   * Stay tuned for a PDF link to Getting Started with p5.js
   * [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html)
   * Videos
