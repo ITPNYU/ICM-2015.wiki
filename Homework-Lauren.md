@@ -1,4 +1,4 @@
-## Guidelines
+# Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
 1. Do your assignment.
@@ -6,7 +6,38 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post your sketch online.
 4. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
 
-## Week 1
+
+# Week 2
+1. Add two links of projects that you find inspiring to the [projects page](https://github.com/ITPNYU/ICM-2015/wiki/Projects).
+
+2. Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+
+3. READ AND WATCH:
+  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
+
+#### Questions ([example questions](Example-Questions))
+* How can I make something move randomly without it jumping around crazily? - Nicole
+* Is there a way to make a color gradient that's not as blocky as lerpColor()? - Nicole
+* How to restart the program in a easy way? - Xuhui
+  By the way, Nicole's work is awesome!
+
+#### Homework Links
+**Section 2 (12:10pm to 2:40pm)**
+* Your Name - [documentation](http://), [sketch](http://) - any other comments
+* Nicole He - [documentation](http://nicole.pizza/itp/2015/09/13/icm-week-2-the-beach/), [sketch](http://nicole.pizza/itp/icm/week2-beach/)
+* Yiting Liu - [documentation](http://www.yitingliu.com/icm/icm-week2-homework/), [sketch](http://www.yitingliu.com/icm/week2_homework)
+* Regina Vetka - [documentation](http://www.blog.reginavetka.com/2015/09/14/animation-i/), [sketch](http://www.blog.reginavetka.com/projects/animation/) 
+* Yuli Cai - [documentation](http://caiyuli.com/2015/09/14/icm-2nd-week-living/), [sketch](http://caiyuli.com/projects/week2Assignments/) 
+
+**Section 4 (3:20pm to 5:50pm)**
+* Your Name - [documentation](http://), [sketch](http://) - any other comments
+* Kendra - [documentation](http://facebook.com), [sketch](http://) - any other comments
+* Jed Watson - [documentation](http://www.jeddwatson.com/2015/09/12/week-2-icm/), [sketch](http://www.jeddwatson.com/Projects%20ICM/watson_week_2_ICM/) - Working on the documentation
+
+# Week 1
 1. SET UP:
   * Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
   * Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
@@ -94,33 +125,3 @@ sketch: http://bit.ly/1ieSIpT
 * Kritchaya Twitchsri (Kris) - [documentation] (http://ppaperplane.com/ICM/icmweek1/documentation.JPG) , [sketch] (http://ppaperplane.com/ICM/icmweek1/)
 * Jenn Tis - [documentation] (http://www.jennifertis.com/2015/09/10/icm-week-1/) , [sketch] (http://jennifertis.com/ICM_Partner_Portrait_Tis/)
 
-
-## Week 2
-1. Add two links of projects that you find inspiring to the [projects page](https://github.com/ITPNYU/ICM-2015/wiki/Projects).
-
-2. Create a sketch that includes (all of these):
-  * One element controlled by the mouse.
-  * One element that changes over time, independently of the mouse.
-  * One element that is different every time you run the sketch.
-
-3. READ AND WATCH:
-  * [Optional supplementary reading/viewing (week 2)](https://github.com/ITPNYU/ICM-2015/blob/master/README.md#optional-2)
-
-#### Questions ([example questions](Example-Questions))
-* How can I make something move randomly without it jumping around crazily? - Nicole
-* Is there a way to make a color gradient that's not as blocky as lerpColor()? - Nicole
-* How to restart the program in a easy way? - Xuhui
-  By the way, Nicole's work is awesome!
-
-#### Homework Links
-**Section 2 (12:10pm to 2:40pm)**
-* Your Name - [documentation](http://), [sketch](http://) - any other comments
-* Nicole He - [documentation](http://nicole.pizza/itp/2015/09/13/icm-week-2-the-beach/), [sketch](http://nicole.pizza/itp/icm/week2-beach/)
-* Yiting Liu - [documentation](http://www.yitingliu.com/icm/icm-week2-homework/), [sketch](http://www.yitingliu.com/icm/week2_homework)
-* Regina Vetka - [documentation](http://www.blog.reginavetka.com/2015/09/14/animation-i/), [sketch](http://www.blog.reginavetka.com/projects/animation/) 
-* Yuli Cai - [documentation](http://caiyuli.com/2015/09/14/icm-2nd-week-living/), [sketch](http://caiyuli.com/projects/week2Assignments/) 
-
-**Section 4 (3:20pm to 5:50pm)**
-* Your Name - [documentation](http://), [sketch](http://) - any other comments
-* Kendra - [documentation](http://facebook.com), [sketch](http://) - any other comments
-* Jed Watson - [documentation](http://www.jeddwatson.com/2015/09/12/week-2-icm/), [sketch](http://www.jeddwatson.com/Projects%20ICM/watson_week_2_ICM/) - Working on the documentation
