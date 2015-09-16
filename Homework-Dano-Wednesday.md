@@ -130,7 +130,9 @@ function draw() {
 }
    * Set a variable in mousePressed that gets used in draw instead of using drawing commands in mousePRessed
    * lines of code above others will draw things on further back layers.
+
 * How can I make objects rotate, imagine what a ninja star would look like floating through the air - Corbin
+    * use rotate function but be careful to surround it with pushMatrix() before and popMatrix() after.
 * How can I set color to be random, yet within defined bounds/ranges/values of RGB values? Essentially, I am trying to get rid of greys, but don't necessarily want to only use 255 values for RGB (for example, in order to make yellow, blue's value needs to be at zero). - Gustavo
 
 #### Pairs 
