@@ -58,6 +58,29 @@ A big part of learning at ITP is learning from each other. So share your work an
 * JD -
 * Jess SD -
 
+//frameRate and delay are not great commands better to learn to use timers with the millis() function. 
+var lastTime = 0; 
+var mode = 0;
+ 
+function setup() { 
+  createCanvas(1000,1000); 
+  
+}
+function draw() { 
+  if(millis()-lastTime > 1000){ 
+    mode = mode + 1;
+    lastTime = millis(); //remember to reset the timer 
+    } 
+  if (mode == 0){
+    print("Mode "+ mode);
+  }else if (mode == 1){
+     print("Mode "+ mode);
+  }else if (mode == 2){
+     print("Mode "+ mode);
+  }else if (mode == 3){
+     print("Mode "+ mode);
+  }
+}
 
 ## Week 2
 1. Create a sketch that includes (all of these):
