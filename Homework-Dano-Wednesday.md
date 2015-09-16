@@ -24,6 +24,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Chopin, Etude, opus 25 no. 1, A-flat major Visualized https://www.youtube.com/watch?t=99&v=BzNjgGvqBJw
   * Who Wins the Nobel Prize http://www.fastcodesign.com/1671359/infographic-who-wins-the-nobel-prize#1
   * Deep Dream, of course http://deepdreamgenerator.com/
+  * Neave Interactive - http://neave.com
+
 
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
