@@ -26,6 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ZoeB: I added sound to my animation and it works in the p5.js editor but not in the browser. I was using this tutorial: http://coursescript.com/notes/interactivecomputing/sound/ and tried both .mp3 and .ogg file types. When I inspect the element in the browser, the assets file doesn't show in the sources...even though cyberduck says it's there?
 * ZoeB: How can you get an object to move on its own after you have it appear with the mousePressed function? RutaK: Zoe's question, too.
 * DanaA: I want to draw a line and have the 2nd point be dictated by my mouse and then I want to set the line wherever my mouse stops (by clicking). How do I do this? Also, what is the easiest way to get an object to cycle continuously across a screen?
+* Serena: How do you use the acceleration function? Would it work to use the acceleration function to change the size of a mouseX, mouseY controlled shape? 
 
 #### Homework Links
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
@@ -39,6 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Draw 2000](http://emmanuelklein.com/Classes/ICM/HW2/)
 * Melanie Hoff -- [sketch v. I] (http://artdelicorp.com/Homework/ART%20DELI%20CORP/), [sketch v. II] (http://artdelicorp.com/Homework/ART%20DELI%20CORP-2/), [documentation] (http://www.artdelicorp.com/2015/09/15/icm-week-2/)
 * Dana A --[dana does ICM] (http://www.blondishmoment.com/icm), [Bowie] (http://www.blondishmoment.com/icm/danaDrawsBowie_2/) 
+* Serena Parr -- [Documentation] (http://serenaparr.com/itp/2015/09/16/icm-2-illustration/), [watercolor 1] (http://serenaparr.com/projects/itp/icm/watercolor/), [watercolor fleeting] (http://serenaparr.com/projects/itp/icm/watercolors/)
 * Michelle Alves -- [Techaboom] (http://www.techaboom.com/p5-js-with-variables/), [Crazy for Carrots] (http://www.techaboom.com/rabbit/)
 * Lindsey Johnson -- [Documentation] (http://www.itp.lindseyfrances.com/2015/09/16/icm-week-2/), [Monochromatic Seasscape] (http://www.itp.lindseyfrances.com/Week%202/)
 * Soyeon Chung--[sketch 1-practice](http://soyeonchung.net/icm_week02_a/)_[sketch 2-apple picking](http://soyeonchung.net/icm_week02/)
