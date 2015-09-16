@@ -65,7 +65,7 @@ Homework Links
  * Danielle Butler -- [documentation](http://www.danielleisadora.com/2015/09/16/a-systematic-approach-to-p5/), [sketch](http://danielleisadora.com/week2/)-- ya know, texture 
 * Juan Jose Egusquiza -- [documentation](http://www.juanjoegusquiza.com/lion/), [sketch](http://www.juanjoegusquiza.com/LION/)
 * Leslie Ruckman -- [documentation](http://www.leslieruckman.com/sky-writer/), [sketch](http://leslieruckman.com/projects/ruckman_week2/)
-* Shir David -- [documentation](http://www.shirdaviditp.com/icm-week-2-interactive-etch-a-sketch/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_02/Etch/)
+* Shir David -- [documentation](http://www.shirdaviditp.com/icm-week-2-interactive-etch-a-sketch/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_02/Etch_02/Etch_02/)
 * Christina Choi -- [documentation] (http://itp.christinabc.com/drawing-program/) [sketch] (http://itp.christinabc.com/projects/drawing%20program/)
 
 2. Read and Watch:
