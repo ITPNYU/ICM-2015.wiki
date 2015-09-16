@@ -48,7 +48,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Eve Weinberg - [sketch] (http://itpblog.evejweinberg.com/Homework/Dragon2/), [Blog] (http://itpblog.evejweinberg.com/category/icm/)
 * Satbir - [documentation] (http://www.ssmultani.com/2015/09/14/week-2-stuff-that-changes/), [sketch] (http://ssmultani.com/ICM/week2_hw/)
 * Ondina - [documentation] (http://ondinafrate.com/2015/09/13/the-only-thing-thats-changed-is-everything/), [sketch] (http://ondinafrate.com/icm/ICM_Homework_2/)
-*Marcela 1 - [documentation](http://itp.marcelanowak.com/ICM-2015/week_2_paint/) , [sketch](http://itp.marcelanowak.com/painting-program/)
+* Marcela 1 - [sketch](http://itp.marcelanowak.com/ICM-2015/week_2_paint/) , [documentation](http://itp.marcelanowak.com/painting-program/)
 
 ## Week 1
 * SET UP:
