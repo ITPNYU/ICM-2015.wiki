@@ -50,6 +50,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Ondina - [documentation] (http://ondinafrate.com/2015/09/13/the-only-thing-thats-changed-is-everything/), [sketch] (http://ondinafrate.com/icm/ICM_Homework_2/)
 * Marcela 1 - [sketch](http://itp.marcelanowak.com/ICM-2015/week_2_paint/) , [documentation](http://itp.marcelanowak.com/painting-program/)
 * Jesse D - [blog] (http://pancake.wtf/2015/09/16/icm-week-2-assignment-sketch/)
+Jason -- [documentation] (http://www.jasonbeck.info/2015/09/15/making-things-move-with-variables/), [sketch] (http://jasonbeck.info/ICM_Projects/TargetPracticeV6/)
 
 ## Week 1
 * SET UP:
