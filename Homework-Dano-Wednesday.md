@@ -64,6 +64,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=51),[sketch](http://aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_02/index.html)
 * Jesse H - [documentation coming soon](),[sketch](http://11bsouth.com/ICM2/)
 * Yan --[Sketch](http://www.yanzpro.com/music_mixer/),[Documentation](http://www.yanzpro.com/?p=72)
+* Gustavo - [Homage to Albers - Sketch](http://bringyourownlasers.com/ICM/Week_2/)
 
 ## Week 1
 * SET UP:
