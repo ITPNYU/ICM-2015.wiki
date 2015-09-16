@@ -12,8 +12,6 @@ function draw() {
   for (var i = 0; i < 8; i = i + 1) {
     ellipse(catX + i * 5, catY + i * 5, 20, 20);
   }
-
-
 }
 
 
@@ -67,13 +65,14 @@ A big part of learning at ITP is learning from each other. So share your work an
       * coming soone
 
 #### Pairs
-* Satber - Ondina
+* Satbir - Ondina
 * Osama - Corbin
 * Yan - Jordon
 * Jess - Renata
-* Gustavo -  Eve - Marcela
+* Gustavo -  Eve 
 * Aaron - Jesse H
 * Jason - JD
+* Marcela - Ian
 
 #### Questions ([example questions](Example-Questions))
 * question
