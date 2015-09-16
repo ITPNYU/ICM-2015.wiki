@@ -22,7 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * RutaK: when I assign mouseX=mouseX+1 the ellipse moves by itself; however, if I move my mouse, it can still control where ellipse is: how do I do that the ellipse moves ONLY by itself?
-* RutaK: I've been trying to upload image as my background as per this [example] (http://p5js.org/examples/examples/Image_Load_and_Display_Image.php), however all I got was a white background. Would like to check that during/after class.
+* RutaK: I've been trying to upload image as my background as per this [instruction] (http://p5js.org/examples/examples/Image_Load_and_Display_Image.php), however all I got was a white background. Would like to check that during/after class.
 
 #### Homework Links
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
