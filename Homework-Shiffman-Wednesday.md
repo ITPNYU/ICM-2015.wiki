@@ -39,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Draw 2000](http://emmanuelklein.com/Classes/ICM/HW2/)
 * Melanie Hoff -- [sketch v. I] (http://artdelicorp.com/Homework/ART%20DELI%20CORP/), [sketch v. II] (http://artdelicorp.com/Homework/ART%20DELI%20CORP-2/), [documentation] (http://www.artdelicorp.com/2015/09/15/icm-week-2/)
 * Dana A --[dana does ICM] (http://www.blondishmoment.com/icm), [Bowie] (http://www.blondishmoment.com/icm/danaDrawsBowie_2/) 
+* Michelle Alves -- [Techaboom] (http://www.techaboom.com/p5-js-with-variables/), [Crazy for Carrots] (http://www.techaboom.com/rabbit/)
 
 ## Week 1
 * SET UP:
