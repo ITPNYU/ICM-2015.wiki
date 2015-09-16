@@ -80,10 +80,31 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * Why can't we declare the variable values when we initialize it? -- Renata
-You usually can.  Sometimes you learn more in setup (eg width, height) and want to initialize separately there
+**You usually can.  Sometimes you learn more in setup (eg width, height) and want to initialize separately there
 * How can I access information (such as weather) from websites? -- Aaron
-Jump ahead to the data week.  Look at LoadString, LoadXML, LoadJSON
+**Jump ahead to the data week.  Look at LoadString, LoadXML, LoadJSON
 * Are there math operators that consume more memory or slower than others? -- Jason
+**For now don't worry about optimization.  Eventually you might worry about graphics but never math
+function setup() {
+  var counter = 0;
+  var startTime = millis();
+  while(millis() < startTime + 1000){
+    counter = counter + 1;
+  }
+  print("Math: " + counter);
+
+  counter = 1.0;
+  startTime = millis();
+  while(millis() < startTime + 1000){
+    ellipse(10,10,100,100);
+    counter = counter + 1.0;
+  }
+  print("Graphics: " + counter);
+}
+
+function draw() {
+  
+}
 * Why can't I call up an image in P5 using its URL? Can I set a moving point as a variable? - Jordan
 * What methods should we employ in order to best organize our code - Jesse D +1 Jess
 * If I add a mousePressed() function to my drawing program are all the previous shapes I drew still in memory behind the new background or have they been forgotten? -Jess
