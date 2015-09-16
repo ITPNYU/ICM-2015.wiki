@@ -106,6 +106,10 @@ A big part of learning at ITP is learning from each other. So share your work an
     * The big bummer of javascript is some called "cross domain" restrictions that don't allow you to use stuff from other websites.  There are work around but for now use a local file.
     * Maybe think of it as variable moving and point using that variable?
 * What methods should we employ in order to best organize our code - Jesse D +1 Jess
+    * Use the "Reformat" in the "View" menu to clean up indentation
+    * Call your variables that will make your code more readable like  ellipse(horizEyeLoc,vertEyeLoc,eyeWidth,eyeWidth);
+    * Be excessive with comments
+    * Use functions (coming soon)
 * If I add a mousePressed() function to my drawing program are all the previous shapes I drew still in memory behind the new background or have they been forgotten? -Jess
 * How to setup multiple framerates for different animations. And how to make things keep on happening even the mouse has been released? How to arranage elements in order(one is on top and the other is below)-Yan
 * How can I make objects rotate, imagine what a ninja star would look like floating through the air - Corbin
