@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dana A --[dana does ICM] (http://www.blondishmoment.com/icm), [Bowie] (http://www.blondishmoment.com/icm/danaDrawsBowie_2/) 
 * Michelle Alves -- [Techaboom] (http://www.techaboom.com/p5-js-with-variables/), [Crazy for Carrots] (http://www.techaboom.com/rabbit/)
 * Lindsey Johnson -- [Documentation] (http://www.itp.lindseyfrances.com/2015/09/16/icm-week-2/), [Monochromatic Seasscape] (http://www.itp.lindseyfrances.com/Week%202/)
+*Soyeon Chung--[sketch 1-practice](http://soyeonchung.net/icm_week02_a/)[sketch 2-apple picking](http://soyeonchung.net/icm_week02/)
 
 ## Week 1
 * SET UP:
