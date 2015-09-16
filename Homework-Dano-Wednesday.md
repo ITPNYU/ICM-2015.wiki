@@ -28,6 +28,15 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Videos to preview before this week.
       * coming soone
 
+#### Pairs
+* Satber - Ondina
+* Osama - Corbin
+* Yan - Jordon
+* Jess - Renata
+* Gustavo -  Eve - Marcela
+* Aaron - Jesse H
+* Jason - JD
+
 #### Questions ([example questions](Example-Questions))
 * question
 
