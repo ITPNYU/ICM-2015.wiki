@@ -54,7 +54,7 @@
 * [Joanie Lemercier](http://joanielemercier.com/projects/)
 * [Advection by Robert Seidel](https://vimeo.com/78254212)
 * [Kinograph](http://mepler.com/Kinograph) by Matt Epler
-* [OMOTE - REAL-TIME FACE TRACKING & PROJECTION MAPPING](https://vimeo.com/103425574)
+* [OMOTE - real-time face tracking & projection mapping](https://vimeo.com/103425574)
 * [Miguel Chevalier](http://www.fubiz.net/2014/11/13/interactive-carpets-in-italian-castle/) 
 
 ### Performance
