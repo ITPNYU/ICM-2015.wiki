@@ -58,6 +58,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Corbin [Smiley Smile] (http://stevejr.net/corbinordel/icmweekthreesept15/icmweekthreesept15/), and [the process] (https://corbinordelforever.files.wordpress.com/2015/09/icmweek2slides1-6-files-merged.pdf)
 * Jordan - [Documentation] (http://jordanfrand.com/2015/09/16/icm-week-2-drawing-with-variables/), and voilà [my project](http://jordanfrand.com/miley/)
 * Jess - [documentation](http://itp.jscottdutcher.com/?p=46),[sketch](http://itp.jscottdutcher.com/red_swirl/)
+* Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=51),[sketch](http://aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_02/index.html)
 
 ## Week 1
 * SET UP:
@@ -128,7 +129,7 @@ Why does it not work if I say circle?
 * Marcela -- [Post on Blog](http://itp.marcelanowak.com/first-icm-classes/), + [documentation](http://itp.marcelanowak.com/ICM-2015/week_1_puppet/) and [Github files](https://github.com/marvela/ICM/tree/master/week_1_puppet)
 * Gustavo -- [Week 1 Documentation](http://www.bringyourownlasers.com/2015/09/06/icm_week_1/), [Week 1 Sketch](http://www.bringyourownlasers.com/ICM/Week_1/)
 * Yan -- [week 1 documentation](http://www.yanzpro.com/?cat=3), [ftp sketch](http://www.yanzpro.com/Yan_week1/)
-* Aaron -- [documentation](http://www.aaronmontoyamoraga.com/?p=15), [sketch](http://aaronmontoyamoraga.com/icm/week_01/index.html)
+* Aaron -- [documentation](http://www.aaronmontoyamoraga.com/?p=15), [sketch](http://aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_02/index.html)
 * Corbin -- [my blog post] (https://corbinordelforever.wordpress.com/2015/09/08/computational-media/), [Praise Ye, Worm God] (http://stevejr.net/corbinordel/week1worm/index.html)
 * Ondina -- [my blog post](http://ondinafrate.com/2015/09/08/drawing-your-self-portrait-in-p5-js/),  [sketch](http://ondinafrate.com/icm/Homework_Week_1/)
 * Eve - http://itpblog.evejweinberg.com/category/icm/
