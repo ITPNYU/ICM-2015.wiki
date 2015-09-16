@@ -113,9 +113,21 @@ A big part of learning at ITP is learning from each other. So share your work an
     * Be excessive with comments
     * Use functions (coming soon)
 * If I add a mousePressed() function to my drawing program are all the previous shapes I drew still in memory behind the new background or have they been forgotten? -Jess
-    *Yep.  When you draw a pixel on top of another pixel it is forgotten.  You would would have to manually store the old value in a variable.
+    * Yep.  When you draw a pixel on top of another pixel it is forgotten.  You would would have to manually store the old value in a variable.
 * How to setup multiple framerates for different animations. And how to make things keep on happening even the mouse has been released? How to arranage elements in order(one is on top and the other is below)-Yan
-   *frameRate and delay are not great commands better to learn to use timers with the millis() function.
+   * frameRate and delay are not great commands better to learn to use timers with the millis() function. var lastTime = 0;
+var xLocation = 50
+function setup() {
+  createCanvas(1000,1000);
+}
+
+function draw() {
+  if(millis()-lastTime > 1000){
+    xLocation = xLocation + 10;
+    lastTime = millis(); //remember to reset the timer
+  }
+  ellipse(xLocation, 50, 30,30)
+}
 * How can I make objects rotate, imagine what a ninja star would look like floating through the air - Corbin
 * How can I set color to be random, yet within defined bounds/ranges/values of RGB values? Essentially, I am trying to get rid of greys, but don't necessarily want to only use 255 values for RGB (for example, in order to make yellow, blue's value needs to be at zero). - Gustavo
 
