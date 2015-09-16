@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Serena: How do you use the acceleration function? Would it work to use the acceleration function to change the size of a mouseX, mouseY controlled shape? 
 * Michelle: I cannot tilt shapes and work with arcs. 
 * Xiqiao: How to make an object move in a certain customize path, not just in a line? Is there an event that leading a series of commands when two objects encounter?
-* How does the array function work? specifically, in order to select a random object/image out of a group (or array?) to load.
+* Melanie: How does the array function work? specifically, in order to select a random object/image out of a group (or array?) to load.
 
 #### Homework Links
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
