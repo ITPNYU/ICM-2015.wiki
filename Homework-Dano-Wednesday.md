@@ -58,29 +58,29 @@ A big part of learning at ITP is learning from each other. So share your work an
 * JD -
 * Jess SD -
 
-//frameRate and delay are not great commands better to learn to use timers with the millis() function. 
-var lastTime = 0; 
-var mode = 0;
+`//frameRate and delay are not great commands better to learn to use timers with the millis() function. `
+`var lastTime = 0; `
+`var mode = 0;`
  
-function setup() { 
-  createCanvas(1000,1000); 
+`function setup() { `
+  `createCanvas(1000,1000); `
   
-}
-function draw() { 
-  if(millis()-lastTime > 1000){ 
-    mode = mode + 1;
-    lastTime = millis(); //remember to reset the timer 
-    } 
-  if (mode == 0){
-    print("Mode "+ mode);
-  }else if (mode == 1){
-     print("Mode "+ mode);
-  }else if (mode == 2){
-     print("Mode "+ mode);
-  }else if (mode == 3){
-     print("Mode "+ mode);
-  }
-}
+`}`
+`function draw() { `
+  `if(millis()-lastTime > 1000){ `
+    `mode = mode + 1;`
+    `lastTime = millis(); //remember to reset the timer `
+    `} `
+  `if (mode == 0){`
+    `print("Mode "+ mode);`
+  `}else if (mode == 1){`
+     `print("Mode "+ mode);`
+  `}else if (mode == 2){`
+     `print("Mode "+ mode);`
+  `}else if (mode == 3){`
+     `print("Mode "+ mode);`
+  `}`
+`}`
 
 ## Week 2
 1. Create a sketch that includes (all of these):
@@ -120,22 +120,22 @@ function draw() {
     * Jump ahead to the data week.  Look at LoadString, LoadXML, LoadJSON
 * Are there math operators that consume more memory or slower than others? -- Jason
     * For now don't worry about optimization.  Eventually you might worry about graphics but never math
-        function setup() {
-          var counter = 0;
-          var startTime = millis();
-          while(millis() < startTime + 1000){
-             counter = counter + 1;
-          }
-          print("Math: " + counter);
+      `  function setup() {`
+          `var counter = 0;`
+          `var startTime = millis();`
+          `while(millis() < startTime + 1000){`
+             `counter = counter + 1;`
+          `}`
+          `print("Math: " + counter);`
 
-         counter = 1.0;
-         startTime = millis();
-         while(millis() < startTime + 1000){
-            ellipse(10,10,100,100);
-            counter = counter + 1.0;
-         }
-         print("Graphics: " + counter);
-        }
+         `counter = 1.0;`
+         `startTime = millis();`
+         `while(millis() < startTime + 1000){`
+            `ellipse(10,10,100,100);`
+            `counter = counter + 1.0;`
+         `}`
+         `print("Graphics: " + counter);`
+        `}`
 
 * Why can't I call up an image in P5 using its URL? Can I set a moving point as a variable? - Jordan
     * The big bummer of javascript is some called "cross domain" restrictions that don't allow you to use stuff from other websites.  There are work around but for now use a local file.
@@ -148,19 +148,19 @@ function draw() {
 * If I add a mousePressed() function to my drawing program are all the previous shapes I drew still in memory behind the new background or have they been forgotten? -Jess
     * Yep.  When you draw a pixel on top of another pixel it is forgotten.  You would would have to manually store the old value in a variable.
 * How to setup multiple framerates for different animations. And how to make things keep on happening even the mouse has been released? How to arranage elements in order(one is on top and the other is below)-Yan
-   * frameRate and delay are not great commands better to learn to use timers with the millis() function. var lastTime = 0;
-var xLocation = 50
-function setup() {
-  createCanvas(1000,1000);
-}
+   * frameRate and delay are not great commands better to learn to use timers with the millis() function. var `lastTime = 0;`
+`var xLocation = 50`
+`function setup() {`
+  `createCanvas(1000,1000);`
+`}`
 
-function draw() {
-  if(millis()-lastTime > 1000){
-    xLocation = xLocation + 10;
-    lastTime = millis(); //remember to reset the timer
-  }
-  ellipse(xLocation, 50, 30,30)
-}
+`function draw() {`
+  `if(millis()-lastTime > 1000){`
+    `xLocation = xLocation + 10;`
+    `lastTime = millis(); //remember to reset the timer`
+  `}`
+  `ellipse(xLocation, 50, 30,30)`
+`}`
    * Set a variable in mousePressed that gets used in draw instead of using drawing commands in mousePRessed
    * lines of code above others will draw things on further back layers.
 
