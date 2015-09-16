@@ -84,6 +84,7 @@ Homework Links
  * [Loved](http://www.kongregate.com/games/alexanderocias/loved) 
  * [Antichamber](https://www.youtube.com/watch?v=pRBySyYITfY)
  * [Life of Pi] (http://journey.lifeofpimovie.com/)
+ * [Code and Theory] (http://www.codeandtheory.com/)
 
 ## Week 3
 1. This week, start working with more use interaction and adding logic into animations (bouncing ball, etc).  Try working in pairs.  Explore different ways to do that, one person coding, one looking for mistakes or bugs and keeping an eye on the overall.
