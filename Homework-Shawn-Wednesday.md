@@ -117,4 +117,4 @@ Homework Links
 * question
 
 #### Homework Links
-* Shawn Van Every
+* Shawn Van Every -- [documentation] (), [sketch] (http://www.walking-productions.com/icm_2015/week3/)
