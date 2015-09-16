@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Melanie Hoff -- [sketch v. I] (http://artdelicorp.com/Homework/ART%20DELI%20CORP/), [sketch v. II] (http://artdelicorp.com/Homework/ART%20DELI%20CORP-2/), [documentation] (http://www.artdelicorp.com/2015/09/15/icm-week-2/)
 * Dana A --[dana does ICM] (http://www.blondishmoment.com/icm), [Bowie] (http://www.blondishmoment.com/icm/danaDrawsBowie_2/) 
 * Serena Parr -- [Documentation] (http://serenaparr.com/itp/2015/09/16/icm-2-illustration/), [watercolor 1] (http://serenaparr.com/projects/itp/icm/watercolor/), [watercolor fleeting] (http://serenaparr.com/projects/itp/icm/watercolors/)
-* Michelle Alves -- [Techaboom] (http://www.techaboom.com/p5-js-with-variables/), [Crazy for Carrots] (http://www.techaboom.com/rabbit/)
+* Michelle Alves -- [Techaboom] (http://www.techaboom.com/p5-js-with-variables/), [Crazy for Carrots] (http://techaboom.com/rabbit/)
 * Lindsey Johnson -- [Documentation] (http://www.itp.lindseyfrances.com/2015/09/16/icm-week-2/), [Monochromatic Seasscape] (http://www.itp.lindseyfrances.com/Week%202/)
 * Soyeon Chung--[sketch 1-practice](http://soyeonchung.net/icm_week02_a/)_[sketch 2-apple picking](http://soyeonchung.net/icm_week02/)
 
