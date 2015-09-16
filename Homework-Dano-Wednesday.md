@@ -1,3 +1,21 @@
+var directionX = -1;
+
+function setup() {
+  createCanvas(1001,1001)
+  circleX = width;
+}
+
+function draw() {
+  background(255);
+  ellipse(circleX, 50, 20 ,20);
+  circleX = circleX + directionX* speed;
+  if (circleX < 0  || circleX > width){
+  
+    directionX = -directionX;
+    speed = speed + 10;
+  }
+
+}
 ### Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
