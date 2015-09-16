@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * RutaK: [sketch] (http://itpruta.com/week2_homework_ruta/), [documentation] 
 * KC L: [documentation] (http://kclathrop.com/making-things-move/), [sketch] (http://kclathrop.com/ICM/lathrop_week2/)
 * Zoe Bachman: [documentation] (http://www.zoebachman.net/itp/?p=103), [sketch] (http://www.zoebachman.net/itp/ICM/bachman_week2/)
-
+* Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Boo](http://emmanuelklein.com/Classes/ICM/HW2/)
 
 ## Week 1
 * SET UP:
