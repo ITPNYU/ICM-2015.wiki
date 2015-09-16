@@ -23,7 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * RutaK: when I assign mouseX=mouseX+1 the ellipse moves by itself; however, if I move my mouse, it can still control where ellipse is: how do I do that the ellipse moves ONLY by itself?
 * RutaK: I've been trying to upload image as my background as per this [instruction] (http://p5js.org/examples/examples/Image_Load_and_Display_Image.php), however all I got was a white background. Would like to check that during/after class.
-*ZoeB: I added sound to my animation and it works in the p5.js editor but not in the browser. I was using this tutorial: http://coursescript.com/notes/interactivecomputing/sound/ and tried both .mp3 and .ogg file types. 
+*ZoeB: I added sound to my animation and it works in the p5.js editor but not in the browser. I was using this tutorial: http://coursescript.com/notes/interactivecomputing/sound/ and tried both .mp3 and .ogg file types. When I inspect the element in the browser, the assets file doesn't show in the sources...even though cyberduck says it's there?
 *ZoeB: How can you get an object to move on its own after you have it appear with the mousePressed function?
 
 #### Homework Links
