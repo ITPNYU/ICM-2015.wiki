@@ -30,14 +30,22 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 
 #### Homework Links
-* Angela, Yun
-* Leon, Carrie
-* Chelsea, Jen
-* Nai-Chen, Yuchi
-* Chino, Ying
-* Olivia, Gal
-* Don, Viniyata
-* Skylar, Hao
+* Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
+* Renata Gaui -
+* Eve Weinberg - 
+* Satbir - 
+* Marcela  - 
+* Jason -
+* Corbin -
+* Jordan - 
+* Aaron - 
+* Jesse H -
+* Yan --
+* Gustavo - 
+* Osama Sehgol - 
+* Ondina -
+* JD -
+* Jess SD -
 
 
 ## Week 2
