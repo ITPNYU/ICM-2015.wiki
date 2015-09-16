@@ -30,6 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Paula Ceballos: [documentation](http://www.itp.paulaceballos.com/?p=28). [Bouncing Balls] (http://www.itp.paulaceballos.com/ICM/ICM_Week%202/Try%201/PCD_ICM_wk2/), [Fortune Teller] (http://www.itp.paulaceballos.com/ICM/ICM_Week%202/Try%202/Fortune%20Teller/)
 * Cristina Cannella: [documentation] (http://www.ccannella.com/2015/09/16/icm-week-2-animation/),[sketch](http://ccannella.com/ICMweek2_ghost/)
 
+
 ## Week 1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
