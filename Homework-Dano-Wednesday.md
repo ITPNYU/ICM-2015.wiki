@@ -36,6 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * What methods should we employ in order to best organize our code - Jesse D +1 Jess
 * If I add a mousePressed() function to my drawing program are all the previous shapes I drew still in memory behind the new background or have they been forgotten? -Jess
 * How to setup multiple framerates for different animations. And how to make things keep on happening even the mouse has been released? -Yan
+* How can I make objects rotate, imagine what a ninja star would look like floating through the air - Corbin
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
