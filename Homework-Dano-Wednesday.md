@@ -57,6 +57,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Jason -- [documentation] (http://www.jasonbeck.info/2015/09/15/making-things-move-with-variables/), [sketch] (http://jasonbeck.info/ICM_Projects/TargetPracticeV6/)
 * Corbin [Smiley Smile] (http://stevejr.net/corbinordel/icmweekthreesept15/icmweekthreesept15/), and [the process] (https://corbinordelforever.files.wordpress.com/2015/09/icmweek2slides1-6-files-merged.pdf)
 * Jordan - [Documentation] (http://jordanfrand.com/2015/09/16/icm-week-2-drawing-with-variables/), and voilà [my project](http://jordanfrand.com/miley/)
+*Jess - [documentation](http://itp.jscottdutcher.com/?p=46),[sketch](http://itp.jscottdutcher.com/red_swirl/)
 
 ## Week 1
 * SET UP:
