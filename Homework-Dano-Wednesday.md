@@ -77,6 +77,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Who Wins the Nobel Prize http://www.fastcodesign.com/1671359/infographic-who-wins-the-nobel-prize#1
   * Deep Dream, of course http://deepdreamgenerator.com/
   * Neave Interactive - http://neave.com
+  * [Dancing in point Cloud](http://createdigitalmotion.com/2012/04/dancing-in-point-clouds-unnamed-soundsculpture-making-of-and-human-element-kinect/)  Marcela
 
 
 2. READ AND WATCH:
