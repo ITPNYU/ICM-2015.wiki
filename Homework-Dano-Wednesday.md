@@ -33,7 +33,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I access information (such as weather) from websites? -- Aaron
 * Are there math operators that consume more memory or slower than others? -- Jason
 * Why can't I call up an image in P5 using its URL? Can I set a moving point as a variable? - Jordan
-* What methods should we employ in order to best organize our code - Jesse D
+* What methods should we employ in order to best organize our code - Jesse D +1 Jess
+* If I add a mousePressed() function to my drawing program are all the previous shapes I drew still in memory behind the new background or have they been forgotten? -Jess
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
