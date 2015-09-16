@@ -27,6 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
 * Sabrina Niu -- [documentation](http://sabrinaaa.com/2015/09/15/bubbles-variation_icm_week_2/), [sketch](http://sabrinaaa.com/ICM_week_2/) -- any other comments
 * Mathura: [documentation](http://mathuramg.com/itp/icm/2015/09/13/icm-2.html), [sketch](http://mathuramg.com/ICMWork/Class2/AnimateBasic/index.html)
+
 ## Week 1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
