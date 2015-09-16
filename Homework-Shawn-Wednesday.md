@@ -59,6 +59,7 @@ Homework Links
  * EunJee Kim -- [documentation](http://eunjee-kim.com/2015/09/14/162/), [sketch](http://eunjee-kim.com/Origami/) -- I agree, Moon is super helpful.
  * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=93), [sketch]( http://xiweihuang.com/icm/hw/week2/) -- move then press!
  * Zach Coble - [documentation](http://zachcoble.com/itp/icm-week2-documentation/), [sketch](http://zachcoble.com/itp/icm-week2-sketch/) -- digital concrete poetry?
+* Francesca Rodriguez S. - [documentation](http://www.franrodriguezsawaya.com/2015/09/16/animation/), [sketch](http://franrodriguezsawaya.com/ICM/Fran_w2/) - Alice in wonderland!
 
 2. Read and Watch:
  * [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
