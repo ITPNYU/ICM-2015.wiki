@@ -18,7 +18,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Jazz.Computer - http://jazz.computer/
   * Fibers - http://variable.io/fibers/
   * Wired UK 09 / DNA data vis - http://blog.blprnt.com/blog/blprnt/wired-uk-july-09-visualizing-a-nations-dna
-  * Google's new project. - http://bit.ly/1MC9Jnd 
+  * Google's new project. - http://bit.ly/1MC9Jnd +1 Jesse D
   * Projection-Mapped Performances - http://bit.ly/1L9tfJv
   * Tame Impala artwork for album covers and videos - https://www.youtube.com/watch?v=hefh9dFnChY
   * Chopin, Etude, opus 25 no. 1, A-flat major Visualized https://www.youtube.com/watch?t=99&v=BzNjgGvqBJw
