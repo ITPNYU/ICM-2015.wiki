@@ -1,18 +1,18 @@
-> var catX = 20;
-> var catY = 20;
+var catX = 20;
+var catY = 20;
 
-> function setup() {
->  createCanvas(1000,1000);
-> }
+function setup() {
+  createCanvas(1000,1000);
+ }
 
-> function draw() {
->   background(1000,1000);
->   catX = catX + 1;
+ function draw() {
+   background(1000,1000);
+   catX = catX + 1;
 
->   for (var i = 0; i < 8; i = i + 1) {
->     ellipse(catX + i * 5, catY + i * 5, 20, 20);
->   }
-> }
+   for (var i = 0; i < 8; i = i + 1) {
+     ellipse(catX + i * 5, catY + i * 5, 20, 20);
+   }
+ }
 
 
 
@@ -28,7 +28,6 @@ function draw() {
   ellipse(circleX, 50, 20 ,20);
   circleX = circleX + directionX* speed;
   if (circleX < 0  || circleX > width){
-  
     directionX = -directionX;
     speed = speed + 10;
   }
