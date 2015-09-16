@@ -62,6 +62,7 @@ Homework Links
  * Zach Coble - [documentation](http://zachcoble.com/itp/icm-week2-documentation/), [sketch](http://zachcoble.com/itp/icm-week2-sketch/) -- digital concrete poetry?
  * Francesca Rodriguez S. - [documentation](http://www.franrodriguezsawaya.com/2015/09/16/animation/), [sketch](http://franrodriguezsawaya.com/ICM/Fran_w2/) - Alice in wonderland!
  * Rebecca Leopold - [documentation](http://oldobjectsnewideas.com/09152015-2/), [sketch] (http://oldobjectsnewideas.com/_icm/09152015_riversmts/) -- vanishing point
+* Danielle Butler -- [blog](http://www.danielleisadora.com/2015/09/16/a-systematic-approach-to-p5/), [sketch](http://danielleisadora.com/week2/)-- ya know, texture 
 
 2. Read and Watch:
  * [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
@@ -73,6 +74,8 @@ Homework Links
 3. Questions ([example questions](Example-Questions))
  * How can I control randomized lines? Can I create a radial pattern? I want to have my sun rays dance!
  * Is it possible to have two different "frame rates" or the appearance of it, for two different elements in a sketch?
+*Are there other ways I can time the appearance and disappearance of things other than with frameRate or mouseClick?
+*How can I add and layer multiple images?  
 
 4. Links/Inspiration/Examples (Contribute at least 1 link below)
  * [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
