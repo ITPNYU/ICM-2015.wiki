@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Cristina Cannella: [documentation] (http://www.ccannella.com/2015/09/16/icm-week-2-animation/),[sketch](http://ccannella.com/ICMweek2_ghost/)
 * RutaK: [sketch] (http://itpruta.com/week2_homework_ruta/), [documentation] (http://www.itpruta.com/week2-homework-variables-mousex-mousey-random/) 
 * KC L: [documentation] (http://kclathrop.com/making-things-move/), [sketch] (http://kclathrop.com/ICM/lathrop_week2/)
-* Zoe Bachman: [documentation] (http://www.zoebachman.net/itp/?p=103), [sketch] (http://www.zoebachman.net/itp/ICM/bachman_week2/)
+* Zoe Bachman: [documentation] (http://www.zoebachman.net/itp/?p=103), [sketch] (http://www.zoebachman.net/itp/ICM/bachman_week2.b/)
 * Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Draw 2000](http://emmanuelklein.com/Classes/ICM/HW2/)
 * Melanie Hoff -- [sketch v. I] (http://artdelicorp.com/Homework/ART%20DELI%20CORP/), [sketch v. II] (http://artdelicorp.com/Homework/ART%20DELI%20CORP-2/), [documentation] (http://www.artdelicorp.com/2015/09/15/icm-week-2/)
 * Dana A --[dana does ICM] (http://www.blondishmoment.com/icm), [Bowie] (http://www.blondishmoment.com/icm/danaDrawsBowie_2/) 
