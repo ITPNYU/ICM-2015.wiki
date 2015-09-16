@@ -60,7 +60,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Jess - [documentation](http://itp.jscottdutcher.com/?p=46),[sketch](http://itp.jscottdutcher.com/red_swirl/)
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=51),[sketch](http://aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_02/index.html)
 * Jesse H - [documentation coming soon](),[sketch](http://11bsouth.com/ICM2/)
-
+* Yan --[Sketch](http://www.yanzpro.com/music_mixer/),[Documentation](http://www.yanzpro.com/?p=72)
 ## Week 1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
