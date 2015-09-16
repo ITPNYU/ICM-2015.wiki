@@ -18,13 +18,15 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. READ / WATCH (Nothing required, read or watch what you find most helpful)
   * Stay tuned for a PDF link to Getting Started with p5.js
   * [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html)
-  * Videos
+  * This Weeks Videos
       * [Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
       * [Solving the bouncing ball](https://vimeo.com/channels/learningp5js/138935675)
       * [else, else if, AND, and OR](https://vimeo.com/channels/learningp5js/138935678)
       * [boolean variables, buttons, etc.](https://vimeo.com/channels/learningp5js/138935677)
       * [loops](https://vimeo.com/channels/learningp5js/139013336)
       * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
+  * Videos to preview before this week.
+      * coming soone
 
 #### Questions ([example questions](Example-Questions))
 * question
@@ -70,7 +72,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
-  * Try to watch these before class:
+  * Preview these before class:
       * [Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
       * [Solving the bouncing ball](https://vimeo.com/channels/learningp5js/138935675)
       * [else, else if, AND, and OR](https://vimeo.com/channels/learningp5js/138935678)
