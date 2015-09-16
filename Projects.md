@@ -54,7 +54,7 @@
 * [Joanie Lemercier](http://joanielemercier.com/projects/)
 * [Advection by Robert Seidel](https://vimeo.com/78254212)
 * [Kinograph](http://mepler.com/Kinograph) by Matt Epler
-
+* [OMOTE - REAL-TIME FACE TRACKING & PROJECTION MAPPING](https://vimeo.com/103425574)
 ### Performance
 * [Superposition](http://www.creativeapplications.net/events/superposition-5-84-quintillion-facets-of-the-digital-sublime/), Ryoji Ikeda
 
