@@ -68,6 +68,7 @@ Homework Links
 * Shir David -- [documentation](http://www.shirdaviditp.com/icm-week-2-interactive-etch-a-sketch/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_02/Etch_02/Etch_02/)
 * Christina Choi -- [documentation] (http://itp.christinabc.com/drawing-program/) [sketch] (http://itp.christinabc.com/projects/drawing%20program/)
 * Reema Shah -- [documentation] (http://www.reemachine.com/2015/09/16/icm-week-2/), [sketch] (http://www.reemachine.com/shah_week2/)
+* Wangshu Sun -- [sketch] (http://www.sunwangshu.com/category/fall-2015/icm/week02/flower3/)
 
 2. Read and Watch:
  * [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
