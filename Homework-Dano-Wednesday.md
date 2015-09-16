@@ -1,3 +1,23 @@
+var catX = 20;
+var catY = 20;
+
+function setup() {
+ createCanvas(1000,1000);
+}
+
+function draw() {
+  background(1000,1000);
+  catX = catX + 1;
+
+  for (var i = 0; i < 8; i = i + 1) {
+    ellipse(catX + i * 5, catY + i * 5, 20, 20);
+  }
+
+
+}
+
+
+
 var directionX = -1;
 
 function setup() {
