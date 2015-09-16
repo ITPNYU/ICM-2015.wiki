@@ -62,6 +62,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 2. READ AND WATCH:
   * [Optional supplementary reading/viewing (week 2)](https://vimeo.com/channels/learningp5js/138327548)
+  * Try to watch these before class:
+      * [Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
+      * [Solving the bouncing ball](https://vimeo.com/channels/learningp5js/138935675)
+      * [else, else if, AND, and OR](https://vimeo.com/channels/learningp5js/138935678)
+      * [boolean variables, buttons, etc.](https://vimeo.com/channels/learningp5js/138935677)
+      * [loops](https://vimeo.com/channels/learningp5js/139013336)
+      * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
 
 #### Questions ([example questions](Example-Questions))
 * Why can't we declare the variable values when we initialize it? -- Renata
