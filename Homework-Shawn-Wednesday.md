@@ -63,6 +63,7 @@ Homework Links
  * Francesca Rodriguez S. - [documentation](http://www.franrodriguezsawaya.com/2015/09/16/animation/), [sketch](http://franrodriguezsawaya.com/ICM/Fran_w2/) - Alice in wonderland!
  * Rebecca Leopold - [documentation](http://oldobjectsnewideas.com/09152015-2/), [sketch] (http://oldobjectsnewideas.com/_icm/09152015_riversmts/) -- vanishing point
  * Danielle Butler -- [documentation](http://www.danielleisadora.com/2015/09/16/a-systematic-approach-to-p5/), [sketch](http://danielleisadora.com/week2/)-- ya know, texture 
+* Juan Jose Egusquiza -- [documentation](http://www.juanjoegusquiza.com/lion/), [sketch](http://www.juanjoegusquiza.com/LION/)
 
 2. Read and Watch:
  * [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
