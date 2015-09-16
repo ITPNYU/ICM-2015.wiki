@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Why can't we declare the variable values when we initialize it? -- Renata
 * How can I access information (such as weather) from websites? -- Aaron
 * Are there math operators that consume more memory or slower than others? -- Jason
+* Why can't I call up an image in P5 using its URL? Can I set a moving point as a variable? - Jordan
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
@@ -53,6 +54,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Jesse D - [blog] (http://pancake.wtf/2015/09/16/icm-week-2-assignment-sketch/)
 * Jason -- [documentation] (http://www.jasonbeck.info/2015/09/15/making-things-move-with-variables/), [sketch] (http://jasonbeck.info/ICM_Projects/TargetPracticeV6/)
 * Corbin [Smiley Smile] (http://stevejr.net/corbinordel/icmweekthreesept15/icmweekthreesept15/)
+* Jordan - [Documentation] (http://jordanfrand.com/2015/09/16/icm-week-2-drawing-with-variables/), and voilà [my project](http://jordanfrand.com/miley/)
 
 ## Week 1
 * SET UP:
