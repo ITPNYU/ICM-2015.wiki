@@ -83,3 +83,26 @@ Homework Links
  * [Loved](http://www.kongregate.com/games/alexanderocias/loved) 
  * [Antichamber](https://www.youtube.com/watch?v=pRBySyYITfY)
  * [Life of Pi] (http://journey.lifeofpimovie.com/)
+
+## Week 3
+1. This week, start working with more use interaction and adding logic into animations (bouncing ball, etc).  Try working in pairs.  Explore different ways to do that, one person coding, one looking for mistakes or bugs and keeping an eye on the overall.
+   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
+   * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
+   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+2. READ / WATCH (Nothing required, read or watch what you find most helpful)
+  * Stay tuned for a PDF link to Getting Started with p5.js
+  * [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html)
+  * Videos
+      * [Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
+      * [Solving the bouncing ball](https://vimeo.com/channels/learningp5js/138935675)
+      * [else, else if, AND, and OR](https://vimeo.com/channels/learningp5js/138935678)
+      * [boolean variables, buttons, etc.](https://vimeo.com/channels/learningp5js/138935677)
+      * [loops](https://vimeo.com/channels/learningp5js/139013336)
+      * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
+
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Homework Links
+* Shawn Van Every
