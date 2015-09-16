@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * RutaK: when I assign mouseX=mouseX+1 the ellipse moves by itself; however, if I move my mouse, it can still control where ellipse is: how do I do that the ellipse moves ONLY by itself?
 * RutaK: I've been trying to upload image as my background as per this [instruction] (http://p5js.org/examples/examples/Image_Load_and_Display_Image.php), however all I got was a white background. Would like to check that during/after class.
 * ZoeB: I added sound to my animation and it works in the p5.js editor but not in the browser. I was using this tutorial: http://coursescript.com/notes/interactivecomputing/sound/ and tried both .mp3 and .ogg file types. When I inspect the element in the browser, the assets file doesn't show in the sources...even though cyberduck says it's there?
-* ZoeB: How can you get an object to move on its own after you have it appear with the mousePressed function?
+* ZoeB: How can you get an object to move on its own after you have it appear with the mousePressed function? RutaK: Zoe's question, too.
 
 #### Homework Links
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mathura: [documentation](http://mathuramg.com/itp/icm/2015/09/13/icm-2.html), [sketch](http://mathuramg.com/ICMWork/Class2/AnimateBasic/index.html)
 * Paula Ceballos: [documentation](http://www.itp.paulaceballos.com/?p=28). [Bouncing Balls] (http://www.itp.paulaceballos.com/ICM/ICM_Week%202/Try%201/PCD_ICM_wk2/), [Fortune Teller] (http://www.itp.paulaceballos.com/ICM/ICM_Week%202/Try%202/Fortune%20Teller/)
 * Cristina Cannella: [documentation] (http://www.ccannella.com/2015/09/16/icm-week-2-animation/),[sketch](http://ccannella.com/ICMweek2_ghost/)
-* RutaK: [sketch] (http://itpruta.com/week2_homework_ruta/), [documentation] 
+* RutaK: [sketch] (http://itpruta.com/week2_homework_ruta/), [documentation] (http://www.itpruta.com/week2-homework-variables-mousex-mousey-random/) 
 * KC L: [documentation] (http://kclathrop.com/making-things-move/), [sketch] (http://kclathrop.com/ICM/lathrop_week2/)
 * Zoe Bachman: [documentation] (http://www.zoebachman.net/itp/?p=103), [sketch] (http://www.zoebachman.net/itp/ICM/bachman_week2/)
 * Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Draw 2000](http://emmanuelklein.com/Classes/ICM/HW2/)
