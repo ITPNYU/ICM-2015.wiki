@@ -78,7 +78,6 @@ Homework Links
 *Are there other ways I can time the appearance and disappearance of things other than with frameRate or mouseClick?
 *How can I add and layer multiple images? 
 *If I make changes to my sketch whats the best way to update on cyberduck, does it automatically replace the older file? How do I best organize cyber duck in general? 
-* Is it possible to have a randomly positioned element change position less frequently without reducing frameRate? 
 
 4. Links/Inspiration/Examples (Contribute at least 1 link below)
  * [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
