@@ -64,6 +64,7 @@ Homework Links
  * Rebecca Leopold - [documentation](http://oldobjectsnewideas.com/09152015-2/), [sketch] (http://oldobjectsnewideas.com/_icm/09152015_riversmts/) -- vanishing point
  * Danielle Butler -- [documentation](http://www.danielleisadora.com/2015/09/16/a-systematic-approach-to-p5/), [sketch](http://danielleisadora.com/week2/)-- ya know, texture 
 * Juan Jose Egusquiza -- [documentation](http://www.juanjoegusquiza.com/lion/), [sketch](http://www.juanjoegusquiza.com/LION/)
+* Leslie Ruckman -- [documentation](http://www.leslieruckman.com/sky-writer/), [sketch](http://leslieruckman.com/projects/ruckman_week2/)
 
 2. Read and Watch:
  * [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
