@@ -7,6 +7,39 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 5. (OPTIONAL FOR NOW) Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA). 
 
+
+
+## Week 3
+1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
+   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
+   * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
+   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+2. READ / WATCH (Nothing required, read or watch what you find most helpful)
+  * Stay tuned for a PDF link to Getting Started with p5.js
+  * [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html)
+  * Videos
+      * [Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
+      * [Solving the bouncing ball](https://vimeo.com/channels/learningp5js/138935675)
+      * [else, else if, AND, and OR](https://vimeo.com/channels/learningp5js/138935678)
+      * [boolean variables, buttons, etc.](https://vimeo.com/channels/learningp5js/138935677)
+      * [loops](https://vimeo.com/channels/learningp5js/139013336)
+      * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
+
+#### Questions ([example questions](Example-Questions))
+* question
+
+#### Homework Links
+* Angela, Yun
+* Leon, Carrie
+* Chelsea, Jen
+* Nai-Chen, Yuchi
+* Chino, Ying
+* Olivia, Gal
+* Don, Viniyata
+* Skylar, Hao
+
+
 ## Week 2
 1. Create a sketch that includes (all of these):
   * One element controlled by the mouse.
