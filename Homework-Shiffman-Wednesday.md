@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sabrina Niu -- [documentation](http://sabrinaaa.com/2015/09/15/bubbles-variation_icm_week_2/), [sketch](http://sabrinaaa.com/ICM_week_2/) -- any other comments
 * Mathura: [documentation](http://mathuramg.com/itp/icm/2015/09/13/icm-2.html), [sketch](http://mathuramg.com/ICMWork/Class2/AnimateBasic/index.html)
 * Paula Ceballos: [documentation](http://www.itp.paulaceballos.com/?p=28). [Bouncing Balls] (http://www.itp.paulaceballos.com/ICM/ICM_Week%202/Try%201/PCD_ICM_wk2/), [Fortune Teller] (http://www.itp.paulaceballos.com/ICM/ICM_Week%202/Try%202/Fortune%20Teller/)
+* Cristina Cannella: [documentation] (http://www.ccannella.com/2015/09/16/icm-week-2-animation/),[sketch](http://ccannella.com/ICMweek2_ghost/)
 
 ## Week 1
 * SET UP:
