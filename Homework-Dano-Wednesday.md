@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Why can't I call up an image in P5 using its URL? Can I set a moving point as a variable? - Jordan
 * What methods should we employ in order to best organize our code - Jesse D +1 Jess
 * If I add a mousePressed() function to my drawing program are all the previous shapes I drew still in memory behind the new background or have they been forgotten? -Jess
+* How to setup multiple framerate for different animations. And how to make things keeps on happening even the mouse has been released? -Yan
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
@@ -61,6 +62,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=51),[sketch](http://aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_02/index.html)
 * Jesse H - [documentation coming soon](),[sketch](http://11bsouth.com/ICM2/)
 * Yan --[Sketch](http://www.yanzpro.com/music_mixer/),[Documentation](http://www.yanzpro.com/?p=72)
+
 ## Week 1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
@@ -118,8 +120,6 @@ Why does it not work if I say circle?
 *is there an easy way to understand where objects start and stop? for example, what is considered the 1st,2nd,3rd,4th corner of a rectangle? Corbin
 
 * How can i import svgs? -Eve
-
-* How to setup multiple framerate for different animations. And how to make things keeps on happening even the mouse has been released? -Yan
 
 *How can I see the 
 
