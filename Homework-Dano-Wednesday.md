@@ -55,6 +55,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Satbir - [documentation] (http://www.ssmultani.com/2015/09/14/week-2-stuff-that-changes/), [sketch] (http://ssmultani.com/ICM/week2_hw/)
 * Ondina - [documentation] (http://ondinafrate.com/2015/09/13/the-only-thing-thats-changed-is-everything/), [sketch] (http://ondinafrate.com/icm/ICM_Homework_2/)
 * Marcela 1 - [sketch](http://itp.marcelanowak.com/ICM-2015/week_2_paint/) , [documentation](http://itp.marcelanowak.com/painting-program/)
+* Marcela 2 - [sketch](http://itp.marcelanowak.com/ICM-2015/week_2_composition/) , [documentation](http://itp.marcelanowak.com/dots/)
 * Jesse D - [blog] (http://pancake.wtf/2015/09/16/icm-week-2-assignment-sketch/), [sketch] (http://pancake.wtf/chpperv3/)
 * Jason -- [documentation] (http://www.jasonbeck.info/2015/09/15/making-things-move-with-variables/), [sketch] (http://jasonbeck.info/ICM_Projects/TargetPracticeV6/)
 * Corbin [Smiley Smile] (http://stevejr.net/corbinordel/icmweekthreesept15/icmweekthreesept15/), and [the process] (https://corbinordelforever.files.wordpress.com/2015/09/icmweek2slides1-6-files-merged.pdf)
