@@ -55,6 +55,7 @@
 * [Advection by Robert Seidel](https://vimeo.com/78254212)
 * [Kinograph](http://mepler.com/Kinograph) by Matt Epler
 * [OMOTE - REAL-TIME FACE TRACKING & PROJECTION MAPPING](https://vimeo.com/103425574)
+* [Miguel Chevalier](http://www.fubiz.net/2014/11/13/interactive-carpets-in-italian-castle/) 
 
 ### Performance
 * [Superposition](http://www.creativeapplications.net/events/superposition-5-84-quintillion-facets-of-the-digital-sublime/), Ryoji Ikeda
