@@ -66,6 +66,8 @@ Homework Links
 * Juan Jose Egusquiza -- [documentation](http://www.juanjoegusquiza.com/lion/), [sketch](http://www.juanjoegusquiza.com/LION/)
 * Leslie Ruckman -- [documentation](http://www.leslieruckman.com/sky-writer/), [sketch](http://leslieruckman.com/projects/ruckman_week2/)
 * Shir David -- [documentation](http://www.shirdaviditp.com/icm-week-2-interactive-etch-a-sketch/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_02/Etch/)
+* Christina Choi -- [documentation] (http://itp.christinabc.com/drawing-program/) [sketch] (http://itp.christinabc.com/projects/drawing%20program/)
+
 2. Read and Watch:
  * [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
  * [variables video tutorial](https://vimeo.com/channels/learningp5js/138331676)
