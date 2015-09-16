@@ -25,6 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * RutaK: I've been trying to upload image as my background as per this [instruction] (http://p5js.org/examples/examples/Image_Load_and_Display_Image.php), however all I got was a white background. Would like to check that during/after class.
 * ZoeB: I added sound to my animation and it works in the p5.js editor but not in the browser. I was using this tutorial: http://coursescript.com/notes/interactivecomputing/sound/ and tried both .mp3 and .ogg file types. When I inspect the element in the browser, the assets file doesn't show in the sources...even though cyberduck says it's there?
 * ZoeB: How can you get an object to move on its own after you have it appear with the mousePressed function? RutaK: Zoe's question, too.
+* DanaA: I want to draw a line and have the 2nd point be dictated by my mouse and then I want to set the line wherever my mouse stops (by clicking). How do I do this? 
 
 #### Homework Links
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
@@ -37,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Zoe Bachman: [documentation] (http://www.zoebachman.net/itp/?p=103), [sketch] (http://www.zoebachman.net/itp/ICM/bachman_week2/)
 * Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Draw 2000](http://emmanuelklein.com/Classes/ICM/HW2/)
 * Melanie Hoff -- [sketch v. I] (http://artdelicorp.com/Homework/ART%20DELI%20CORP/), [sketch v. II] (http://artdelicorp.com/Homework/ART%20DELI%20CORP-2/), [documentation] (http://www.artdelicorp.com/2015/09/15/icm-week-2/)
+* Dana A --[dana does ICM] (http://www.blondishmoment.com/icm), [Bowie] (http://www.blondishmoment.com/icm/danaDrawsBowie_2/) 
 
 ## Week 1
 * SET UP:
