@@ -59,7 +59,8 @@ Homework Links
  * EunJee Kim -- [documentation](http://eunjee-kim.com/2015/09/14/162/), [sketch](http://eunjee-kim.com/Origami/) -- I agree, Moon is super helpful.
  * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=93), [sketch]( http://xiweihuang.com/icm/hw/week2/) -- move then press!
  * Zach Coble - [documentation](http://zachcoble.com/itp/icm-week2-documentation/), [sketch](http://zachcoble.com/itp/icm-week2-sketch/) -- digital concrete poetry?
-* Francesca Rodriguez S. - [documentation](http://www.franrodriguezsawaya.com/2015/09/16/animation/), [sketch](http://franrodriguezsawaya.com/ICM/Fran_w2/) - Alice in wonderland!
+ * Francesca Rodriguez S. - [documentation](http://www.franrodriguezsawaya.com/2015/09/16/animation/), [sketch](http://franrodriguezsawaya.com/ICM/Fran_w2/) - Alice in wonderland!
+ *Rebecca Leopold - [documentation](http://oldobjectsnewideas.com/09152015-2/), [sketch] (http://oldobjectsnewideas.com/_icm/09152015_riversmts/) -- vanishing point
 
 2. Read and Watch:
  * [variables mouseX, mouseY video tutorial](https://vimeo.com/channels/learningp5js/138327548)
@@ -69,7 +70,7 @@ Homework Links
  * [map video tutorial](https://vimeo.com/channels/learningp5js/138331801)
 
 3. Questions ([example questions](Example-Questions))
- * question
+ * 
 
 4. Links/Inspiration/Examples (Contribute at least 1 link below)
  * [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
