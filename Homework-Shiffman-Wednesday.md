@@ -22,6 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * RutaK: when I assign mouseX=mouseX+1 the ellipse moves by itself; however, if I move my mouse, it can still control where ellipse is: how do I do that the ellipse moves ONLY by itself?
+* RutaK: I've been trying to upload image as my background as per this [example] (http://p5js.org/examples/examples/Image_Load_and_Display_Image.php), however all I got was a white background. Would like to check that during/after class.
 
 #### Homework Links
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
@@ -29,8 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mathura: [documentation](http://mathuramg.com/itp/icm/2015/09/13/icm-2.html), [sketch](http://mathuramg.com/ICMWork/Class2/AnimateBasic/index.html)
 * Paula Ceballos: [documentation](http://www.itp.paulaceballos.com/?p=28). [Bouncing Balls] (http://www.itp.paulaceballos.com/ICM/ICM_Week%202/Try%201/PCD_ICM_wk2/), [Fortune Teller] (http://www.itp.paulaceballos.com/ICM/ICM_Week%202/Try%202/Fortune%20Teller/)
 * Cristina Cannella: [documentation] (http://www.ccannella.com/2015/09/16/icm-week-2-animation/),[sketch](http://ccannella.com/ICMweek2_ghost/)
-
-*Ruta K: [sketch] (http://itpruta.com/week2_homework_ruta/), 
+* RutaK: [sketch] (http://itpruta.com/week2_homework_ruta/), [documentation] 
 
 
 ## Week 1
