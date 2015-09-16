@@ -118,6 +118,7 @@ Why does it not work if I say circle?
 
 * How can i import svgs? -Eve
 
+* How to setup multiple framerate for different animations. And how to make things keeps on happening even the mouse has been released? -Yan
 
 *How can I see the 
 
@@ -138,3 +139,4 @@ Why does it not work if I say circle?
 * Satbir -- [documentation](http://www.ssmultani.com/category/icm), [sketch](http://www.ssmultani.com/ICM/week_1_hw/)
 * Osama Sehgol -- [Documentation] (http://www.osamasehgol.com/icm/), [Sketch](http://www.osamasehgol.com/moving-smile/)
 * Jesse H -- [Documentation] (http://11bsouth.com/?p=11), [Sketch](http://www.11bsouth.com/FirstCodeingICM/)
+* Yan --[Sketch](http://www.yanzpro.com/music_mixer/),[Documentation](http://www.yanzpro.com/?p=72)
