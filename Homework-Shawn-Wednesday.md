@@ -71,9 +71,11 @@ Homework Links
  * [map video tutorial](https://vimeo.com/channels/learningp5js/138331801)
 
 3. Questions ([example questions](Example-Questions))
- * 
+ * How can I control randomized lines? Can I create a radial pattern? I want to have my sun rays dance!
+ * Is it possible to have two different "frame rates" or the appearance of it, for two different elements in a sketch?
 
 4. Links/Inspiration/Examples (Contribute at least 1 link below)
  * [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
  * [Loved](http://www.kongregate.com/games/alexanderocias/loved) 
  * [Antichamber](https://www.youtube.com/watch?v=pRBySyYITfY)
+ * [Life of Pi] (http://journey.lifeofpimovie.com/)
