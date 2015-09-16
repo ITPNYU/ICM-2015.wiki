@@ -82,6 +82,7 @@ Homework Links
 *How can I add and layer multiple images? 
 *If I make changes to my sketch whats the best way to update on cyberduck, does it automatically replace the older file? How do I best organize cyber duck in general? 
 *how to make the Mouse draw only in Y or X axes?
+*Can I create an alternate state "draw" function where after the mouse clicks you are in a whole new draw function? Is this the same as just writing a new loop function?
 
 4. Links/Inspiration/Examples (Contribute at least 1 link below)
  * [Springs](http://b2renger.github.io/pages_p5js/springs/index.html)
