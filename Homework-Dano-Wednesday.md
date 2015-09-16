@@ -59,6 +59,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Jordan - [Documentation] (http://jordanfrand.com/2015/09/16/icm-week-2-drawing-with-variables/), and voilà [my project](http://jordanfrand.com/miley/)
 * Jess - [documentation](http://itp.jscottdutcher.com/?p=46),[sketch](http://itp.jscottdutcher.com/red_swirl/)
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=51),[sketch](http://aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_02/index.html)
+* Jesse H - [documentation coming soon](),[sketch](http://11bsouth.com/ICM2/)
 
 ## Week 1
 * SET UP:
