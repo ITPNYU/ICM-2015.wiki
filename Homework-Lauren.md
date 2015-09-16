@@ -37,6 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yiting Liu - [documentation](http://www.yitingliu.com/icm/icm-week2-homework/), [sketch](http://www.yitingliu.com/icm/week2_homework)
 * Regina Vetka - [documentation](http://www.blog.reginavetka.com/2015/09/14/animation-i/), [sketch](http://www.blog.reginavetka.com/projects/animation/) 
 * Yuli Cai - [documentation](http://caiyuli.com/2015/09/14/icm-2nd-week-living/), [sketch](http://caiyuli.com/projects/week2Assignments/) 
+* Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/16/icm-week2/), [sketch](http://www.peiyu-luo.com/Projects/ICM-week2HomeWork/) 
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
@@ -131,4 +132,3 @@ sketch: http://bit.ly/1ieSIpT
 * Jamie Ruddy - [documentation] (http://jamieruddyitp.com/?p=71) , [sketch] (http://jamieruddyitp.com/projects/ICM/Jed_the_Emoji/)
 * Kritchaya Twitchsri (Kris) - [documentation] (http://ppaperplane.com/ICM/icmweek1/documentation.JPG) , [sketch] (http://ppaperplane.com/ICM/icmweek1/)
 * Jenn Tis - [documentation] (http://www.jennifertis.com/2015/09/10/icm-week-1/) , [sketch] (http://jennifertis.com/ICM_Partner_Portrait_Tis/)
-
