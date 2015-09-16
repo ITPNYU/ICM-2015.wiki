@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * DanaA: I want to draw a line and have the 2nd point be dictated by my mouse and then I want to set the line wherever my mouse stops (by clicking). How do I do this? Also, what is the easiest way to get an object to cycle continuously across a screen?
 * Serena: How do you use the acceleration function? Would it work to use the acceleration function to change the size of a mouseX, mouseY controlled shape? 
 * Michelle: I cannot tilt shapes and work with arcs. 
+* Xiqiao: How to make an object move in a certain customize path, not just in a line? Is there an event that leading a series of commands when two objects encounter?
 
 #### Homework Links
 * Daniel Shiffman -- [documentation](somelinktoablog), [sketch](http://shiffman.imnyuad.com/example_01_05_zoog/.) -- any other comments
