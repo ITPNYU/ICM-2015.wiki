@@ -22,6 +22,7 @@
 * [Dear Data](http://www.dear-data.com/), Georgia Luipi and Stephanie Posavec
 * [NYC Street Trees](http://jillhubley.com/project/nyctrees/)
 * [Urban Layers](http://io.morphocode.com/urban-layers/)
+* [Google Will Eat Itself] (http://www.gwei.org/pages/diagram/diagram.html)
 
 ### Crowdsourcing
 * [Bicycle Built for 2000](http://www.bicyclebuiltfortwothousand.com/) and [Sheep Market](http://www.thesheepmarket.com/), Aaron Koblin
@@ -89,6 +90,7 @@
 * http://wwwwwwwww.jodi.org
 * Young-Hae Chang Heavy Industries, [BUST DOWN THE DOOR AGAIN!](http://yhchang.com/GATES_OF_HELL.html)
 * Zoe Quinn, [Depression Quest](http://www.depressionquest.com) (fyi some background on [#gamergate](http://deadspin.com/the-future-of-the-culture-wars-is-here-and-its-gamerga-1646145844), which this game was the initial flashpoint for)
+* [Cameron's World](http://www.cameronsworld.net/)
 
 ### More recent net art
 * Eva + Franco Mattes - http://0100101110101101.org/
