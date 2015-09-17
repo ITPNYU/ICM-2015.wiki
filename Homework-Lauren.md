@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * David, Jenn
 * Ella, Wipey
 * Jamie C, Kris
-* Jamie R, An
+* Jamie R, Xingjian An
 * Jared, Sunny
 * Becca, Kendra
 
