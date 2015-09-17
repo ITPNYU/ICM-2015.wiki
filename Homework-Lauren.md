@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to restart the program in a easy way? - Xuhui
   By the way, Nicole's work is awesome!
 * Can animate based on the number or speed of 'clicks' (ie click vs double click)? -Anne
-
+* If I have two dynamic objects. How can I remain the moving track of one object on the canvas while erase the moving track of the other object? -Melody
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
