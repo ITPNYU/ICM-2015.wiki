@@ -159,7 +159,8 @@ function draw() {
 
 ### Code from in-class examples
 
-Combining two design patterns
+Combining two design patterns (genre of recipes)
+
 **State machine** has a "mode" variable that keeps track of which stage or level you are on at in a sequence. The if statement does different things in the draw loop depending on which stage. They you need something like a mouse click, score or in this case timer to change the mode or stage your are in.
 
 **Timer** allows do things at different rates than the draw loop goes.  You need a variable to keep track of lasttime you did something, an if statement that checks whether there difference between the stored time and the current millis is enough to do the the thing again, and then reset the variable to the current millis to check against in the future.
