@@ -124,8 +124,8 @@
 * [Petra Cortright](http://www.petracortright.com/)
 * [Renaissance - 2006 animated film] (https://www.youtube.com/watch?v=oh7s32XRScQ)
 * [Animations for ITV2 British TV Channel] (http://www.fubiz.net/en/2015/08/27/colorful-animations-for-itv2-tv-channel/)
-[Lines Horizontal / Norman McLaren](https://www.youtube.com/watch?v=qJwfeG3Mntk)
-[A Game with Stones / Jan Svankmajer](https://vimeo.com/99961406)
+* [Lines Horizontal / Norman McLaren](https://www.youtube.com/watch?v=qJwfeG3Mntk)
+* [A Game with Stones / Jan Svankmajer](https://vimeo.com/99961406)
 
 
 ### Early artists working with computers
