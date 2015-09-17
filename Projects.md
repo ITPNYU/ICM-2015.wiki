@@ -111,6 +111,7 @@
 * [Claudia Maté] (http://claudiamate.com/)
 * [Bunny Rogers] (http://meryn.ru/)
 * [Beck Interactive 360 music show] (www.hello-again.com/beck360/main/beck360.html)
+* [3d Particles forming shapes] (http://codepen.io/gadgetgnome/pen/jbPxwQ)
 
 ### GIFs, animations, glitch, video
 * [Rollin Leonard](http://rollinleonard.com/)
