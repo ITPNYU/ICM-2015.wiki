@@ -57,6 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jared Friedman - [documentation] (http://www.gemuse.org/2015/09/17/playing-with-time/), [sketch] (http://www.gemuse.org/ClockWorkFin3/)
 * Xingjian An [sketch] (http://xingjianan.com/projects/icm_week2/)
 * Jasmine Soltani - [documentation](http://www.itp.jasminesoltani.com/2015/09/17/a-game-to-elicit-frustration/), [sketch](http://www.itp.jasminesoltani.com/ICM/Game01/)
+* Becca Ricks - [documentation](http://rebecca-ricks.com/2015/09/17/learning-to-animate-in-p5/), [sketch](http://rebecca-ricks.com/2015/09/17/learning-to-animate-in-p5/)
 
 
 # Week 1
