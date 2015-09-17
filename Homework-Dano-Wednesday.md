@@ -182,7 +182,7 @@ function draw() {
       print("Mode "+ mode);
    }
  }
-```javascript
+```
 
 ```javascript
 var catX = 20;
