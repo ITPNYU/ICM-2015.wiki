@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 **Section 2 (12:10pm to 2:40pm)**
 * Esther, Nicole
 * Fengyi, Perry
-* Izzy,  Melody
+* Isabel,  Melody
 * Yuli, Kylin
 * Jamal, Alex
 * Regina, Yiting
