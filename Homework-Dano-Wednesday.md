@@ -1,3 +1,4 @@
+
 '''
 var catX = 20;
 var catY = 20;
@@ -16,7 +17,7 @@ function setup() {
  }
 '''
 
-
+'''
 var directionX = -1;
 
 function setup() {
@@ -34,6 +35,9 @@ function draw() {
   }
 
 }
+'''
+
+
 ### Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
