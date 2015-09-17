@@ -1,5 +1,6 @@
 
 '''
+
 var catX = 20;
 var catY = 20;
 
@@ -15,6 +16,7 @@ function setup() {
      ellipse(catX + i * 5, catY + i * 5, 20, 20);
    }
  }
+
 '''
 
 '''
