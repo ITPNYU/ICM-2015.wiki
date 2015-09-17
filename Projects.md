@@ -97,6 +97,7 @@
 * Young-Hae Chang Heavy Industries, [BUST DOWN THE DOOR AGAIN!](http://yhchang.com/GATES_OF_HELL.html)
 * Zoe Quinn, [Depression Quest](http://www.depressionquest.com) (fyi some background on [#gamergate](http://deadspin.com/the-future-of-the-culture-wars-is-here-and-its-gamerga-1646145844), which this game was the initial flashpoint for)
 * [Cameron's World](http://www.cameronsworld.net/)
+* [Tinderbox Stretchtext Writing System](http://www.natematias.com/stretchtext/).
 
 ### More recent net art
 * Eva + Franco Mattes - http://0100101110101101.org/
