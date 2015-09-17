@@ -61,7 +61,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jasmine Soltani - [documentation](http://www.itp.jasminesoltani.com/2015/09/17/a-game-to-elicit-frustration/), [sketch](http://www.itp.jasminesoltani.com/ICM/Game01/)
 * Becca Ricks - [documentation](http://rebecca-ricks.com/2015/09/17/learning-to-animate-in-p5/), [sketch](http://rebecca-ricks.com/2015/09/17/learning-to-animate-in-p5/)
 * David Lockard -[documentation](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-25/), [Code for sketch 1](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-27/), [2](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-28/)
-* Sunnie We - [documentation] (http://www.sunniewe.com/animation-sea-of-colors/) [sketch] (http://www.sunniewe.com/icm_week2/)
+* Sunnie We - [documentation] (http://www.sunniewe.com/animation-sea-of-colors/), [sketch] (http://www.sunniewe.com/icm_week2/)
 
 
 # Week 1
