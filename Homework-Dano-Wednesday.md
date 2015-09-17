@@ -99,7 +99,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I access information (such as weather) from websites? -- Aaron
     * **Jump ahead to the data week.  Look at LoadString, LoadXML, LoadJSON**
 * Are there math operators that consume more memory or slower than others? -- Jason
-    * For now don't worry about optimization.  Eventually you might worry about graphics but never math
+    * For now don't worry about optimization.  Eventually you might worry about graphics but never math.  This code will output the number of times your computer can do math in one second, and the number of times it can do graphics.  Graphics is a lot less but still much more than you need.
 ```javascript 
         function setup() {
           var counter = 0;
@@ -159,6 +159,11 @@ function draw() {
 
 ### Code from in-class examples
 
+Combining two design patterns
+**State machine** has a "mode" variable that keeps track of which stage or level you are on at in a sequence. The if statement does different things in the draw loop depending on which stage. They you need something like a mouse click, score or in this case timer to change the mode or stage your are in.
+
+**Timer** allows do things at different rates than the draw loop goes.  You need a variable to keep track of lasttime you did something, an if statement that checks whether there difference between the stored time and the current millis is enough to do the the thing again, and then reset the variable to the current millis to check against in the future.
+ 
 ```javascript 
  var lastTime = 0; 
  var mode = 0;
@@ -184,25 +189,8 @@ function draw() {
  }
 ```
 
-```javascript
-var catX = 20;
-var catY = 20;
 
-function setup() {
-  createCanvas(1000,1000);
- }
-
- function draw() {
-   background(1000,1000);
-   catX = catX + 1;
-
-   for (var i = 0; i < 8; i = i + 1) {
-     ellipse(catX + i * 5, catY + i * 5, 20, 20);
-   }
- }
-```
-
-
+Using having a separate variable for speed and direction and using a compound if statement
 ```javascript
 var directionX = -1;
 Var speed = 1;
@@ -223,6 +211,26 @@ function draw() {
 
 }
 ```
+
+Using a for loop to make a moving catapillar
+```javascript
+var catX = 20;
+var catY = 20;
+
+function setup() {
+  createCanvas(1000,1000);
+ }
+
+ function draw() {
+   background(1000,1000);
+   catX = catX + 1;
+
+   for (var i = 0; i < 8; i = i + 1) {
+     ellipse(catX + i * 5, catY + i * 5, 20, 20);
+   }
+ }
+```
+
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
 * Jordan and Jess SD 
