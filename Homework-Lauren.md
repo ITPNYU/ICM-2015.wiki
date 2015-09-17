@@ -76,6 +76,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How do I made something into a sprite? - Jamie
 * Same question with Katie:"Can I change the frame rate for certain element of my sketch versus the whole thing? " -An
 * How can I load an image and convert it to a format that I can edit in the program? -Esther
+* How to change color between several specific color? (such as red-yellow-blue-green-red-yellow-blue...)
+
 
 
 #### Homework Links
