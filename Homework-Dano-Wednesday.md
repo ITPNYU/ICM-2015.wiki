@@ -161,7 +161,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Why can't we declare the variable values when we initialize it? -- Renata
   * **You usually can.  Sometimes you learn more in setup (eg width, height) and want to initialize separately there**
 * How can I access information (such as weather) from websites? -- Aaron
-    * Jump ahead to the data week.  Look at LoadString, LoadXML, LoadJSON
+    * **Jump ahead to the data week.  Look at LoadString, LoadXML, LoadJSON**
 * Are there math operators that consume more memory or slower than others? -- Jason
     * For now don't worry about optimization.  Eventually you might worry about graphics but never math
       `  function setup() {`
@@ -182,17 +182,18 @@ A big part of learning at ITP is learning from each other. So share your work an
         `}`
 
 * Why can't I call up an image in P5 using its URL? Can I set a moving point as a variable? - Jordan
-    * The big bummer of javascript is some called "cross domain" restrictions that don't allow you to use stuff from other websites.  There are work around but for now use a local file.
-    * Maybe think of it as variable moving and point using that variable?
+    * **The big bummer of javascript is some called "cross domain" restrictions that don't allow you to use stuff from other websites.  There are work around but for now use a local file.**
+    * **Maybe think of it as variable moving and point using that variable?**
 * What methods should we employ in order to best organize our code - Jesse D +1 Jess
-    * Use the "Reformat" in the "View" menu to clean up indentation
-    * Call your variables that will make your code more readable like  ellipse(horizEyeLoc,vertEyeLoc,eyeWidth,eyeWidth);
-    * Be excessive with comments
-    * Use functions (coming soon)
+    * **Use the "Reformat" in the "View" menu to clean up indentation**
+    * **Call your variables that will make your code more readable like ellipse(horizEyeLoc,vertEyeLoc,eyeWidth,eyeWidth); ** 
+    * **Be excessive with comments**
+    * **Use functions and objects  (coming soon)**
 * If I add a mousePressed() function to my drawing program are all the previous shapes I drew still in memory behind the new background or have they been forgotten? -Jess
-    * Yep.  When you draw a pixel on top of another pixel it is forgotten.  You would would have to manually store the old value in a variable.
+    * **Yep.  When you draw a pixel on top of another pixel it is forgotten.  You would would have to manually store the old value in a variable.**
 * How to setup multiple framerates for different animations. And how to make things keep on happening even the mouse has been released? How to arranage elements in order(one is on top and the other is below)-Yan
-   * frameRate and delay are not great commands better to learn to use timers with the millis() function. var `lastTime = 0;`
+   * **frameRate and delay are not great commands better to learn to use timers with the millis() function**. 
+var `lastTime = 0;`
 `var xLocation = 50`
 `function setup() {`
   `createCanvas(1000,1000);`
@@ -205,15 +206,15 @@ A big part of learning at ITP is learning from each other. So share your work an
   `}`
   `ellipse(xLocation, 50, 30,30)`
 `}`
-   * Set a variable in mousePressed that gets used in draw instead of using drawing commands in mousePRessed
-   * lines of code above others will draw things on further back layers.
+   * **Set a variable in mousePressed that gets used in draw instead of using drawing commands in mousePRessed**
+   * **lines of code above others will draw things on further back layers.**
 
 
 * How can I make objects rotate, imagine what a ninja star would look like floating through the air - Corbin
-    * use rotate function but be careful to surround it with pushMatrix() before and popMatrix() after.
+    * **use rotate function but be careful to surround it with pushMatrix() before and popMatrix() after.**
 
 * How can I set color to be random, yet within defined bounds/ranges/values of RGB values? Essentially, I am trying to get rid of greys, but don't necessarily want to only use 255 values for RGB (for example, in order to make yellow, blue's value needs to be at zero). - Gustavo
-   * Maybe red = random(0,255); green = random(0,255); blue = random(0,7); 
+   * **Maybe red = random(0,255); green = random(0,255); blue = random(0,7); **
 
 #### Pairs 
 Arrange to spend a half hour working side by side.  You can do separate projects or continue on together with a single project.
