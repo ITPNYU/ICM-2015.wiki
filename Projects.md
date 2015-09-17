@@ -113,6 +113,8 @@
 * [Bunny Rogers] (http://meryn.ru/)
 * [Beck Interactive 360 music show] (www.hello-again.com/beck360/main/beck360.html)
 * [3d Particles forming shapes] (http://codepen.io/gadgetgnome/pen/jbPxwQ)
+* [The Library of Babel](https://libraryofbabel.info/) 
+* [The Library of Babel, image version](https://babelia.libraryofbabel.info/)
 
 ### GIFs, animations, glitch, video
 * [Rollin Leonard](http://rollinleonard.com/)
@@ -122,6 +124,8 @@
 * [Petra Cortright](http://www.petracortright.com/)
 * [Renaissance - 2006 animated film] (https://www.youtube.com/watch?v=oh7s32XRScQ)
 * [Animations for ITV2 British TV Channel] (http://www.fubiz.net/en/2015/08/27/colorful-animations-for-itv2-tv-channel/)
+[Lines Horizontal / Norman McLaren](https://www.youtube.com/watch?v=qJwfeG3Mntk)
+[A Game with Stones / Jan Svankmajer](https://vimeo.com/99961406)
 
 
 ### Early artists working with computers
