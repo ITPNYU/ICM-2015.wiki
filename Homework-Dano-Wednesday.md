@@ -1,6 +1,6 @@
 
-'''
 
+``
 var catX = 20;
 var catY = 20;
 
@@ -17,7 +17,7 @@ function setup() {
    }
  }
 
-'''
+''
 
 '''
 var directionX = -1;
