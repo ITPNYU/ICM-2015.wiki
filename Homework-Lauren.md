@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/16/icm-week2/), [sketch](http://www.peiyu-luo.com/Projects/ICM-week2HomeWork/) 
 * Fengyi Franklin Zhu - [documentation](http://www.fengyizhu.com/archives/277), [sketch](http://fengyizhu.com/project/ICM_A2_G/)
 * Katie Temrowski - [documentation](), [sketch: Project Color Overload](http://www.katietworks.com/ICM_Color_Overload/) - lots of colors! beware haha!
+* Yue(Melody) Hu - [documentation](http://anyemelody.com/2015/09/17/icm-week2-assignment/), [sketch](http://anyemelody.com/ICM/secondwork/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
