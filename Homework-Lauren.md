@@ -46,6 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kendra - [documentation](http://facebook.com), [sketch](http://) - any other comments
 * Jed Watson - [documentation](http://www.jeddwatson.com/2015/09/12/week-2-icm/), [sketch](http://www.jeddwatson.com/Projects%20ICM/watson_week_2_ICM/) - Working on the documentation
 * Anne Goodfriend - [documentation](http://annekgoodfriend.com/simple-animation/), [sketch](http://annekgoodfriend.com/icm/1st%20animation/) 
+* Jamie Charry - [documentation](http://itp.jcharry.com/particles-and-waves-icm-assignment-2/), [sketch](itp.jcharry.com/particlesAndWaves)
 
 # Week 1
 1. SET UP:
