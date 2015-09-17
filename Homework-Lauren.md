@@ -113,6 +113,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sunnie We - [documentation] (http://www.sunniewe.com/animation-sea-of-colors/), [sketch] (http://www.sunniewe.com/icm_week2/)
 * Jamie Ruddy - [documentation] (http://jamieruddyitp.com/?p=125), [sketch] (http://jamieruddyitp.com/projects/ICM/Spaceship%20Animation%20/)
 * Jenn Tis - [documentation] (http://www.jennifertis.com/2015/09/17/icm-week-2-animation/), [sketch] (http://jennifertis.com/ICM_Week2/)
+* Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/09/17/creeping-cubic-process/), [sketch] (http://www.neon-sense.com/projects/creepingcubic/)
+
 
 
 # Week 1
