@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Can I change the frame rate for certain element of my sketch versus the whole thing? - Katie
 * Is there a way to move to give more direction to the 'random movement' animation? (and I second what Nicole asked about not having it be so jumpy) - Katie
 * Has this "Examples" option been on the dropdown all this while? Or is it a new thing with the latest download version? If so, how do I insert an emoticon? Sorry, very random - Sunnie 
+* How do I made something into a sprite? - Jamie
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
