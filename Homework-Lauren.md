@@ -31,6 +31,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   By the way, Nicole's work is awesome!
 * Can animate based on the number or speed of 'clicks' (ie click vs double click)? -Anne
 * If I have two dynamic objects. How can I remain the moving track of one object on the canvas while erase the moving track of the other object? -Melody
+* Can I change the frame rate for certain element of my sketch versus the whole thing? - Katie
+* Is there a way to move to give more direction to the 'random movement' animation? (and I second what Nicole asked about not having it be so jumpy) - Katie 
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
