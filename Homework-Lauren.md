@@ -49,6 +49,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jamie Charry - [documentation](http://itp.jcharry.com/particles-and-waves-icm-assignment-2/), [sketch](http://itp.jcharry.com/particlesAndWaves)
 * Ella Dagan - [documentation] (http://www.ella-dagan.com/animation-with-p5js/),[sketch] (http://www.ella-dagan.com/line%200917.js/)
 * Jared Friedman [sketch] (http://www.gemuse.org/ClockWorkFINAL/)
+* Xingjian An [sketch] (http://xingjianan.com/projects/icm_week2/)
+
 
 # Week 1
 1. SET UP:
