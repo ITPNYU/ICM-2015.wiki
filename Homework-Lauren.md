@@ -42,9 +42,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * David, Jenn
 * Ella, Wipey
 * Jamie C, Kris
-* Jamie R, Kendra
+* Jamie R, An
 * Jared, Sunny
-* Becca, An
+* Becca, Kendra
 
 # Week 2
 1. Add two links of projects that you find inspiring to the [projects page](https://github.com/ITPNYU/ICM-2015/wiki/Projects).
