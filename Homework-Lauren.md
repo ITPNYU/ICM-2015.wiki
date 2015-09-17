@@ -29,6 +29,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a way to make a color gradient that's not as blocky as lerpColor()? - Nicole
 * How to restart the program in a easy way? - Xuhui
   By the way, Nicole's work is awesome!
+* Can animate based on the number or speed of 'clicks' (ie click vs double click)? -Anne
+
 
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
@@ -43,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
 * Kendra - [documentation](http://facebook.com), [sketch](http://) - any other comments
 * Jed Watson - [documentation](http://www.jeddwatson.com/2015/09/12/week-2-icm/), [sketch](http://www.jeddwatson.com/Projects%20ICM/watson_week_2_ICM/) - Working on the documentation
+* Anne Goodfriend - [documentation](http://annekgoodfriend.com/simple-animation/), [sketch](http://annekgoodfriend.com/icm/1st%20animation/) 
 
 # Week 1
 1. SET UP:
