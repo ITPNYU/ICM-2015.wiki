@@ -28,13 +28,13 @@ A big part of learning at ITP is learning from each other. So share your work an
       * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
   * Videos to preview before this week.
       * Functions: the basics
-* Calling vs. defining 
-* [Modularity](https://vimeo.com/channels/learningp5js/139587733)
-* Arguments and parameters 
-* [Re-usability](https://vimeo.com/channels/learningp5js/139587732)
-* [Return types](https://vimeo.com/channels/learningp5js/139587730)
-* Recursion 
-* [Functions inside objects](https://vimeo.com/channels/learningp5js/139587731)
+          * Calling vs. defining 
+          * [Modularity](https://vimeo.com/channels/learningp5js/139587733)
+          * Arguments and parameters 
+          * [Re-usability](https://vimeo.com/channels/learningp5js/139587732)
+          * [Return types](https://vimeo.com/channels/learningp5js/139587730)
+          * Recursion 
+          * [Functions inside objects](https://vimeo.com/channels/learningp5js/139587731)
 
 #### Pairs
 * Satbir - Ondina
