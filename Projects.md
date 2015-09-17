@@ -52,6 +52,7 @@
 * [Robert Hodgin](http://flight404.com/)
 * [Big Screens: Beluga](https://vimeo.com/44995692)
 * [Painting with Watercolours](http://www.creativeapplications.net/openframeworks/painting-with-watercolours-using-openframeworks-fbo-kenichi-yoneda-kynd/), Kenichi Yoneda
+* [Ellie Goulding Lights](http://lights.helloenjoy.com/)
 
 ### Projection
 * [Jennifer Steinkamp](http://jsteinkamp.com/)
@@ -78,6 +79,7 @@
 * [Office for Creative Research](http://o-c-r.org/), [And That's the Way It Is](https://vimeo.com/51650488), [Shakespeare Machine](https://vimeo.com/55963191)
 * [The Oblique Strategies] (http://www.rtqe.net/ObliqueStrategies/OSintro.html)
 * [Y0UNG-HAE CHANG HEAVY INDUSTRIES](http://www.yhchang.com/)
+* [Font Walk](http://www.fontwalk.de/03/)
 
 ### Computer Vision
 * [Augmented Hand Series](http://www.flong.com/projects/augmented-hand-series/), Golan Levin, Kyle McDonald, Chris Sugrue
@@ -114,6 +116,7 @@
 * [Jeremiah Johnson](http://www.datacorruption.org/)
 * Rafaël Rozendaal http://www.newrafael.com/websites
 * [Petra Cortright](http://www.petracortright.com/)
+
 
 ### Early artists working with computers
 * [VICE: The Computer-Generated Acid Trips of the '60s and '70s](http://motherboard.vice.com/blog/the-early-years-of-computer-generated-acid-trips)
