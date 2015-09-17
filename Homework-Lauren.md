@@ -109,6 +109,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * David Lockard -[documentation](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-25/), [Code for sketch 1](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-27/), [2](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-28/)
 * Sunnie We - [documentation] (http://www.sunniewe.com/animation-sea-of-colors/), [sketch] (http://www.sunniewe.com/icm_week2/)
 * Jamie Ruddy - [documentation] (http://jamieruddyitp.com/?p=125), [sketch] (http://jamieruddyitp.com/projects/ICM/Spaceship%20Animation%20/)
+* Jenn Tis - [documentation] (http://www.jennifertis.com/2015/09/17/icm-week-2-animation/), [sketch] (http://jennifertis.com/ICM_Week2/)
 
 
 # Week 1
