@@ -103,7 +103,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jamie Charry - [documentation](http://itp.jcharry.com/particles-and-waves-icm-assignment-2/), [sketch](http://itp.jcharry.com/particlesAndWaves)
 * Ella Dagan - [documentation] (http://www.ella-dagan.com/animation-with-p5js/),[sketch] (http://www.ella-dagan.com/line%200917.js/)
 * Jared Friedman - [documentation] (http://www.gemuse.org/2015/09/17/playing-with-time/), [sketch] (http://www.gemuse.org/ClockWorkFin3/)
-* Xingjian An [sketch] (http://xingjianan.com/projects/icm_week2/)
+* Xingjian An [documentation](http://www.xingjianan.com/2015/09/16/icm-week2-are-you-hungry/
+), [sketch] (http://xingjianan.com/projects/icm_week2/)
 * Jasmine Soltani - [documentation](http://www.itp.jasminesoltani.com/2015/09/17/a-game-to-elicit-frustration/), [sketch](http://www.itp.jasminesoltani.com/ICM/Game01/)
 * Becca Ricks - [documentation](http://rebecca-ricks.com/2015/09/17/learning-to-animate-in-p5/), [sketch](http://rebecca-ricks.com/2015/09/17/learning-to-animate-in-p5/)
 * David Lockard -[documentation](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-25/), [Code for sketch 1](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-27/), [2](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-28/)
