@@ -72,6 +72,7 @@
 ### Text / Typography
 * [Sosolimited](http://sosolimited.com/reconstitution/)
 * [Office for Creative Research](http://o-c-r.org/), [And That's the Way It Is](https://vimeo.com/51650488), [Shakespeare Machine](https://vimeo.com/55963191)
+* [The Oblique Strategies] (http://www.rtqe.net/ObliqueStrategies/OSintro.html)
 
 ### Computer Vision
 * [Augmented Hand Series](http://www.flong.com/projects/augmented-hand-series/), Golan Levin, Kyle McDonald, Chris Sugrue
