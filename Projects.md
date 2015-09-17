@@ -120,6 +120,8 @@
 * [Jeremiah Johnson](http://www.datacorruption.org/)
 * Rafaël Rozendaal http://www.newrafael.com/websites
 * [Petra Cortright](http://www.petracortright.com/)
+* [Renaissance - 2006 animated film] (https://www.youtube.com/watch?v=oh7s32XRScQ)
+* [Animations for ITV2 British TV Channel] (http://www.fubiz.net/en/2015/08/27/colorful-animations-for-itv2-tv-channel/)
 
 
 ### Early artists working with computers
