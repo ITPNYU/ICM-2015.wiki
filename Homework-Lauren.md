@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Anne Goodfriend - [documentation](http://annekgoodfriend.com/simple-animation/), [sketch](http://annekgoodfriend.com/icm/1st%20animation/) 
 * Jamie Charry - [documentation](http://itp.jcharry.com/particles-and-waves-icm-assignment-2/), [sketch](http://itp.jcharry.com/particlesAndWaves)
 * Ella Dagan - [documentation] (http://www.ella-dagan.com/animation-with-p5js/),[sketch] (http://www.ella-dagan.com/line%200917.js/)
-* Jared Friedman [sketch] (http://www.gemuse.org/ClockWorkFin3/)
+* Jared Friedman - [documentation] (http://www.gemuse.org/2015/09/17/playing-with-time/), [sketch] (http://www.gemuse.org/ClockWorkFin3/)
 * Xingjian An [sketch] (http://xingjianan.com/projects/icm_week2/)
 * Jasmine Soltani - [documentation](http://www.itp.jasminesoltani.com/2015/09/17/a-game-to-elicit-frustration/), [sketch](http://www.itp.jasminesoltani.com/ICM/Game01/)
 
