@@ -1,7 +1,6 @@
 
 
-``
-var catX = 20;
+`` var catX = 20;
 var catY = 20;
 
 function setup() {
@@ -15,9 +14,9 @@ function setup() {
    for (var i = 0; i < 8; i = i + 1) {
      ellipse(catX + i * 5, catY + i * 5, 20, 20);
    }
- }
+'' }
 
-''
+
 
 '''
 var directionX = -1;
