@@ -109,7 +109,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ), [sketch] (http://xingjianan.com/projects/icm_week2/)
 * Jasmine Soltani - [documentation](http://www.itp.jasminesoltani.com/2015/09/17/a-game-to-elicit-frustration/), [sketch](http://www.itp.jasminesoltani.com/ICM/Game01/)
 * Becca Ricks - [documentation](http://rebecca-ricks.com/2015/09/17/learning-to-animate-in-p5/), [sketch](http://rebecca-ricks.com/2015/09/17/learning-to-animate-in-p5/)
-* David Lockard -[documentation](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-25/), [Code for sketch 1](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-27/), [2](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-28/)
+* David Lockard -[documentation](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-25/), [Mouse movement+click](http://moqn.net/david/homework2/), [Randomness+click](http://moqn.net/david/ICMsh1/)
 * Sunnie We - [documentation] (http://www.sunniewe.com/animation-sea-of-colors/), [sketch] (http://www.sunniewe.com/icm_week2/)
 * Jamie Ruddy - [documentation] (http://jamieruddyitp.com/?p=125), [sketch] (http://jamieruddyitp.com/projects/ICM/Spaceship%20Animation%20/)
 * Jenn Tis - [documentation] (http://www.jennifertis.com/2015/09/17/icm-week-2-animation/), [sketch] (http://jennifertis.com/ICM_Week2/)
