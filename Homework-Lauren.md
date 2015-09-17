@@ -64,6 +64,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Becca Ricks - [documentation](http://rebecca-ricks.com/2015/09/17/learning-to-animate-in-p5/), [sketch](http://rebecca-ricks.com/2015/09/17/learning-to-animate-in-p5/)
 * David Lockard -[documentation](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-25/), [Code for sketch 1](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-27/), [2](https://wp.nyu.edu/tisch-davidlockard/2015/09/17/auto-draft-28/)
 * Sunnie We - [documentation] (http://www.sunniewe.com/animation-sea-of-colors/), [sketch] (http://www.sunniewe.com/icm_week2/)
+* Jamie Ruddy - [documentation] (http://jamieruddyitp.com/?p=125), [sketch] (http://jamieruddyitp.com/projects/ICM/Spaceship%20Animation%20/)
 
 
 # Week 1
