@@ -96,6 +96,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jamal Combs - [documentation](https://jamalcombs.wordpress.com/2015/09/17/p5-js-animation/)
 * Jae Woo Ha - [documentation] (http://www.jaewooha.com/2015/09/17/bubbles-and-more-bubbles-icm-2nd-week/), [sketch] (http://www.jaewooha.com/week2_ICM/)
 * Esther Hersh - [documentation] (http://www.estherhershitp.com/?p=50), [sketch] (http://estherhershitp.com/forest/)
+* Quest Kennelly - [documentation] (http://www.questkennelly.com/index.php/icm-2/),[sketch](http://questkennelly.com/spiro/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Your Name - [documentation](http://), [sketch](http://) - any other comments
