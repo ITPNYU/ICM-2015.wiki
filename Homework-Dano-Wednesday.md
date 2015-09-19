@@ -48,6 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * question
+* How can I make that my sketch adapt to the actual screen size of the user or maybe to the dimensions of the web browser?
 
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
