@@ -75,7 +75,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Serena Parr -- [Documentation] (http://serenaparr.com/itp/2015/09/16/icm-2-illustration/), [watercolor 1] (http://serenaparr.com/projects/itp/icm/watercolor/), [watercolor fleeting] (http://serenaparr.com/projects/itp/icm/watercolors/)
 * Michelle Alves -- [Techaboom] (http://www.techaboom.com/p5-js-with-variables/), [Crazy for Carrots] (http://techaboom.com/rabbit/)
 * Lindsey Johnson -- [Documentation] (http://www.itp.lindseyfrances.com/2015/09/16/icm-week-2/), [Monochromatic Seasscape] (http://www.itp.lindseyfrances.com/Week%202/)
-* Soyeon Chung--[sketch 1-practice](http://soyeonchung.net/icm_week02_a/)_[sketch 2-apple picking](http://soyeonchung.net/icm_week02/)
+* Soyeon Chung--[blog](http://www.soyeonchung.net/2015/09/17/icm_week02-simple-animation/),[sketch 1-practice](http://soyeonchung.net/icm_week02_a/),[sketch 2-apple picking](http://soyeonchung.net/icm_week02/)
 * Xiqiao Zhou--[Assignment2](http://www.zhouxiqiao.com/?p=47), [Ride](http://zhouxiqiao.com/itp/icm/02/ride/)
 
 ## Week 1
