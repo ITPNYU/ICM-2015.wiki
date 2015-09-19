@@ -118,3 +118,4 @@ Homework Links
 
 #### Homework Links
 * Shawn Van Every -- [documentation] (), [sketch] (http://www.walking-productions.com/icm_2015/week3/)
+* Ian Gibson -- [documentation] (http://www.iancgibson.com/if-buttons-icm-week-3/), [sketch] (http://iancgibson.com/ICM-HW3/)
