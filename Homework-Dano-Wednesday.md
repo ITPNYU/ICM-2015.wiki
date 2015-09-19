@@ -58,7 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jason -
 * Corbin -
 * Jordan - 
-* Aaron - 
+* Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=132), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_03/)
 * Jesse H -
 * Yan --
 * Gustavo - 
