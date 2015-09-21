@@ -36,6 +36,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 
 #### Add your homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch]
+* Roopa Vasudevan -- [documentation](http://www.naokiishizuka.com/?p=91), [sketch](http://www.naokiishizuka.com/projects/icm/third_assignment_lowpass/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
