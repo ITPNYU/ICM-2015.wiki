@@ -49,6 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * question
 * How can I make that my sketch adapt to the actual screen size of the user or maybe to the dimensions of the web browser?
+* How on earth can I make a triangular-shaped button? - Jordan
 
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
