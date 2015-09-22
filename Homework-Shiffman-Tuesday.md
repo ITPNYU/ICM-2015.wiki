@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Don[TEAM](http://doyoki.com/project/icm/icm_week3/team)  [DON](http://doyoki.com/project/icm/icm_week3/don)  [BLOG](https://doohickyy.wordpress.com/2015/09/22/intro2icm-week3/), Viniyata
 * Skylar, Hao
 [BLOG] (http://www.haodoyouturnthison.com/2015/09/icm_hw3-astro-falling), 
-[SKETCH] (http://www.haodoyouturnthison.com/ICM/astrocombined),  
+[SKETCH] (http://www.haodoyouturnthison.com/ICM/astrocombined), 
 [HAO.VER] (http://www.haodoyouturnthison.com/ICM/astro)
 
 
