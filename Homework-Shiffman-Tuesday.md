@@ -28,12 +28,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Leon: all things push, pop, translate, rotate complicate the use of mouseX and mouseY, is there any clever way of doing that?
 * Viniyata: Is there a way to have 2 separate draw functions in one file and have them function independent of one another?
 * Angela: Brain overload. How do we keep track of all that we know and how it all relates to each other? The more functions and events and words we learn, it's hard to understand how they all interact. Also, can we use push/pop to link a little character image together and then use that whole block of code in way that we can click it as a button if it is moving? - or are we not there yet?
-
+* Chelsea - where exactly do you have to put images to use them? confused by the "local server" info on the p5 site.
 
 #### Homework Links
 * Angela, Yun - [Angela Sketch] (http://angelaitp.com/PROJECTS/ICM%20Week%203/Week3%20Code%20-%20KingKong%20Taxi/), [Documentation] (http://www.angelaitp.com/2015/09/22/icm-king-kong-just-needs-some-love/),[Yun Li & Angela] (http://www.yunllii.com/ICM/week3/)
 * Leon, Carrie - [abstract madness] (http://itp.leoneckert.com/icm/week3/2/) [documentation](https://github.com/leoneckert/p5-homeworkWithCarrie), [leon's slider collection] (http://itp.leoneckert.com/icm/week3/1/) [documentation] (https://github.com/leoneckert/p5-sliders-in-use)
-* Chelsea, Jen - [Jen Sketch 1](http://jkitppit.com/icm/150921_hexagosh-slider/), [Jen Sketch 2](http://jkitppit.com/icm/150916_hexagosh/), [Documentation](http://www.jkitppit.com/2015/09/20/icm-algorithmic-design/)
+* Chelsea, Jen - [Jen Sketch 1](http://jkitppit.com/icm/150921_hexagosh-slider/), [Jen Sketch 2](http://jkitppit.com/icm/150916_hexagosh/), [Documentation](http://www.jkitppit.com/2015/09/20/icm-algorithmic-design/), [Chelsea Sketch](http://www.chelseapfohl.nyc/dodecahedron_interaction), [documentation](http://www.chelseapfohl.nyc/2015/09/19/computational-media-interactive-sketch-w-partner-input/)
 * Nai-Chen, Yuchi - [Yuchi Nai-Chen Sketch](http://yuchima.com/projects/mondrian/), [Yuchi Nai-Chen Blog](http://www.ync616.com/2015/09/22/icmweek3_recreat-mondrian-yuchi-ma-naichen-yang/)
 * Chino, Ying -- [Chino sketch](http://itp.chino.kim/icm/icm3.2/), [Chino blog](http://itp.chino.kim/2015/09/21/icm-week-3-new-buttons/) , [Ying sketch] (http://heying.info/Alexander_Chino/),  [Ying Blog](http://www.heying.info/code-with-chino_icm-week-3/)
 * Olivia, Gal - [Gal's sketch](http://gal-nissim.com/ICM/heart/),[documentation](http://www.gal-nissim.com/2015/09/22/the-pulse/), [Olivia's sketch](http://www.cuevainteractive.com/jamika/), [Oivia's blog](http://www.cuevainteractive.com/?p=133)
