@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
 * Angela, Yun
 * Leon, Carrie
-* Chelsea, Jen
+* Chelsea, Jen - [Jen Sketch 1](http://jkitppit.com/icm/150921_hexagosh-slider/), [Jen Sketch 2](http://jkitppit.com/icm/150916_hexagosh/), [Frustration Documentation](http://www.jkitppit.com/2015/09/20/icm-algorithmic-design/)
 * Nai-Chen, Yuchi
 * Chino, Ying -- [Chino sketch](http://itp.chino.kim/icm/icm3.2/), [Chino blog](http://itp.chino.kim/2015/09/21/icm-week-3-new-buttons/)
 * Olivia, Gal
