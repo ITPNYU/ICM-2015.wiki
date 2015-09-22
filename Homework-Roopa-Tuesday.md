@@ -53,7 +53,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/09/22/itp-assignment-3/), [sketch](http://kasia.dreamhosters.com/homework/homework_3/attempt_2/)
 * Nikita Huggins -- [documentation](http://www.nikitahuggins.com/2015/09/22/gui-animation-interaction/), [sketch](http://nikitahuggins.com/Projects/ICM/homework_3.1nikita/)
 * Yuan (Serena) Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/22/breadboard-and-pop-music-inspired-gui/), [sketch]()
-*Sicong Chen [sketch](http://www.sicongchen.com/?p=16)
+* Sicong -- [documentation](http://www.sicongchen.com/?p=16), [sketch]()
 
 ## Week 2
 1. Create a sketch that includes (all of these):
