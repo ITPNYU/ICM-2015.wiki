@@ -22,6 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 - Post your question here
+-Wondering how to make moving objects react to each other by "watching" each others' respective xy coordinates...?
 
 #### Pairs 
 Arrange to spend a half hour working side by side to start your assignments together.  You can do separate projects or continue on together with a single project.
@@ -38,6 +39,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch]
 * Naoki Ishizuka -- [documentation](http://www.naokiishizuka.com/?p=91), [sketch](http://www.naokiishizuka.com/projects/icm/third_assignment_lowpass/)
 * Nicola Carpeggiani -- [documentation](http//......), [sketch](http://nicolacarpeggiani.com/projects/ICM/week3/mpc/)
+* Andrew Telichan -- [documentation](http://telichan.com/icm-homework-3/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
