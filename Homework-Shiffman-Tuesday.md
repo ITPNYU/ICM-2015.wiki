@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 
 #### Homework Links
-* Angela, Yun
+* Angela, Yun - [Angela Sketch] (http://angelaitp.com/PROJECTS/ICM%20Week%203/Week3%20Code%20-%20KingKong%20Taxi/), [Documentation] TBD
 * Leon, Carrie
 * Chelsea, Jen - [Jen Sketch 1](http://jkitppit.com/icm/150921_hexagosh-slider/), [Jen Sketch 2](http://jkitppit.com/icm/150916_hexagosh/), [Documentation](http://www.jkitppit.com/2015/09/20/icm-algorithmic-design/)
 * Nai-Chen, Yuchi - [Yuchi Nai-Chen Sketch](http://yuchima.com/projects/mondrian/)
