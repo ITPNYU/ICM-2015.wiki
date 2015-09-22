@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - What's the best way to keep objects from intersection/overlapping? I feel like I did this a really roundabout way. (Lisa)
 - What's the best way to combine a 10PRINT with a GUI? (kasia)
 - Can we layer up different backgrounds, and even merge effects? If so, how? (Serena Xue)
+-How do you make the ball bounce against a moving object? (Adi Wiedersheim)
 
 #### Pairs 
 Arrange to spend a half hour working side by side to start your assignments together.  You can do separate projects or continue on together with a single project.
