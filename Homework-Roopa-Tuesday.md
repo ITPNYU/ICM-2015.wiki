@@ -45,7 +45,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 #### Add your homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch]
 * Naoki Ishizuka -- [documentation](http://www.naokiishizuka.com/?p=91), [sketch](http://www.naokiishizuka.com/projects/icm/third_assignment_lowpass/)
-* Nicola Carpeggiani -- [documentation](http//......), [sketch](http://nicolacarpeggiani.com/projects/ICM/week3/mpc/)
+* Nicola Carpeggiani -- [documentation](http://www.nicolacarpeggiani.com/?p=124), [sketch](http://nicolacarpeggiani.com/projects/ICM/week3/mpc/)
 * Andrew Telichan -- [documentation](http://telichan.com/icm-homework-3/)
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/22/build-your-own-gui/), [sketch](http://computational.byethost18.com/assignment3/)
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/129618946008/assignment-3), [sketch](http://www.jasmineclee.net/projects/icm/assignment3/)
