@@ -48,6 +48,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 * Lisa Jamhoury -- [documentation](http://lmj.io/trumpong/), [sketch](http://lmj.io/projects/icm/trumpong/)
 * Nilomee Jesrani -- [documentation](http://www.nilomeejesrani.com/itp/assignment-3-say-cheese-game-design/),[sketch](http://www.nilomeejesrani.com/itp/Projects/HW3.2_Nilomee/)
 * Anqi Zhao --[documentation](http://angelinazhao.com/computational_media/game_design.html),[sketch](http://angelinazhao.com/computational_media/pong/)
+* Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/09/22/itp-assignment-3/), [sketch](http://kasia.dreamhosters.com/homework/homework_3/attempt_2/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
