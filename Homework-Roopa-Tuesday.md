@@ -50,7 +50,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 * Nilomee Jesrani -- [documentation](http://www.nilomeejesrani.com/itp/assignment-3-say-cheese-game-design/),[sketch](http://www.nilomeejesrani.com/itp/Projects/HW3.2_Nilomee/)
 * Anqi Zhao --[documentation](http://angelinazhao.com/computational_media/game_design.html),[sketch](http://angelinazhao.com/computational_media/pong/)
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/09/22/itp-assignment-3/), [sketch](http://kasia.dreamhosters.com/homework/homework_3/attempt_2/)
-Nikita Huggins -- [documentation](http://www.nikitahuggins.com/2015/09/22/gui-animation-interaction/), [sketch] http://nikitahuggins.com/Projects/ICM/homework3_nikita
+* Nikita Huggins -- [documentation](http://www.nikitahuggins.com/2015/09/22/gui-animation-interaction/), [sketch]http://nikitahuggins.com/Projects/ICM/homework3_nikita
 
 ## Week 2
 1. Create a sketch that includes (all of these):
