@@ -11,6 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * READ AND WATCH:
    - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the Learning p5.js series.
    - [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html) might be helpful as a refresher.
+   - Optional reading: [The Work of Art in the Age of Mechanical Reproduction](http://www.berk-edu.com/VisualStudies/readingList/06b_benjamin-work%20of%20art%20in%20the%20age%20of%20mechanical%20reproduction.pdf), Walter Benjamin
 
 * DO:
    - Homework: Work with functions in your sketch this week. Aim to keep draw() as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. If you are inspired by the power of modularity, feel free to elaborate on the assignment. Some ideas:
