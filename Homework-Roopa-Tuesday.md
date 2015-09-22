@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - What's the best way to combine a 10PRINT with a GUI? (kasia)
 - Can we layer up different backgrounds, and even merge effects? If so, how? (Serena Xue)
 -How do you make the ball bounce against a moving object? (Adi Wiedersheim)
--what is the best way to set multiple periphery limits i.e. moving in a maze (madeline)
+- What is the best way to set multiple periphery limits i.e. moving in a maze (madeline)
 
 #### Pairs 
 Arrange to spend a half hour working side by side to start your assignments together.  You can do separate projects or continue on together with a single project.
