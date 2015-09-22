@@ -56,6 +56,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 * Yuan (Serena) Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/22/breadboard-and-pop-music-inspired-gui/), [sketch](http://bucketlistxdesign.com/HW3_YuanXue/)
 * Sicong -- [documentation](http://www.sicongchen.com/?p=16), [sketch]()
 * Adi Wiedersheim -- [documentation] (http://www.adiwiedersheim.com/2015/09/22/pong/)
+* Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=106), [sketch](http://www.aaronparsekian.com/projects/ICMassignment3/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
