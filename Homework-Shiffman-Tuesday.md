@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Leon, Carrie
 * Chelsea, Jen
 * Nai-Chen, Yuchi
-* Chino, Ying
+* Chino, Ying -- [Chino sketch](http://itp.chino.kim/icm/icm3.2/), [Chino blog](http://itp.chino.kim/2015/09/21/icm-week-3-new-buttons/)
 * Olivia, Gal
 * Don[TEAM](http://doyoki.com/project/icm/icm_week3/team)  [DON](http://doyoki.com/project/icm/icm_week3/don)  [BLOG](https://doohickyy.wordpress.com/2015/09/22/intro2icm-week3/), Viniyata
 * Skylar, Hao
