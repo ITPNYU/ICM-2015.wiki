@@ -24,6 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Post your question here
 -Wondering how to make moving objects react to each other by "watching" each others' respective xy coordinates...?
 - How do you drag other shapes that are not ellipses and rectangles? How does the offset variable work?? (Eric)
+- How do you make it so you can't draw over something you've already drawn? (For example, in Snake, how do I make the player lose the game -- stop the drawing -- when it hits a previous line of the snake?) (Jasmine)
 
 #### Pairs 
 Arrange to spend a half hour working side by side to start your assignments together.  You can do separate projects or continue on together with a single project.
@@ -42,6 +43,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 * Nicola Carpeggiani -- [documentation](http//......), [sketch](http://nicolacarpeggiani.com/projects/ICM/week3/mpc/)
 * Andrew Telichan -- [documentation](http://telichan.com/icm-homework-3/)
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/22/build-your-own-gui/), [sketch](http://computational.byethost18.com/assignment3/)
+* Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/129618946008/assignment-3), [sketch](http://www.jasmineclee.net/projects/icm/assignment3/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
