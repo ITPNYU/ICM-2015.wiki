@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nai-Chen, Yuchi
 * Chino, Ying -- [Chino sketch](http://itp.chino.kim/icm/icm3.2/), [Chino blog](http://itp.chino.kim/2015/09/21/icm-week-3-new-buttons/)
 * Olivia, Gal - [Gal's sketch](http://gal-nissim.com/ICM/heart/),[documentation](http://www.gal-nissim.com/2015/09/22/the-pulse/), [Olivia's sketch](http://www.cuevainteractive.com/jamika/), [Oivia's blog](http://www.cuevainteractive.com/?p=133)
-* Don[TEAM](http://doyoki.com/project/icm/icm_week3/team)  [DON](http://doyoki.com/project/icm/icm_week3/don)  [BLOG](https://doohickyy.wordpress.com/2015/09/22/intro2icm-week3/), Viniyata [TEAM SKETCH - FISH or BEE](http://itp.viniyatapany.com/icm/week3/fish-or-bee/)  [SKETCH] (http://itp.viniyatapany.com/icm/week3/fish-game/) [BLOG](http://itp.viniyatapany.com/fall2015/intro-to-computational-media/week-3-games/)
+* Don[TEAM](http://doyoki.com/project/icm/icm_week3/team)  [DON](http://doyoki.com/project/icm/icm_week3/don)  [BLOG](https://doohickyy.wordpress.com/2015/09/22/intro2icm-week3/), Viniyata [Team Sketch - Fish or Bee](http://itp.viniyatapany.com/icm/week3/fish-or-bee/) , [Sketch - Fish Game] (http://itp.viniyatapany.com/icm/week3/fish-game/), [Blog](http://itp.viniyatapany.com/fall2015/intro-to-computational-media/week-3-games/)
 * Skylar, Hao
 [BLOG] (http://www.haodoyouturnthison.com/2015/09/icm_hw3-astro-falling), 
 [SKETCH] (http://www.haodoyouturnthison.com/ICM/astrocombined), 
