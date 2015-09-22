@@ -41,7 +41,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 * Naoki Ishizuka -- [documentation](http://www.naokiishizuka.com/?p=91), [sketch](http://www.naokiishizuka.com/projects/icm/third_assignment_lowpass/)
 * Nicola Carpeggiani -- [documentation](http//......), [sketch](http://nicolacarpeggiani.com/projects/ICM/week3/mpc/)
 * Andrew Telichan -- [documentation](http://telichan.com/icm-homework-3/)
-* Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/22/build-your-own-gui/),[sketch](http://computational.byethost18.com/assignment3/)
+* Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/22/build-your-own-gui/), [sketch](http://computational.byethost18.com/assignment3/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
