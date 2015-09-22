@@ -27,6 +27,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 * Leon: all things push, pop, translate, rotate complicate the use of mouseX and mouseY, is there any clever way of doing that?
 * Viniyata: Is there a way to have 2 separate draw functions in one file and have them function independent of one another?
+* Angela: Brain overload. How do we keep track of all that we know and how it all relates to each other? The more functions and events and words we learn, it's hard to understand how they all interact. Also, can we use push/pop to link a little character image together and then use that whole block of code in way that we can click it as a button if it is moving? - or are we not there yet?
+
 
 #### Homework Links
 * Angela, Yun
