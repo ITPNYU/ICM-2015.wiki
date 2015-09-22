@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nai-Chen, Yuchi
 * Chino, Ying
 * Olivia, Gal
-* Don, Viniyata
+* Don[TEAM](http://doyoki.com/project/icm/icm_week3/team)/[DON](http://doyoki.com/project/icm/icm_week3/don), Viniyata
 * Skylar, Hao
 
 ## Week 2
