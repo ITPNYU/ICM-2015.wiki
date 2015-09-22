@@ -6,6 +6,23 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 4. Post your sketch online.
 
+## Week 4
+* The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep draw() as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+
+2. READ / WATCH (Nothing required, read or watch what you find most helpful)
+   - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
+   * Stay tuned for a PDF link to Getting Started with p5.js
+
+#### Questions ([example questions](Example-Questions))
+- Post your question here
+
+#### Add your homework here
+* Name
+
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
    * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
@@ -13,7 +30,6 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
 
 2. READ / WATCH (Nothing required, read or watch what you find most helpful)
-  * Stay tuned for a PDF link to Getting Started with p5.js
   * [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html)
   * Videos
       * [Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
