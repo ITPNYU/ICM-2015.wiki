@@ -7,6 +7,24 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' shared Dropbox folder. 
 
+## Week 4
+* READ AND WATCH:
+   - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the Learning p5.js series.
+   - [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html) might be helpful as a refresher.
+
+* DO:
+   - Homework: Work with functions in your sketch this week. Aim to keep draw() as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Some ideas:
+     - Use a function to draw a design different ways
+     - Use a function to draw a (complex) design multiple times.
+     - Go back to a previous p5.js sketch and try to re-create it, this time utilizing functions.
+     - Invent your own exercise related to functions.
+
+#### Questions ([example questions](Example-Questions))
+- Post your question here
+
+#### Add your homework here
+* Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
+
 ## Week 3
 * READ AND WATCH:
    - ["Hackers and Painters"](http://www.paulgraham.com/hp.html) by Paul Graham
