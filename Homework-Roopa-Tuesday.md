@@ -25,6 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 -Wondering how to make moving objects react to each other by "watching" each others' respective xy coordinates...?
 - How do you drag other shapes that are not ellipses and rectangles? How does the offset variable work?? (Eric)
 - How do you make it so you can't draw over something you've already drawn? (For example, in Snake, how do I make the player lose the game -- stop the drawing -- when it hits a previous line of the snake?) (Jasmine)
+- What's the best way to keep objects from intersection/overlapping? I feel like I did this a really roundabout way. (Lisa)
 
 #### Pairs 
 Arrange to spend a half hour working side by side to start your assignments together.  You can do separate projects or continue on together with a single project.
