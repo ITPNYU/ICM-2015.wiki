@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Skylar, Hao
 [BLOG] (http://www.haodoyouturnthison.com/2015/09/icm_hw3-astro-falling) 
 [SKETCH] (http://www.haodoyouturnthison.com/ICM/astrocombined) 
-
+[HAO.VER] (http://www.haodoyouturnthison.com/ICM/astro)
 ## Week 2
 1. Create a sketch that includes (all of these):
   * One element controlled by the mouse.
