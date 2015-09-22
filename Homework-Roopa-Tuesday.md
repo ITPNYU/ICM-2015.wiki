@@ -59,6 +59,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 * Adi Wiedersheim -- [documentation] (http://www.adiwiedersheim.com/2015/09/22/pong/)
 * Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=106), [sketch](http://www.aaronparsekian.com/projects/ICMassignment3/)
 * * Madeline Welsh -- [documentation] (http://www.madelinewelsh.com/2015/09/22/icm-week-3-ping-pong-updated/), [sketch] (http://www.madelinewelsh.com/projects/homework_3/)
+* Aaron Parsekian -- [documentation](http://www.aaronparsekian.com/?p=106), [sketch](http://wangxinyao-design.com/icm/assignment3.1)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
