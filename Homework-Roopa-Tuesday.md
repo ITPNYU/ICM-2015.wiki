@@ -46,6 +46,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/09/22/build-your-own-gui/), [sketch](http://computational.byethost18.com/assignment3/)
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/129618946008/assignment-3), [sketch](http://www.jasmineclee.net/projects/icm/assignment3/)
 * Lisa Jamhoury -- [documentation](http://lmj.io/trumpong/), [sketch](http://lmj.io/projects/icm/trumpong/)
+* Nilomee Jesrani -- [documentation],[[sketch](http://www.nilomeejesrani.com/itp/Projects/HW3.2_Nilomee/)]
 
 ## Week 2
 1. Create a sketch that includes (all of these):
