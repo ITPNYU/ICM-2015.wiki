@@ -7,8 +7,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online.
 
 ## Week 4
-* The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep draw() as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
-     - Reorganize "groups of variables" into objects
+* The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects.
      - Break code out of `setup()` and `draw()` into functions.
      - Use a function to draw a complex design multiple times with different arguments.
      - If you are feeling ambitious, try embedding a function into an object.
