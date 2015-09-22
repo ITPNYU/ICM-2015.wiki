@@ -50,10 +50,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 * How can I make that my sketch adapt to the actual screen size of the user or maybe to the dimensions of the web browser?
 * How on earth can I make a triangular-shaped button? - Jordan
+* How can I consider the object coordinates the reference itself do some transformations such as movement and rotation, instead of considering the coordinates from the canvas? - Renata
 
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
-* Renata Gaui -
+* Renata Gaui - [documentation] (http://www.gauirenata.com/2015/09/22/icm-week03/), [sketch] (http://www.gauirenata.com/projects/renataweek03/)
 * Eve Weinberg - 
 * Satbir - 
 * Marcela  - 
