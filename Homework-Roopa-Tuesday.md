@@ -13,9 +13,9 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [John Kuiphoff's animation tutorial](http://coursescript.com/notes/interactivecomputing/animation/index.html) might be helpful as a refresher.
 
 * DO:
-   - Homework: Work with functions in your sketch this week. Aim to keep draw() as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Some ideas:
+   - Homework: Work with functions in your sketch this week. Aim to keep draw() as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. If you are inspired by the power of modularity, feel free to elaborate on the assignment. Some ideas:
      - Use a function to draw a design different ways
-     - Use a function to draw a (complex) design multiple times.
+     - Use a function to draw a complex design multiple times.
      - Go back to a previous p5.js sketch and try to re-create it, this time utilizing functions.
      - Invent your own exercise related to functions.
 
