@@ -29,6 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ZoeB: can you get a switch to keep one of it's positions permanently - say go from off to on and then remain on for the rest of the sketch?
 * Paula: the mousePressed function seems to be tricky to master. Is there something else after "function mousePressed()" that needs to be written in order for it to work?
 * Cristina: How could we have the sine waves continue to run even if we click somewhere else to trigger another? 
+* Dana: How do we add animation to for loops? How do I make an object emanate from the same point over and over? 
 
 #### Homework Links
 * Zoe, Xiqiao [Zoe's blog post] (http://www.zoebachman.net/itp/?p=152), [Zoe's button game] (http://www.zoebachman.net/itp/ICM/bachman_week3/), [Zoe's riff on Xiqiao's sketch] (http://www.zoebachman.net/itp/ICM/xiqiao_collab/)
@@ -38,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dana, Lindsey [Lindsey's Sketch] (http://www.itp.lindseyfrances.com/Week%203/), [Changes to Dana's Code] (http://www.itp.lindseyfrances.com/Week%203%20pt%202/Space_collaboration_assignment/), [Lindsey's blog post] (http://www.itp.lindseyfrances.com/2015/09/23/icm-week-3-trading-code/)
 * Ruta [blog post] (http://www.itpruta.com/icm-week-3-homework-working-in-pairs/), [sketch1/slider simple] (http://itpruta.com/ICM/Spring%20&%20Winter%20final/),Sabrina [blog post] (http://sabrinaaa.com/2015/09/22/icm_week_3_springwinter/), [sketch2/slider w/reference](http://sabrinaaa.com/ICM_week_3_NIU/)
 * Emmanuel, Paula, KC: [Paula's Blog Post] (http://www.itp.paulaceballos.com/icm-collaboration/), [Paula + KC sketch] (http://www.itp.paulaceballos.com/ICM/3_ICM_Week%203/Combined/), [KC Blog] (http://kclathrop.com/collaborative-code/)
+* Lindsey, Dana [Dana's Sketch] (http://www.blondishmoment.com/icm/danaDrawsSpace/), [Changes to Lindsey's Code - still as sketch will not load] (http://www.blondishmoment.com/wp-content/uploads/2015/09/Screen-Shot-2015-09-23-at-10.57.36-AM.png), [Dana's blog post] (http://www.blondishmoment.com/category/icm/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
