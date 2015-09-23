@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
 * Zoe, Xiqiao
 * Melanie, Soy
-* Cristina, Mathura
+* Cristina, Mathura  [sketch-sinewaving] (http://mathuramg.com/ICMWork/Class3/Dial/index.html)
 * Michelle, Serena
 * Dana, Lindsey
 * Ruta [blog post] (http://www.itpruta.com/icm-week-3-homework-working-in-pairs/), [sketch1/slider simple] (http://itpruta.com/ICM/Spring%20&%20Winter%20final/),Sabrina [blog post] (http://sabrinaaa.com/2015/09/22/icm_week_3_springwinter/), [sketch2/slider w/reference](http://sabrinaaa.com/ICM_week_3_NIU/)
