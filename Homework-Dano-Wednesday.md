@@ -95,7 +95,7 @@ pop();  //go back to before you rotated
 * Is there a way to separate what a button/rollover does from what other parts of code does? For me, my button affected my random circles, making fewer circles that moved faster. -Satbir
     * Keeping things inside and outside if statements.
 * How can we change the color mode to either additive or subtractive color mixing (and not simply mixing by varying opacity)? - Gustavo
-    * Will have to see the example
+    * Look into blend options.  Not sure they are part of p5 yet.
 
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
