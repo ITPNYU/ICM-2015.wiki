@@ -26,6 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * Sabrina, Ruta1: how can we change the reference found online w/ the current knowledge from p5 and code one slider?
 * Sabrina, Ruta2: why the first code w/ color slider didn't work (where the background command was pushed below)? and why did it make computer very slow?
+* ZoeB: can you get a switch to keep one of it's positions permanently - say go from off to on and then remain on for the rest of the sketch?
 
 #### Homework Links
 * Zoe, Xiqiao
