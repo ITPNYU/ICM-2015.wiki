@@ -126,6 +126,7 @@ pop();  //go back to before you rotated
 * Ondina - [documentation](http://ondinafrate.com/2015/09/22/its-all-about-icm/), [sketch](http://ondinafrate.com/icm/Homework3_ICM/)
 * JD - [sketch] (http://pancake.wtf/week3v2/), [blog] (http://pancake.wtf/2015/09/23/icm-week-3-facilitating-user-interaction/)
 * Jess SD -
+* Ian - [sketch[ (http://www.innermountains.com/assignment%E2%80%93week3-sine-ripple/)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
