@@ -115,7 +115,8 @@ Homework Links
 
 #### Questions ([example questions](Example-Questions))
 * how can i make a roll over for an object in motion? - rl
-
+* Can I randomize the outcome of a mouse click or another action so a different if statement is used each time?
+* How can I have my code effected by an analog sensor read out?  
 
 #### Homework Links
 * Shawn Van Every -- [documentation] (), [sketch] (http://www.walking-productions.com/icm_2015/week3/)
