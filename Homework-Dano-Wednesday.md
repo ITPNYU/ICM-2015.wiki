@@ -66,7 +66,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yan --
 * Gustavo - 
 * Osama Sehgol - 
-* Ondina -
+* Ondina - [documentation](http://ondinafrate.com/2015/09/22/its-all-about-icm/), [sketch](http://ondinafrate.com/icm/Homework3_ICM/)
 * JD -
 * Jess SD -
 
