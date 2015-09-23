@@ -125,7 +125,7 @@ Homework Links
 * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=136), [sketch](http://xiweihuang.com/icm/hw/week3/) --dumb game is always fun!
 * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/category/icm/), [sketch] (http://www.ravynwhitley.com/week3homeworkICM/)
 * Francesca Rodriguez -- [documentation] (http://www.franrodriguezsawaya.com/2015/09/22/big-bang-theory/), [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w3/)
-* Christina Choi -- [documentation] (http://itp.christinabc.com/superbloodmoon/), [sketch] (http://itp.christinabc.com/projects/eclipse/)
+* Christina Choi -- [documentation] (http://itp.christinabc.com/superbloodmoon/), [sketch] (http://itp.christinabc.com/projects/eclipse2/)
 * Serena Wangshu Sun -- [documentation] (http://www.sunwangshu.com/2015/09/22/icm-week-03/), [sketch] (http://www.sunwangshu.com/category/fall-2015/icm/week03/) -- Click the leaves quickly and see what~ Try scroll up and down as well.
 * Shir David (+Juan José) -- [documentation](http://www.shirdaviditp.com/icm-week-3-piano-keyboard/),
 [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_03_Key_piano/).
