@@ -122,3 +122,4 @@ Homework Links
 * Kevin Stirnweis -- [documentation](http://www.itp.kevings.com/swirling-lines/), [sketch](http://www.itp.kevings.com/week3icm/)
 * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=136), [sketch](http://xiweihuang.com/icm/hw/week3/) --dumb game is always fun!
 * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/category/icm/), [sketch] (http://www.ravynwhitley.com/week3homeworkICM/)
+* Francesca Rodriguez -- [documentation] (http://www.franrodriguezsawaya.com/2015/09/22/big-bang-theory/), [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w3/)
