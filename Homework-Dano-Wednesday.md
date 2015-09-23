@@ -92,7 +92,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Corbin - [documentation] (https://corbinordelforever.wordpress.com/2015/09/23/icm-week-3-i-had-about-1000-ideas/), [sketch] (http://stevejr.net/corbinordel/cubejiggle/index.html)
 * Jordan - [documentation] (http://jordanfrand.com/Carrie%20Paper%20Doll/), [sketch](http://jordanfrand.com/2015/09/23/carrie-bradshaw-paper-doll/)
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=132), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_03/)
-* Jesse H -
+* Jesse H -[documentation](http://11bsouth.com/?p=71), [sketch (same as above)](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_03/)
 * Yan --[documentation](http://www.yanzpro.com/?p=182),[sketch without resident's help](http://yanzpro.com/fishfeeder04/),[final sketch](http://yanzpro.com/fishfeeder05/) 
 * Gustavo - [Gradation and Simultaneous Contrast](http://bringyourownlasers.com/ICM/Week_3/), [Documentation](http://www.bringyourownlasers.com/2015/09/23/icm_week_3/)
 * Osama Sehgol - [Documentation](http://www.osamasehgol.com/week-3-asteroid/), [Sketch](http://www.osamasehgol.com/asteroid-wk3/)
