@@ -138,7 +138,7 @@ Homework Links
 * Leslie Ruckman -- [documentation](http://www.leslieruckman.com/face-buttons/), [sketch](http://leslieruckman.com/projects/ruckman_week3/)
 
 ## Week 4
-1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+1. The idea this week is to explore re-organizing your code.  If you can, use an existing/previous project and restructure the code using functions and if you are ambitious with objects.   If that isn't possible you can to try something new with the use of functions and objects. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
      - Reorganize "groups of variables" into objects.
      - Break code out of `setup()` and `draw()` into functions.
      - Use a function to draw a complex design multiple times with different arguments.
@@ -150,11 +150,12 @@ Homework Links
 
 3. Examples
    - [examples from Getting Started with p5.js](https://github.com/ITPNYU/ICM-2015/raw/master/04_functions/04_functions.zip)
-   - [in class examples](https://github.com/ITPNYU/ICM-2015/raw/master/04_functions/shiffman_inclass_tues.zip)
+   - [in class examples](http://www.walking-productions.com/icm_2015/week4/)
    - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
 
 #### Questions ([example questions](Example-Questions))
 - Post your question here
 
 #### Add your homework here
-* Name
+* Shawn Van Every -- [documentation](http://itp.nyu.edu/~sve204/), 
+[sketches] (http://www.walking-productions.com/icm_2015/week4/)
