@@ -55,6 +55,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I make a button reveal other objects randomly yet are in motion when they are produced? - corbin
 * My question might be similar to Renatas: is there a way to make items drawn with for loops individually addressable so that they could be used in if statements, or do they have to be written out in a bunch of if statements? -- jason 
 * Is there a way to separate what a button/rollover does from what other parts of code does? For me, my button affected my random circles, making fewer circles that moved faster. -Satbir
+*How can we change the color mode to either additive or subtractive color mixing (and not simply mixing by varying opacity)? - Gustavo
 
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
@@ -68,7 +69,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=132), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_03/)
 * Jesse H -
 * Yan --[documentation](http://www.yanzpro.com/?p=182),[sketch without resident's help](http://yanzpro.com/fishfeeder04/),[final sketch](http://yanzpro.com/fishfeeder05/) 
-* Gustavo - [Gradation and Simultaneous Contrast](http://bringyourownlasers.com/ICM/Week_3/), [Documentation]
+* Gustavo - [Gradation and Simultaneous Contrast](http://bringyourownlasers.com/ICM/Week_3/), [Documentation](http://www.bringyourownlasers.com/2015/09/23/icm_week_3/)
 * Osama Sehgol - [Documentation](http://www.osamasehgol.com/week-3-asteroid/), [Sketch](http://www.osamasehgol.com/asteroid-wk3/)
 * Ondina - [documentation](http://ondinafrate.com/2015/09/22/its-all-about-icm/), [sketch](http://ondinafrate.com/icm/Homework3_ICM/)
 * JD - [sketch] (http://pancake.wtf/week3v2/)
