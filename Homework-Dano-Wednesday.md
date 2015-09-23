@@ -60,7 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Eve Weinberg - [documentation] (http://itpblog.evejweinberg.com/), [sketch] (http://itpblog.evejweinberg.com/Homework/Falcon4/)
 * Satbir - 
 * Marcela  - [documentation](http://itp.marcelanowak.com/dots-my-first-game/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_3_dotties/)
-* Jason -
+* Jason - [documentation], [sketch](http://www.jasonbeck.info/ICM_Projects/DotLines/)
 * Corbin -
 * Jordan - [documentation] (http://jordanfrand.com/Carrie%20Paper%20Doll/), [sketch](http://jordanfrand.com/2015/09/23/carrie-bradshaw-paper-doll/)
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=132), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_03/)
