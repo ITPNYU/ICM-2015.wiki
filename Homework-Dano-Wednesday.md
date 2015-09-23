@@ -52,7 +52,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How on earth can I make a triangular-shaped button? Or a button around any object, for that matter? - Jordan
 * How can I consider the object coordinates the reference itself do some transformations such as movement and rotation, instead of considering the coordinates from the canvas? - Renata
 * Is there a better way to use random() or other functions to return numbers that are not so concentrated in certain range? -Yan
-
+* How can I make a button reveal other objects randomly yet are in motion when they are produced? - corbin
+ 
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
 * Renata Gaui - [documentation] (http://www.gauirenata.com/2015/09/22/icm-week03/), [sketch] (http://www.gauirenata.com/projects/renataweek03/)
