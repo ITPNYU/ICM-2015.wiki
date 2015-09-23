@@ -109,7 +109,7 @@ pop();  //go back to before you rotated
 * How can we change the color mode to either additive or subtractive color mixing (and not simply mixing by varying opacity)? - Gustavo
     * Look into blend options.  Not sure they are part of p5 yet.
 * How do we make shapes, objects triggered by a mouseover go away when you move away from the mouseover area -- Jesse D
-* How can you properly call
+* How can you properly call this function. It doesn't seem to update all objects. -Eve
 ```
 function windowResized() {
   resizeCanvas(windowWidth, windowHeight);
