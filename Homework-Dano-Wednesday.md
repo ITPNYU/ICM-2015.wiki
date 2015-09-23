@@ -112,7 +112,7 @@ pop();  //go back to before you rotated
 * Gustavo - [Gradation and Simultaneous Contrast](http://bringyourownlasers.com/ICM/Week_3/), [Documentation](http://www.bringyourownlasers.com/2015/09/23/icm_week_3/)
 * Osama Sehgol - [Documentation](http://www.osamasehgol.com/week-3-asteroid/), [Sketch](http://www.osamasehgol.com/asteroid-wk3/)
 * Ondina - [documentation](http://ondinafrate.com/2015/09/22/its-all-about-icm/), [sketch](http://ondinafrate.com/icm/Homework3_ICM/)
-* JD - [sketch] (http://pancake.wtf/week3v2/)
+* JD - [sketch] (http://pancake.wtf/week3v2/), [blog] (http://pancake.wtf/2015/09/23/icm-week-3-facilitating-user-interaction/)
 * Jess SD -
 
 ## Week 2
