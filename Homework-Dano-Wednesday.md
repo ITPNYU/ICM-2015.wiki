@@ -79,6 +79,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 push();  //remember
 rotate(PI/6);
 pop();  //go back to before you rotated
+```
 * How can I make that my sketch adapt to the actual screen size of the user or maybe to the dimensions of the web browser?
     *  The displayHeight displayWidth variables can do this.  createCanvas(displayWidth, displayHeight);
 * How on earth can I make a triangular-shaped button? Or a button around any object, for that matter? ALSO, what's the deal with mobile optimization? Why do my sketches not respond to touch on my phone like they do to mouseX/Y on desktop? - Jordan
