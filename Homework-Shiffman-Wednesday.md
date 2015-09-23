@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
 * Zoe, Xiqiao [Zoe's blog post] (http://www.zoebachman.net/itp/?p=152), [Zoe's button game] (http://www.zoebachman.net/itp/ICM/bachman_week3/), [Zoe's riff on Xiqiao's sketch] (http://www.zoebachman.net/itp/ICM/xiqiao_collab/)
-* Melanie, Soy
+* Melanie, Soy [Melanie's blog post] (http://www.artdelicorp.com/2015/09/23/watch-him-watch-him-watch-me/)
 * Cristina, Mathura  [sketch-sinewaving] (http://mathuramg.com/ICMWork/Class3/Dial/index.html)
 * Michelle, Serena [mixed_sketches] (http://techaboom.com/mixed_sketches/)
 * Dana, Lindsey [Lindsey's Sketch] (http://www.itp.lindseyfrances.com/Week%203/), [Changes to Dana's Code] (http://www.itp.lindseyfrances.com/Week%203%20pt%202/Space_collaboration_assignment/), [Lindsey's blog post] (http://www.itp.lindseyfrances.com/2015/09/23/icm-week-3-trading-code/)
