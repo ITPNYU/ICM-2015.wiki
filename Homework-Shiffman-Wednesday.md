@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Paula: the mousePressed function seems to be tricky to master. Is there something else after "function mousePressed()" that needs to be written in order for it to work?
 
 #### Homework Links
-* Zoe, Xiqiao [Zoe's blog post] (http://www.zoebachman.net/itp/?p=152), [Zoe's button game] (http://www.zoebachman.net/itp/ICM/bachman_week3/)
+* Zoe, Xiqiao [Zoe's blog post] (http://www.zoebachman.net/itp/?p=152), [Zoe's button game] (http://www.zoebachman.net/itp/ICM/bachman_week3/), [Zoe's riff on Xiqiao's sketch] (http://www.zoebachman.net/itp/ICM/xiqiao_collab/)
 * Melanie, Soy
 * Cristina, Mathura  [sketch-sinewaving] (http://mathuramg.com/ICMWork/Class3/Dial/index.html)
 * Michelle, Serena [mixed_sketches] (http://techaboom.com/mixed_sketches/)
