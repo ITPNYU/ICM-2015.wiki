@@ -63,7 +63,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jordan - 
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=132), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_03/)
 * Jesse H -
-* Yan --[documentation](http://www.yanzpro.com/?p=182),[sketch before resident's help](http://yanzpro.com/fishfeeder04/),[final sketch](http://yanzpro.com/fishfeeder05/) 
+* Yan --[documentation](http://www.yanzpro.com/?p=182),[sketch without resident's help](http://yanzpro.com/fishfeeder04/),[final sketch](http://yanzpro.com/fishfeeder05/) 
 * Gustavo - 
 * Osama Sehgol - [Documentation](http://www.osamasehgol.com/week-3-asteroid/), [Sketch](http://www.osamasehgol.com/asteroid-wk3/)
 * Ondina - [documentation](http://ondinafrate.com/2015/09/22/its-all-about-icm/), [sketch](http://ondinafrate.com/icm/Homework3_ICM/)
