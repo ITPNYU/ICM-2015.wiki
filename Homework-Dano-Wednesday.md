@@ -51,6 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I make that my sketch adapt to the actual screen size of the user or maybe to the dimensions of the web browser?
 * How on earth can I make a triangular-shaped button? - Jordan
 * How can I consider the object coordinates the reference itself do some transformations such as movement and rotation, instead of considering the coordinates from the canvas? - Renata
+* Is there a better way to use random() or other functions to return numbers that are not so concentrated in certain range? -Yan
 
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
