@@ -53,14 +53,15 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I consider the object coordinates the reference itself do some transformations such as movement and rotation, instead of considering the coordinates from the canvas? - Renata
 * Is there a better way to use random() or other functions to return numbers that are not so concentrated in certain range? -Yan
 * How can I make a button reveal other objects randomly yet are in motion when they are produced? - corbin
- 
+* My question might be similar to Renatas: is there a way to make items drawn with for loops individually addressable so that they could be used in if statements, or do they have to be written out in a bunch of if statements? -- jason 
+
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
 * Renata Gaui - [documentation] (http://www.gauirenata.com/2015/09/22/icm-week03/), [sketch] (http://www.gauirenata.com/projects/renataweek03/)
 * Eve Weinberg - [documentation] (http://itpblog.evejweinberg.com/), [sketch] (http://itpblog.evejweinberg.com/Homework/Falcon4/)
 * Satbir - 
 * Marcela  - [documentation](http://itp.marcelanowak.com/dots-my-first-game/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_3_dotties/)
-* Jason - [documentation], [sketch](http://www.jasonbeck.info/ICM_Projects/DotLines/)
+* Jason - [documentation](http://www.jasonbeck.info/2015/09/23/for-and-if-statements/), [sketch](http://www.jasonbeck.info/ICM_Projects/DotLines/)
 * Corbin - [documentation] (https://corbinordelforever.wordpress.com/2015/09/23/icm-week-3-i-had-about-1000-ideas/), [sketch] (http://stevejr.net/corbinordel/cubejiggle/index.html)
 * Jordan - [documentation] (http://jordanfrand.com/Carrie%20Paper%20Doll/), [sketch](http://jordanfrand.com/2015/09/23/carrie-bradshaw-paper-doll/)
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=132), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_03/)
