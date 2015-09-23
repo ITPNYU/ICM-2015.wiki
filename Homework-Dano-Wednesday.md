@@ -74,7 +74,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I use a for loop to create variable names? - Eve
 * What does rotate(); actually do? (part 2) Why does it treat functions as one object, instead of rotating each object within the function on it's own axis? -Eve
 * How can I make that my sketch adapt to the actual screen size of the user or maybe to the dimensions of the web browser?
-* How on earth can I make a triangular-shaped button? Or a button around any object, for that matter? - Jordan
+* How on earth can I make a triangular-shaped button? Or a button around any object, for that matter? ALSO, what's the deal with mobile optimization? Why do my sketches not respond to touch on my phone like they do to mouseX/Y on desktop? - Jordan
 * How can I consider the object coordinates the reference itself do some transformations such as movement and rotation, instead of considering the coordinates from the canvas? - Renata
 * Is there a better way to use random() or other functions to return numbers that are not so concentrated in certain range? -Yan
 * How can I make a button reveal other objects randomly yet are in motion when they are produced? - corbin
