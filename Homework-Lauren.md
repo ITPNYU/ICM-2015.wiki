@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 **Section 4 (3:20pm to 5:50pm)**
 * Anne, Jasmine
 * Daniel, Jed
-* David, Jenn
+* , Jenn
 * Ella, Wipey
 * Jamie C, Kris
 * Jamie R, Xingjian An
