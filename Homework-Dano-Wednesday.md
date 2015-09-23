@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * question
 * How can I make that my sketch adapt to the actual screen size of the user or maybe to the dimensions of the web browser?
-* How on earth can I make a triangular-shaped button? - Jordan
+* How on earth can I make a triangular-shaped button? Or a button around any object, for that matter? - Jordan
 * How can I consider the object coordinates the reference itself do some transformations such as movement and rotation, instead of considering the coordinates from the canvas? - Renata
 * Is there a better way to use random() or other functions to return numbers that are not so concentrated in certain range? -Yan
 
@@ -61,7 +61,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Marcela  - [documentation](http://itp.marcelanowak.com/dots-my-first-game/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_3_dotties/)
 * Jason -
 * Corbin -
-* Jordan - 
+* Jordan - [documentation] (http://jordanfrand.com/Carrie%20Paper%20Doll/), [sketch](http://jordanfrand.com/2015/09/23/carrie-bradshaw-paper-doll/)
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=132), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_03/)
 * Jesse H -
 * Yan --[documentation](http://www.yanzpro.com/?p=182),[sketch without resident's help](http://yanzpro.com/fishfeeder04/),[final sketch](http://yanzpro.com/fishfeeder05/) 
