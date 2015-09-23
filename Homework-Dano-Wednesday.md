@@ -74,7 +74,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I use a for loop to create variable names? - Eve
     * You can use an array variable are usually not named but numbered (you can also create a named array but you usually don't need to).
 * What does rotate(); actually do? (part 2) Why does it treat functions as one object, instead of rotating each object within the function on it's own axis? -Eve
-    * Rotate is rotates the whole canvas and it stays that way for the next command.  This can be a little disorienting so be careful with the rotate command.  Surrounding rotate with pushMatrix and popMatrix help you remember than then return to the old rotation.
+    * Rotate is rotates the whole canvas and it stays that way for the next command.  This can be a little disorienting so be careful with the rotate command.  Surrounding rotate with push() before and pop() after help you remember than then return to the old rotation.
+```
+push();  //remember
+rotate(PI/6);
+pop();  //go back to before you rotated
 * How can I make that my sketch adapt to the actual screen size of the user or maybe to the dimensions of the web browser?
     *  The displayHeight displayWidth variables can do this.  createCanvas(displayWidth, displayHeight);
 * How on earth can I make a triangular-shaped button? Or a button around any object, for that matter? ALSO, what's the deal with mobile optimization? Why do my sketches not respond to touch on my phone like they do to mouseX/Y on desktop? - Jordan
