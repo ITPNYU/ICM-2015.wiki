@@ -115,7 +115,7 @@ Homework Links
 
 #### Questions ([example questions](Example-Questions))
 * how can i make a roll over for an object in motion? - rl
-* how can i make multiple of an object? re: a bunch of bouncing balls - rl
+
 
 #### Homework Links
 * Shawn Van Every -- [documentation] (), [sketch] (http://www.walking-productions.com/icm_2015/week3/)
