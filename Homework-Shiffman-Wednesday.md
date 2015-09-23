@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Cristina, Mathura
 * Michelle, Serena
 * Dana, Lindsey
-* Sabrina, Ruta [blog post] (http://www.itpruta.com/icm-week-3-homework-working-in-pairs/), [sketch1/slider simple] (http://itpruta.com/ICM/Spring%20&%20Winter%20final/), [sketch2/slider w/reference]
+* Sabrina[blog post] (http://sabrinaaa.com/2015/09/22/icm_week_3_springwinter/), [sketch2/slider w/reference](http://sabrinaaa.com/ICM_week_3_NIU/), Ruta [blog post] (http://www.itpruta.com/icm-week-3-homework-working-in-pairs/), [sketch1/slider simple] (http://itpruta.com/ICM/Spring%20&%20Winter%20final/)
 * Emmanuel, Paula, KC
 
 ## Week 2
