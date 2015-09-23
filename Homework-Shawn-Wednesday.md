@@ -131,3 +131,4 @@ Homework Links
 * EunJee Kim (+Serena Wangshu Sun) -- [documentation](http://eunjee-kim.com/2015/09/23/code-together/),
 [sketch](http://eunjee-kim.com/MinionButtons/)
 * Rebecca Leopold -- [documentation] (http://oldobjectsnewideas.com/09232015_rivers-grids-mts/), [sketch] (http://oldobjectsnewideas.com/_icm/09232015_gridsmts/).
+* Danielle Butler -- [documentation] (http://www.danielleisadora.com/2015/09/23/intro-to-algorithms/), [sketch] (http://danielleisadora.com/week_3_combined/) -- Math, respect 
