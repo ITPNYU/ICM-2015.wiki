@@ -125,7 +125,7 @@ pop();  //go back to before you rotated
 * Osama Sehgol - [Documentation](http://www.osamasehgol.com/week-3-asteroid/), [Sketch](http://www.osamasehgol.com/asteroid-wk3/)
 * Ondina - [documentation](http://ondinafrate.com/2015/09/22/its-all-about-icm/), [sketch](http://ondinafrate.com/icm/Homework3_ICM/)
 * JD - [sketch] (http://pancake.wtf/week3v2/), [blog] (http://pancake.wtf/2015/09/23/icm-week-3-facilitating-user-interaction/)
-* Jess SD - [documentation](http://itp.jscottdutcher.com/?p=56), [sketch](itp.jscottdutcher.com/pong3)
+* Jess SD - [documentation](http://itp.jscottdutcher.com/?p=56), [sketch](http://itp.jscottdutcher.com/pong3/)
 * Ian - [sketch](http://www.innermountains.com/assignment%E2%80%93week3-sine-ripple/)
 
 ## Week 2
