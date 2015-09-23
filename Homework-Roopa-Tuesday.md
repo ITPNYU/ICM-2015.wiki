@@ -14,7 +14,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Optional reading: [The Work of Art in the Age of Mechanical Reproduction](http://www.berk-edu.com/VisualStudies/readingList/06b_benjamin-work%20of%20art%20in%20the%20age%20of%20mechanical%20reproduction.pdf), Walter Benjamin
 
 * DO:
-   - Homework: Work with functions in your sketch this week. Aim to keep draw() as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. If you are inspired by the power of modularity, feel free to elaborate on the assignment. Some ideas:
+   - Homework: Work with functions in your sketch this week. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. If you are inspired by the power of modularity, feel free to elaborate on the assignment. Some ideas:
      - Use a function to draw a design different ways
      - Use a function to draw a complex design multiple times.
      - Go back to a previous p5.js sketch and try to re-create it, this time utilizing functions.
