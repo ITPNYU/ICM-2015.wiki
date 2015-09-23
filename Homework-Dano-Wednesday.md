@@ -65,7 +65,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jesse H -
 * Yan --
 * Gustavo - 
-* Osama Sehgol - 
+* Osama Sehgol - [Documentation](http://www.osamasehgol.com/week-3-asteroid/), [Sketch](http://www.osamasehgol.com/asteroid-wk3/)
 * Ondina - [documentation](http://ondinafrate.com/2015/09/22/its-all-about-icm/), [sketch](http://ondinafrate.com/icm/Homework3_ICM/)
 * JD -
 * Jess SD -
@@ -269,6 +269,7 @@ Arrange to spend a half hour working side by side.  You can do separate projects
 * Jesse H - [documentation](http://11bsouth.com/?p=34),[sketch](http://11bsouth.com/ICM2/)
 * Yan --[Sketch](http://www.yanzpro.com/music_mixer/),[Documentation](http://www.yanzpro.com/?p=72)
 * Gustavo - [Homage to Albers](http://bringyourownlasers.com/ICM/Week_2/), [Documentation](http://www.bringyourownlasers.com/2015/09/16/icm_week_2/)
+* Osama - [Documentation](http://www.osamasehgol.com/week-2-asteroid/), [Sketch](http://www.osamasehgol.com/asteroids/)
 
 ## Week 1
 * SET UP:
