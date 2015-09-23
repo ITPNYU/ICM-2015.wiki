@@ -108,6 +108,7 @@ pop();  //go back to before you rotated
     * Keeping things inside and outside if statements.
 * How can we change the color mode to either additive or subtractive color mixing (and not simply mixing by varying opacity)? - Gustavo
     * Look into blend options.  Not sure they are part of p5 yet.
+* How do we make shapes, objects triggered by a mouseover go away when you move away from the mouseover area -- Jesse D
 
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
