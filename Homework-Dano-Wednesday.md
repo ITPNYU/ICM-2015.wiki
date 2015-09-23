@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Renata Gaui - [documentation] (http://www.gauirenata.com/2015/09/22/icm-week03/), [sketch] (http://www.gauirenata.com/projects/renataweek03/)
 * Eve Weinberg - [documentation] (http://itpblog.evejweinberg.com/), [sketch] (http://itpblog.evejweinberg.com/Homework/Falcon4/)
 * Satbir - 
-* Marcela  - 
+* Marcela  - [documentation](http://itp.marcelanowak.com/dots-my-first-game/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_3_dotties/)
 * Jason -
 * Corbin -
 * Jordan - 
@@ -69,8 +69,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ondina - [documentation](http://ondinafrate.com/2015/09/22/its-all-about-icm/), [sketch](http://ondinafrate.com/icm/Homework3_ICM/)
 * JD -
 * Jess SD -
-
-
 
 ## Week 2
 1. Create a sketch that includes (all of these):
