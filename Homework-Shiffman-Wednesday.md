@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dana: How do we add animation to for loops? How do I make an object emanate from the same point over and over? 
 
 #### Homework Links
-* Zoe, Xiqiao [Zoe's blog post] (http://www.zoebachman.net/itp/?p=152), [Zoe's button game] (http://www.zoebachman.net/itp/ICM/bachman_week3/), [Zoe's riff on Xiqiao's sketch] (http://www.zoebachman.net/itp/ICM/xiqiao_collab/)
+* Zoe, Xiqiao [Zoe's blog post] (http://www.zoebachman.net/itp/?p=152), [Zoe's button game] (http://www.zoebachman.net/itp/ICM/bachman_week3/), [Zoe's riff on Xiqiao's sketch] (http://www.zoebachman.net/itp/ICM/xiqiao_collab/),[Xiqiao's blog post] (http://www.zhouxiqiao.com/?p=117),[Xiqiao's button game] (http://zhouxiqiao.com/itp/icm/03/button/)
 * Melanie, Soy [Melanie's blog post] (http://www.artdelicorp.com/2015/09/23/watch-him-watch-him-watch-me/), [soy's blog](http://www.soyeonchung.net/2015/09/22/icm_week-03-team-project/?preview=true&preview_id=166&preview_nonce=e5b390efb9), [Sketch](http://soyeonchung.net/icm_week03_soy_mel/)
 * Cristina, Mathura  [sketch-sinewaving] (http://mathuramg.com/ICMWork/Class3/Dial/index.html), [Cristina's Blog] (http://www.ccannella.com/2015/09/23/week-3-icm-sine-wave-collaboration/)
 * Michelle, Serena [mixed_sketches,] (http://techaboom.com/mixed_sketches/) [mixed_sketches2,] (http://serenaparr.com/projects/itp/icm/desert_lines_button/) [serena's blog post] (http://serenaparr.com/itp/2015/09/23/icm-week-3/)
