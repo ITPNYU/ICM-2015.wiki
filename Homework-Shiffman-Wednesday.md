@@ -28,11 +28,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sabrina, Ruta2: why the first code w/ color slider didn't work (where the background command was pushed below)? and why did it make computer very slow?
 * ZoeB: can you get a switch to keep one of it's positions permanently - say go from off to on and then remain on for the rest of the sketch?
 * Paula: the mousePressed function seems to be tricky to master. Is there something else after "function mousePressed()" that needs to be written in order for it to work?
+* Cristina: How could we have the sine waves continue to run even if we click somewhere else to trigger another? 
 
 #### Homework Links
 * Zoe, Xiqiao [Zoe's blog post] (http://www.zoebachman.net/itp/?p=152), [Zoe's button game] (http://www.zoebachman.net/itp/ICM/bachman_week3/), [Zoe's riff on Xiqiao's sketch] (http://www.zoebachman.net/itp/ICM/xiqiao_collab/)
 * Melanie, Soy [Melanie's blog post] (http://www.artdelicorp.com/2015/09/23/watch-him-watch-him-watch-me/), [soy's blog](http://www.soyeonchung.net/2015/09/22/icm_week-03-team-project/?preview=true&preview_id=166&preview_nonce=e5b390efb9), [Sketch](http://soyeonchung.net/icm_week03_soy_mel/)
-* Cristina, Mathura  [sketch-sinewaving] (http://mathuramg.com/ICMWork/Class3/Dial/index.html)
+* Cristina, Mathura  [sketch-sinewaving] (http://mathuramg.com/ICMWork/Class3/Dial/index.html), [Cristina's Blog] (http://www.ccannella.com/2015/09/23/week-3-icm-sine-wave-collaboration/)
 * Michelle, Serena [mixed_sketches,] (http://techaboom.com/mixed_sketches/) [mixed_sketches2,] (http://serenaparr.com/projects/itp/icm/desert_lines_button/) [serena's blog post] (http://serenaparr.com/itp/2015/09/23/icm-week-3/)
 * Dana, Lindsey [Lindsey's Sketch] (http://www.itp.lindseyfrances.com/Week%203/), [Changes to Dana's Code] (http://www.itp.lindseyfrances.com/Week%203%20pt%202/Space_collaboration_assignment/), [Lindsey's blog post] (http://www.itp.lindseyfrances.com/2015/09/23/icm-week-3-trading-code/)
 * Ruta [blog post] (http://www.itpruta.com/icm-week-3-homework-working-in-pairs/), [sketch1/slider simple] (http://itpruta.com/ICM/Spring%20&%20Winter%20final/),Sabrina [blog post] (http://sabrinaaa.com/2015/09/22/icm_week_3_springwinter/), [sketch2/slider w/reference](http://sabrinaaa.com/ICM_week_3_NIU/)
