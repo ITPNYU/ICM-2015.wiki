@@ -129,4 +129,5 @@ Homework Links
 * Shir David (+Juan José) -- [documentation](http://www.shirdaviditp.com/icm-week-3-piano-keyboard/),
 [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_03_Key_piano/).
 * EunJee Kim (+Serena Wangshu Sun) -- [documentation](http://eunjee-kim.com/2015/09/23/code-together/),
-[sketch](http://eunjee-kim.com/MinionButtons/).
+[sketch](http://eunjee-kim.com/MinionButtons/)
+* Rebecca Leopold -- [documentation] (http://oldobjectsnewideas.com/09232015_rivers-grids-mts/), [sketch] (http://oldobjectsnewideas.com/_icm/09232015_gridsmts/).
