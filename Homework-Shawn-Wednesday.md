@@ -126,3 +126,5 @@ Homework Links
 * Francesca Rodriguez -- [documentation] (http://www.franrodriguezsawaya.com/2015/09/22/big-bang-theory/), [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w3/)
 * Christina Choi -- [documentation] (http://itp.christinabc.com/superbloodmoon/), [sketch] (http://itp.christinabc.com/projects/eclipse/)
 * Serena Wangshu Sun -- [documentation] (http://www.sunwangshu.com/2015/09/22/icm-week-03/), [sketch] (http://www.sunwangshu.com/category/fall-2015/icm/week03/) -- Click the leaves quickly and see what~ Try scroll up and down as well.
+* Shir David (+Juan José) -- [documentation](http://www.shirdaviditp.com/icm-week-3-piano-keyboard/),
+[sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_03_Key_piano/).
