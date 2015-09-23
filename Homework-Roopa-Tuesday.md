@@ -15,9 +15,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * DO:
    - Homework: Work with functions in your sketch this week. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. If you are inspired by the power of modularity, feel free to elaborate on the assignment. Some ideas:
-     - Use a function to draw a design different ways
+     - Use a function to draw a design in many different ways.
      - Use a function to draw a complex design multiple times.
-     - Go back to a previous p5.js sketch and try to re-create it, this time utilizing functions.
+     - Go back to a previous p5.js sketch and try to re-create it, this time utilizing functions. It is 100% legitimate for this week to turn in an assignment that works exactly the same way as before, but uses code reorganized into functions.
      - Invent your own exercise related to functions.
 
 #### Questions ([example questions](Example-Questions))
