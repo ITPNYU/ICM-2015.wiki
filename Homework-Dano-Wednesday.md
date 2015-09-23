@@ -72,15 +72,25 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * question
 * How can I use a for loop to create variable names? - Eve
+    * You can use an array variable are usually not named but numbered (you can also create a named array but you usually don't need to).
 * What does rotate(); actually do? (part 2) Why does it treat functions as one object, instead of rotating each object within the function on it's own axis? -Eve
+    * Rotate is rotates the whole canvas and it stays that way for the next command.  This can be a little disorienting so be careful with the rotate command.  Surrounding rotate with pushMatrix and popMatrix help you remember than then return to the old rotation.
 * How can I make that my sketch adapt to the actual screen size of the user or maybe to the dimensions of the web browser?
+    *  The displayHeight displayWidth variables can do this.  createCanvas(displayWidth, displayHeight);
 * How on earth can I make a triangular-shaped button? Or a button around any object, for that matter? ALSO, what's the deal with mobile optimization? Why do my sketches not respond to touch on my phone like they do to mouseX/Y on desktop? - Jordan
+    * You can use the get command to learn the color under the mouse and have very particular color buttons.  Not sure about the mobile thing.
 * How can I consider the object coordinates the reference itself do some transformations such as movement and rotation, instead of considering the coordinates from the canvas? - Renata
+    * Might need more info but suspect answer is objects.
 * Is there a better way to use random() or other functions to return numbers that are not so concentrated in certain range? -Yan
+    * Might need more info but you can look into things like Perlin Noise
 * How can I make a button reveal other objects randomly yet are in motion when they are produced? - corbin
+    * Might need more info but suspect answer is objects.
 * My question might be similar to Renatas: is there a way to make items drawn with for loops individually addressable so that they could be used in if statements, or do they have to be written out in a bunch of if statements? -- jason 
+    * Might need more info but suspect answer is objects.
 * Is there a way to separate what a button/rollover does from what other parts of code does? For me, my button affected my random circles, making fewer circles that moved faster. -Satbir
+    * Keeping things inside and outside if statements.
 * How can we change the color mode to either additive or subtractive color mixing (and not simply mixing by varying opacity)? - Gustavo
+    * Will have to see the example
 
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
