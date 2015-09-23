@@ -24,7 +24,8 @@ A big part of learning at ITP is learning from each other. So share your work an
       * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
 
 #### Questions ([example questions](Example-Questions))
-* question
+* Sabrina, Ruta1: how can we change the reference found online w/ the current knowledge from p5 and code one slider?
+* Sabrina, Ruta2: why the first code w/ color slider didn't work (where the background command was pushed below)? and why did it make computer very slow?
 
 #### Homework Links
 * Zoe, Xiqiao
@@ -32,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Cristina, Mathura
 * Michelle, Serena
 * Dana, Lindsey
-* Sabrina, Ruta
+* Sabrina, Ruta [blog post] (http://www.itpruta.com/icm-week-3-homework-working-in-pairs/), [sketch1/slider simple] (http://itpruta.com/ICM/Spring%20&%20Winter%20final/), [sketch2/slider w/reference]
 * Emmanuel, Paula, KC
 
 ## Week 2
