@@ -67,7 +67,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Gustavo - 
 * Osama Sehgol - [Documentation](http://www.osamasehgol.com/week-3-asteroid/), [Sketch](http://www.osamasehgol.com/asteroid-wk3/)
 * Ondina - [documentation](http://ondinafrate.com/2015/09/22/its-all-about-icm/), [sketch](http://ondinafrate.com/icm/Homework3_ICM/)
-* JD -
+* JD - [sketch] (http://pancake.wtf/week3v2/)
 * Jess SD -
 
 ## Week 2
