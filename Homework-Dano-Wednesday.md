@@ -9,6 +9,28 @@ A big part of learning at ITP is learning from each other. So share your work an
 5. (OPTIONAL FOR NOW) Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA). 
 
 
+## Week 4
+1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects.
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+
+2. READ / WATCH (Nothing required, read or watch what you find most helpful)
+   - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
+   * Stay tuned for a PDF link to Getting Started with p5.js
+
+3. Examples
+   - [examples from Getting Started with p5.js](https://github.com/ITPNYU/ICM-2015/raw/master/04_functions/04_functions.zip)
+   - [in class examples](https://github.com/ITPNYU/ICM-2015/raw/master/04_functions/shiffman_inclass_tues.zip)
+   - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
+
+#### Questions ([example questions](Example-Questions))
+- Post your question here
+
+#### Add your homework here
+* Name
+
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
