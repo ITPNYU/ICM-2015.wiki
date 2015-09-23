@@ -73,11 +73,23 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question
 * How can I use a for loop to create variable names? - Eve
     * You can use an array variable are usually not named but numbered (you can also create a named array but you usually don't need to).
+```
+//instead of objectVar1, objectVar2, objectVar3,objectVar4..
+function setup() {
+  createCanvas(1000,1000);
+  for(var i = 0; i < 10; i++){
+    arrayOfObjects[i] = new Thing(i*10, random(height));
+    //arrayOfObjects.push(new Thing(i*10, random(height)));
+  }
+}
+```
 * What does rotate(); actually do? (part 2) Why does it treat functions as one object, instead of rotating each object within the function on it's own axis? -Eve
-    * Rotate is rotates the whole canvas and it stays that way for the next command.  This can be a little disorienting so be careful with the rotate command.  Surrounding rotate with push() before and pop() after help you remember than then return to the old rotation.
+    * Rotate is rotates the whole canvas and it stays that way for the next command.  This can be a little disorienting so be careful with the rotate command.  Surrounding rotate with push() before and pop() after help you remember than then return to the old rotation.  You are obliged to use translate to position things instead of use the x y parameters in the usual function calls.
 ```
 push();  //remember
+translate(100,i);
 rotate(PI/6);
+ellipse(0,0,10,10);
 pop();  //go back to before you rotated
 ```
 * How can I make that my sketch adapt to the actual screen size of the user or maybe to the dimensions of the web browser?
