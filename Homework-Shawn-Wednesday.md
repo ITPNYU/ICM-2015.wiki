@@ -134,3 +134,4 @@ Homework Links
 * Rebecca Leopold -- [documentation] (http://oldobjectsnewideas.com/09232015_rivers-grids-mts/), [sketch] (http://oldobjectsnewideas.com/_icm/09232015_gridsmts/).
 * Danielle Butler -- [documentation] (http://www.danielleisadora.com/2015/09/23/intro-to-algorithms/), [sketch] (http://danielleisadora.com/week_3_combined/) -- Math, respect 
 * Juan Jose Egusquiza (+Shir) -- [documentation](http://www.juanjoegusquiza.com/assignment-3/), [sketch](http://www.juanjoegusquiza.com/PianoKeys/)
+* Zach Coble -- [documentation](http://zachcoble.com/itp/icm-week3-documentation/), [sketch](http://zachcoble.com/itp/icm-week3-sketch/)
