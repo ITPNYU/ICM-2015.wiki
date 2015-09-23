@@ -118,7 +118,7 @@ Homework Links
 
 #### Homework Links
 * Shawn Van Every -- [documentation] (), [sketch] (http://www.walking-productions.com/icm_2015/week3/)
-* Ian Gibson -- [documentation] (http://www.iancgibson.com/if-buttons-icm-week-3/), [sketch] (http://iancgibson.com/ICM-HW3/)
+* Ian Gibson -- [documentation] (http://www.iancgibson.com/gravity/), [sketch] (http://iancgibson.com/ICM-HW3/)
 * Kevin Stirnweis -- [documentation](http://www.itp.kevings.com/swirling-lines/), [sketch](http://www.itp.kevings.com/week3icm/)
 * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=136), [sketch](http://xiweihuang.com/icm/hw/week3/) --dumb game is always fun!
 * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/category/icm/), [sketch] (http://www.ravynwhitley.com/week3homeworkICM/)
