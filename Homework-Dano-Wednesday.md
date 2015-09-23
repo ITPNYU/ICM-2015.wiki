@@ -55,7 +55,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How can I make a button reveal other objects randomly yet are in motion when they are produced? - corbin
 * My question might be similar to Renatas: is there a way to make items drawn with for loops individually addressable so that they could be used in if statements, or do they have to be written out in a bunch of if statements? -- jason 
 * Is there a way to separate what a button/rollover does from what other parts of code does? For me, my button affected my random circles, making fewer circles that moved faster. -Satbir
-*How can we change the color mode to either additive or subtractive color mixing (and not simply mixing by varying opacity)? - Gustavo
+* How can we change the color mode to either additive or subtractive color mixing (and not simply mixing by varying opacity)? - Gustavo
 
 #### Homework Links
 * Person = [blogLinkName](blogLink), [sketchLinkeName](sketchLinkLink),
