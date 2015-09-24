@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
 **Section 2 (12:10pm to 2:40pm)**
 * Esther, Nicole
-* Fengyi, Perry
+* Fengyi, Perry [Sketch:](http://fengyizhu.com/project/ICM_A3_CODE/) Press Your Mouse
 * Isabel,  Melody
 * Yuli, Kylin
 * Jamal, Alex
