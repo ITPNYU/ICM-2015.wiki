@@ -56,7 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yuli, Kylin [Sketch:](http://caiyuli.com/projects/ICM_let_the_ball_go/) Bad red eye! Click it!
 * Jamal, Alex [Sketch:](http://www.alexxu1992.com/icm/assignments/The%20Spacecraft/)
 * Regina, Yiting [Sketch:](http://www.blog.reginavetka.com/projects/ICM%20Yiting%20&%20Regina/) Scroll down to see all the sketches
-* [Katie's Sketch](http://katietworks.com/ICM_Week3_PaperAirplane/) [Katie's Documentation](http://www.katietworks.com/icm-week-3-paper-plane/,) [Jae Woo's sketch] (http://www.jaewooha.com/week3_ICM/), [Jae Woo's documentation] (http://www.jaewooha.com/category/icm/)
+* [Katie's Sketch](http://katietworks.com/ICM_Week3_PaperAirplane/) [Katie's Documentation](http://www.katietworks.com/icm-week-3-paper-plane/) ,[Jae Woo's sketch] (http://www.jaewooha.com/week3_ICM/), [Jae Woo's documentation] (http://www.jaewooha.com/category/icm/)
 * Esther, Hersh [Sketch:](ftp://estherhershitp.com/estherhershitp.com/frog%20version1/index.html) 
 
 **Section 4 (3:20pm to 5:50pm)**
