@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Isabel,  Melody
 * Yuli, Kylin
 * Jamal, Alex
-* Regina, Yiting
+* Regina, Yiting [Sketch:](http://www.itp.jcharry.com/catchTheRain) - Scroll down to see all the sketches
 * Katie, Jae Woo
 
 **Section 4 (3:20pm to 5:50pm)**
