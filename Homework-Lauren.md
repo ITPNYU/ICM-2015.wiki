@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Anne, Jasmine
 * Daniel, Jed
 * [David sketch](http://www.davidlockard.net/projects/slider/)/[blog](http://www.davidlockard.net/2015/09/24/audio-slider-icm-week-3/), Jenn
-* Ella, Wipey
+* Ella, Wippy: [technologic](http://www.neon-sense.com/projects/technologic/)
 * [Jamie C #1](http://www.itp.jcharry.com/catchTheRain) & [Jamie C #2](http://www.itp.jcharry.com/randomLines), Kris
 * Jamie R, Xingjian An
 * Jared, Sunny
