@@ -67,9 +67,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [David sketch](http://www.davidlockard.net/projects/slider/)/[blog](http://www.davidlockard.net/2015/09/24/audio-slider-icm-week-3/), Jenn
 * Ella, Wippy: [technologic](http://www.neon-sense.com/projects/technologic/)
 * [Jamie C #1](http://www.itp.jcharry.com/catchTheRain) & [Jamie C #2](http://www.itp.jcharry.com/randomLines), Kris
-* Jamie R, Xingjian An
+* Becca R, Jamie R [sketch](http://rebecca-ricks.com/blog/Assignment%203/)
 * Jared, Sunny - Exquisite Corpse-type collaboration: [sketch](http://www.gemuse.org/icm_week3/icm_week3/)
-* Becca, Kendra
+* Kendra, Xingjian An
 
 # Week 2
 1. Add two links of projects that you find inspiring to the [projects page](https://github.com/ITPNYU/ICM-2015/wiki/Projects).
