@@ -87,7 +87,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yiting Liu - [documentation](http://www.yitingliu.com/icm/icm-week2-homework/), [sketch](http://www.yitingliu.com/icm/week2_homework)
 * Regina Vetka - [documentation](http://www.blog.reginavetka.com/2015/09/14/animation-i/), [sketch](http://www.blog.reginavetka.com/projects/animation/) 
 * Yuli Cai - [documentation](http://caiyuli.com/2015/09/14/icm-2nd-week-living/), [sketch](http://caiyuli.com/projects/week2Assignments/) 
-* Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/16/icm-week2/), [sketch](http://www.peiyu-luo.com/Projects/ICM-week2HomeWork/) 
+* Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/16/icm-week2/), [sketch](http://www.peiyu-luo.com/Projects/week2HomeWork/ 
 * Fengyi Franklin Zhu - [documentation](http://www.fengyizhu.com/archives/277), [sketch](http://fengyizhu.com/project/ICM_A2_G/)
 * Katie Temrowski - [documentation](http://www.katietworks.com/icm-sketch-2-color-overload/), [sketch: Project Color Overload](http://www.katietworks.com/ICM_Color_Overload/) - lots of colors! beware haha!
 * Yue(Melody) Hu - [documentation](http://anyemelody.com/2015/09/17/icm-week2-assignment/), [sketch](http://anyemelody.com/ICM/secondwork/)
@@ -176,7 +176,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yue(Melody) Hu - [documentation](http://anyemelody.com/2015/09/04/sketch-of-my-neighbor/), [sketch](http://anyemelody.com/ICM/firstWork/)
 * JAE WOO HA - [documentation](http://www.jaewooha.com/2015/09/07/icm-assignment-1/), [sketch](http://jaewooha.com/week1_ICM/)
 * William Kennelly - [documentation](http://www.questkennelly.com/index.php/icm-2/), [sketch](http://questkennelly.com/sketch01/)
-* Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/09/icm01/), [sketch](http://www.peiyu-luo.com/ICM-Week1HomeWork/)
+* Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/09/icm01/), [sketch](http://www.peiyu-luo.com/Projects/Week1HomeWork/)
 * Yuli Cai - [documentation](http://caiyuli.com/2015/09/09/icm-1st-week-drawing-a-portrait-with-p5/), [sketch](http://caiyuli.com/projects/drawPortrait_p5/)
 * Xuhui Xu - [documentation](http://www.alexxu1992.com/2015/09/09/the-portrait-of-my-neighbor-yiting/), [sketch]
 (http://www.alexxu1992.com/icm/assignments/2.%20The%20portrait%20of%20the%20neighbor/The%20Portrait/)
