@@ -63,7 +63,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 **Section 4 (3:20pm to 5:50pm)**
 * Anne, Jasmine [documentation](http://www.itp.jasminesoltani.com/2015/09/24/colorstream/)/[sketch](http://www.itp.jasminesoltani.com/ICM/colorstream02/)
-* Daniel,Jed  [daniel sketch](http://danielsilber-baker.com/icm_wordsalad/)/[daniel documentation](view-source:http://www.danielsilber-baker.com/icm_wordsalad/) - [Jed Sketch](http://jeddwatson.com/Projects%20ICM/watson_week_3_ICM),[Jed Documentation](http://www.jeddwatson.com/2015/09/24/my-half-of-the-group-project/)
+* Daniel,Jed  [daniel sketch](http://danielsilber-baker.com/icm_wordsalad/)-[daniel documentation](view-source:http://www.danielsilber-baker.com/icm_wordsalad/) - [Jed Sketch](http://jeddwatson.com/Projects%20ICM/watson_week_3_ICM),[Jed Documentation](http://www.jeddwatson.com/2015/09/24/my-half-of-the-group-project/)
 * [David sketch](http://www.davidlockard.net/projects/slider/)/[blog](http://www.davidlockard.net/2015/09/24/audio-slider-icm-week-3/), Jenn [sketch] (http://jennifertis.com/ICM_Week3/)/[documentation] (http://www.jennifertis.com/2015/09/24/icm-week-3-interaction/)
 * Ella, Wippy: [technologic](http://www.neon-sense.com/projects/technologic/) [Documentation](http://www.neon-sense.com/2015/09/24/technologic-documentation/)
 * [Jamie C #1](http://www.itp.jcharry.com/catchTheRain) & [Jamie C #2](http://www.itp.jcharry.com/randomLines), Kris [Sketch] (http://ppaperplane.com/ICM/icmwkk3/)
