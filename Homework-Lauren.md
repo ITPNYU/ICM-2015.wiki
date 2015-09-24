@@ -67,7 +67,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [David sketch](http://www.davidlockard.net/projects/slider/)/[blog](http://www.davidlockard.net/2015/09/24/audio-slider-icm-week-3/), Jenn [sketch] (http://jennifertis.com/ICM_Week3/)/[documentation] (http://www.jennifertis.com/2015/09/24/icm-week-3-interaction/)
 * Ella, Wippy: [technologic](http://www.neon-sense.com/projects/technologic/)
 * [Jamie C #1](http://www.itp.jcharry.com/catchTheRain) & [Jamie C #2](http://www.itp.jcharry.com/randomLines), Kris [Sketch] (http://ppaperplane.com/ICM/icmwkk3/)
-* Becca R, Jamie R [sketch](http://rebecca-ricks.com/blog/Assignment%203/) // [documentation](http://rebecca-ricks.com/2015/09/24/junk-food-heaven-or-my-first-game-in-p5/)
+* Becca R, Jamie R [sketch](http://rebecca-ricks.com/blog/Assignment%203/) // [documentation Rebecca](http://rebecca-ricks.com/2015/09/24/junk-food-heaven-or-my-first-game-in-p5/) [documentation Jamie] (http://jamieruddyitp.com/projects/ICM/Assignment%203/)
 * Jared, Sunny - Exquisite Corpse-type collaboration: [sketch](http://www.gemuse.org/icm_week3/icm_week3/)
 * Kendra, An  [sketch](http://xingjianan.com/projects/icm_week3_assignment/)
 
