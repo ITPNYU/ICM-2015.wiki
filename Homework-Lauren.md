@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Daniel, Jed
 * [David](http://www.davidlockard.net/projects/slider/), Jenn
 * Ella, Wipey
-* Jamie C, Kris
+* [Jamie C #1](http://www.itp.jcharry.com/catchTheRain) & [Jamie C #2](http://www.itp.jcharry.com/randomLines), Kris
 * Jamie R, Xingjian An
 * Jared, Sunny
 * Becca, Kendra
