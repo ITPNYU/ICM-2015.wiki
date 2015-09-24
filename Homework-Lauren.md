@@ -66,7 +66,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Daniel, Jed
 * [David sketch](http://www.davidlockard.net/projects/slider/)/[blog](http://www.davidlockard.net/2015/09/24/audio-slider-icm-week-3/), Jenn
 * Ella, Wippy: [technologic](http://www.neon-sense.com/projects/technologic/)
-* [Jamie C #1](http://www.itp.jcharry.com/catchTheRain) & [Jamie C #2](http://www.itp.jcharry.com/randomLines), Kris
+* [Jamie C #1](http://www.itp.jcharry.com/catchTheRain) & [Jamie C #2](http://www.itp.jcharry.com/randomLines), Kris [Sketch] (http://ppaperplane.com/ICM/icmwkk3/)
 * Becca R, Jamie R [sketch](http://rebecca-ricks.com/blog/Assignment%203/)
 * Jared, Sunny - Exquisite Corpse-type collaboration: [sketch](http://www.gemuse.org/icm_week3/icm_week3/)
 * Kendra, Xingjian An
