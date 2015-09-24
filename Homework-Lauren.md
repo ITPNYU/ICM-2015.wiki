@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 **Section 2 (12:10pm to 2:40pm)**
 * Esther, [Nicole's sketch](nicole.pizza/itp/icm/week3-allergic-to-love-V1/), [Nicole's documentation](http://nicole.pizza/itp/2015/09/24/icm-week-3-allergic-to-love-v-1/)
 * Fengyi, Perry [Sketch](http://fengyizhu.com/project/ICM_A3_CODE/) Press Your Mouse
-* Isabel,  Melody
+* Isabel,  Melody [Sketch:](http://www.isabel-donlon.com/p5jsprojects/p3final/)
 * Yuli, Kylin
 * Jamal, Alex
 * Regina, Yiting [Sketch:](http://www.blog.reginavetka.com/projects/ICM%20Yiting%20&%20Regina/) Scroll down to see all the sketches
