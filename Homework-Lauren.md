@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Esther, Hersh [Sketch:](ftp://estherhershitp.com/estherhershitp.com/frog%20version1/index.html) 
 
 **Section 4 (3:20pm to 5:50pm)**
-* Anne, Jasmine
+* Anne, Jasmine [documention](http://www.itp.jasminesoltani.com/2015/09/24/colorstream/)/[sketch](http://www.itp.jasminesoltani.com/ICM/colorstream02/)
 * Daniel, Jed
 * [David sketch](http://www.davidlockard.net/projects/slider/)/[blog](http://www.davidlockard.net/2015/09/24/audio-slider-icm-week-3/), Jenn
 * Ella, Wippy: [technologic](http://www.neon-sense.com/projects/technologic/)
