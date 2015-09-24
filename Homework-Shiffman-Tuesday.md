@@ -15,7 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 2. READ / WATCH (Nothing required, read or watch what you find most helpful)
    - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
-   * Stay tuned for a PDF link to Getting Started with p5.js
+   * Getting Started with p5.js chapters 9-10 (see e-mail re: PDF)
 
 3. Examples
    - [examples from Getting Started with p5.js](https://github.com/ITPNYU/ICM-2015/raw/master/04_functions/04_functions.zip)
