@@ -69,7 +69,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [Jamie C #1](http://www.itp.jcharry.com/catchTheRain) & [Jamie C #2](http://www.itp.jcharry.com/randomLines), Kris [Sketch] (http://ppaperplane.com/ICM/icmwkk3/)
 * Becca R, Jamie R [sketch](http://rebecca-ricks.com/blog/Assignment%203/) // [documentation](http://rebecca-ricks.com/2015/09/24/junk-food-heaven-or-my-first-game-in-p5/)
 * Jared, Sunny - Exquisite Corpse-type collaboration: [sketch](http://www.gemuse.org/icm_week3/icm_week3/)
-* Kendra, An[sketch]（http://xingjianan.com/projects/icm_week3_assignment/）
+* Kendra, An  [sketch](http://xingjianan.com/projects/icm_week3_assignment/)
 
 # Week 2
 1. Add two links of projects that you find inspiring to the [projects page](https://github.com/ITPNYU/ICM-2015/wiki/Projects).
