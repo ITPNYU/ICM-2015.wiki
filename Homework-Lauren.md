@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ella, Wippy: [technologic](http://www.neon-sense.com/projects/technologic/)
 * [Jamie C #1](http://www.itp.jcharry.com/catchTheRain) & [Jamie C #2](http://www.itp.jcharry.com/randomLines), Kris
 * Jamie R, Xingjian An
-* Jared, Sunny
+* Jared, Sunny - Exquisite Corpse-type collaboration: [sketch](http://www.gemuse.org/icm_week3/icm_week3/)
 * Becca, Kendra
 
 # Week 2
