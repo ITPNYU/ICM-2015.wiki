@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yuli, Kylin
 * Jamal, Alex
 * Regina, Yiting [Sketch:](http://www.blog.reginavetka.com/projects/ICM%20Yiting%20&%20Regina/) Scroll down to see all the sketches
-* Katie, Jae Woo
+* Katie, [Jae Woo's sketch] (http://www.jaewooha.com/week3_ICM/), [Jae Woo's documentation] (http://www.jaewooha.com/category/icm/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Anne, Jasmine
