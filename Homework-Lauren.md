@@ -53,11 +53,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Esther, [Nicole's sketch](http://nicole.pizza/itp/icm/week3-allergic-to-love-V1/), [Nicole's documentation](http://nicole.pizza/itp/2015/09/24/icm-week-3-allergic-to-love-v-1/)
 * Fengyi, Perry [Sketch](http://fengyizhu.com/project/ICM_A3_CODE/) Press Your Mouse
 * Isabel,  Melody [Sketch:](http://www.isabel-donlon.com/p5jsprojects/p3final/)
+* Kennelly, Quest [Sketch and Documentation:](http://www.questkennelly.com/index.php/icm-2/)
 * Yuli, Kylin [Sketch:](http://caiyuli.com/projects/ICM_let_the_ball_go/) Bad red eye! Click it!
 * Jamal, Alex [Sketch:](http://www.alexxu1992.com/icm/assignments/The%20Spacecraft/)
 * Regina, Yiting [Sketch:](http://www.blog.reginavetka.com/projects/ICM%20Yiting%20&%20Regina/) Scroll down to see all the sketches
 * [Katie's Sketch](http://katietworks.com/ICM_Week3_PaperAirplane/) [Katie's Documentation](http://www.katietworks.com/icm-week-3-paper-plane/) ,[Jae Woo's sketch] (http://www.jaewooha.com/week3_ICM/), [Jae Woo's documentation] (http://www.jaewooha.com/category/icm/)
 * Esther, Hersh [Sketch:](ftp://estherhershitp.com/estherhershitp.com/frog%20version1/index.html) 
+
 
 **Section 4 (3:20pm to 5:50pm)**
 * Anne, Jasmine [documentation](http://www.itp.jasminesoltani.com/2015/09/24/colorstream/)/[sketch](http://www.itp.jasminesoltani.com/ICM/colorstream02/)
