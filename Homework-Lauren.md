@@ -64,7 +64,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 **Section 4 (3:20pm to 5:50pm)**
 * Anne, Jasmine [documentation](http://www.itp.jasminesoltani.com/2015/09/24/colorstream/)/[sketch](http://www.itp.jasminesoltani.com/ICM/colorstream02/)
 * Daniel, Jed
-* [David sketch](http://www.davidlockard.net/projects/slider/)/[blog](http://www.davidlockard.net/2015/09/24/audio-slider-icm-week-3/), Jenn
+* [David sketch](http://www.davidlockard.net/projects/slider/)/[blog](http://www.davidlockard.net/2015/09/24/audio-slider-icm-week-3/), Jenn [sketch] (http://jennifertis.com/ICM_Week3/)/[documentation] (http://www.jennifertis.com/2015/09/24/icm-week-3-interaction/)
 * Ella, Wippy: [technologic](http://www.neon-sense.com/projects/technologic/)
 * [Jamie C #1](http://www.itp.jcharry.com/catchTheRain) & [Jamie C #2](http://www.itp.jcharry.com/randomLines), Kris [Sketch] (http://ppaperplane.com/ICM/icmwkk3/)
 * Becca R, Jamie R [sketch](http://rebecca-ricks.com/blog/Assignment%203/) // [documentation](http://rebecca-ricks.com/2015/09/24/junk-food-heaven-or-my-first-game-in-p5/)
