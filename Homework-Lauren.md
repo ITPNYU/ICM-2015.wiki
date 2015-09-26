@@ -223,9 +223,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ella Dagan [documentation] (http://www.ella-dagan.com/category/icm), [sketch] (http://www.ella-dagan.com/portraitsketch.js/)
 * Becca Ricks - [documentation](http://rebecca-ricks.com/2015/09/09/portrait-of-a-classmate-with-p5-js/), [sketch](http://rebecca-ricks.com/blog/Assignment%201/)
 * Anne Goodfriend - [documentation](http://annekgoodfriend.com/icm-portrait/), [sketch](http://annekgoodfriend.com/icm/face/) 
-* David Lockard 
-Documentation: http://bit.ly/1NqQFfg
-sketch: http://bit.ly/1ieSIpT
+* David Lockard [Documentation] (http://www.davidlockard.net/category/computationalmedia/), [sketch](http://www.davidlockard.net/category/computationalmedia/)
 * Sunnie We - [documentation](http://sunniewe.com/neighbor-in-code/), [sketch](http://sunniewe.com/icm_week1/)
 * Jasmine Soltani - [documentation] (http://www.itp.jasminesoltani.com/2015/09/02/classmate-portrait/), [sketch](http://www.itp.jasminesoltani.com/ICM/homework01/)
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/09/10/p5-js-portrait-documentation/), [sketch](http://www.neon-sense.com/projects/ICMportrait/)
