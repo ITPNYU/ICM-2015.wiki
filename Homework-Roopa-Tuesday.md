@@ -22,7 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 - Post your question here
-* Is there a way for a one function to manipulate different coordinates, like having one function formula be able to drag multiple shapes? (Eric)
+* Is there a way for one function to manipulate more than one shape's coordinates, like having one function formula be able to drag multiple rectangles? (Eric)
 
 #### Add your homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
