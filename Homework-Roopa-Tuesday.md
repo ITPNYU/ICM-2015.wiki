@@ -40,6 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yao -- [documentation](), [sketch](http://wangxinyao-design.com/icm/assignment4/)
 * Anqi Zhao -- [documentation] (http://angelinazhao.com/computational_media/),[sketch](http://angelinazhao.com/computational_media/graphic/lego_final/)
 * Serena Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/29/white-xmas-in-sept/), [sketch](http://bucketlistxdesign.com/HW4_xmassnow_YuanXue/)
+* Madeline Welsh -- {documentation} (http://www.madelinewelsh.com/2015/09/29/icm-week-4-the-power-of-recursion/), [sketch] (http://www.madelinewelsh.com/projects/homework_4/)
 
 ## Week 3
 * READ AND WATCH:
