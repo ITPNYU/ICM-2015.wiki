@@ -7,6 +7,28 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' shared Dropbox folder. 
 
+## Week 5
+
+* READ AND WATCH
+   - Videos to come!
+   - Chapters 10 & 11 in Getting Started with P5.js
+
+* DO:
+   - Design a sketch in an object-oriented fashion. Try to eliminate all code from the main tab (`setup()` and `draw()`) except for the core requirements (`createCanvas()`, `background()`, etc.) and calls to objects.
+       - For example: Consider building a particle system. A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc. For this week, you would create a Particle class to describe a single particle and try to get two particles on the screen using separate variables. (Then next week, after we learn arrays, you would visualize hundreds (or thousands) of particles on the screen.)
+   - E-mail the code for a class to your assigned partner on the wiki. You'll get one from them too. Try incorporating the class sent to you into your sketch. Write some thoughts about this process on your blog -- Did anything not work? Could you follow your partner's code? Were comments helpful? (If you are feeling saucy, you could try to use github for this collaboration.)
+  - Post a question about this week's assignment or content below.
+
+* PAIRS
+   - Adi & Nikita
+   - Aaron & Nilomee
+   - Yao & Jasmine
+   - Angie & Madeline
+   - Sicong & Eric
+   - Lisa & Naoki
+   - Nicola & Serena
+   - Andrew & Kasia
+
 ## Week 4
 * READ AND WATCH:
    - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the Learning p5.js series.
