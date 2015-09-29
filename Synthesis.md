@@ -8,7 +8,7 @@
 
 ### one button examples
 
-** games **
+**games**
 * flappy bird
 * crossy road
 * http://itch.io/jam/flappyjam
