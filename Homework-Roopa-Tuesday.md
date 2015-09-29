@@ -24,6 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Post your question here
 * Is there a way for one function to manipulate more than one shape's coordinates, like having one function formula be able to drag multiple rectangles? (Eric)
 * How can we include html elements in our sketches? (Kasia)
+* Is there a way to draw an eight-pointed star that doesn't involve sine and cosine? (lisa)
 
 #### Add your homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
