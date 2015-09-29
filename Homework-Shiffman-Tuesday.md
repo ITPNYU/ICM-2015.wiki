@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Gal - [sketch](http://gal-nissim.com/ICM/rain), [Blog](http://www.gal-nissim.com/2015/09/29/rain/)
 * Viniyata - [sketchfail](http://itp.viniyatapany.com/icm/week4/); [documentation](http://itp.viniyatapany.com/fall2015/intro-to-computational-media/week-4/)
 * Ying He - [sketch](http://www.heying.info/Function_Alexander/) , [blog](http://www.heying.info/function_icm-week-4/)
+* Hao - [sketch](http://www.haodoyouturnthison.com/ICM/astroclass/), [blog](http://www.haodoyouturnthison.com/2015/09/icm_hw4-astro-class/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
