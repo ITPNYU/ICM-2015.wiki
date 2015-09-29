@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nicola -- [documentation](http://www.nicolacarpeggiani.com/?p=183), [sketch](http:nicolacarpeggiani.com/projects/ICM/week4/Nicola_Carpeggiani_week4/After)
 * Yao -- [documentation](), [sketch](http://wangxinyao-design.com/icm/assignment4/)
 * Anqi Zhao -- [documentation] (http://angelinazhao.com/computational_media/),[sketch](http://angelinazhao.com/computational_media/graphic/lego_final/)
-* Serena Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/29/white-xmas-in-sept/), [sketch](http://bucketlistxdesign.com/HW4_xmassnow_yuanxue)
+* Serena Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/29/white-xmas-in-sept/), [sketch](http://bucketlistxdesign.com/HW4_xmassnow_YuanXue/)
 
 ## Week 3
 * READ AND WATCH:
