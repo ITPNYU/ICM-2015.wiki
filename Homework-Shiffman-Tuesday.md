@@ -26,7 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Chelsea - I have 10,000 questions.
 
 #### Add your homework here
-* Name [Chelsea](http://www.chelseapfohl.nyc/pattern_blocks) [blog] (http://www.chelseapfohl.nyc/2015/09/29/pattern-blocks-struggle/) side note this post is a total bummer
+* [Chelsea](http://www.chelseapfohl.nyc/pattern_blocks) [blog] (http://www.chelseapfohl.nyc/2015/09/29/pattern-blocks-struggle/) side note this post is a total bummer
 * Angela [blog] (http://www.angelaitp.com/category/icm/), [sketch] (http://angelaitp.com/PROJECTS/TaxiGame%20-%20arrow%20motion/)
 * Chino - [sketch](http://itp.chino.kim/icm/skateboard/), [blog](http://itp.chino.kim/2015/09/29/icm-week-4-functions-and-objects/)
 * Jen - [sketch](http://jkitppit.com/icm/150928_squares/), [blog](http://www.jkitppit.com/2015/09/29/icm-squares-with-for-loops/)
