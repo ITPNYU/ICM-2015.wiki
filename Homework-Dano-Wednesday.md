@@ -7,7 +7,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video.  Put the URL to your post below.
 4. Post your sketch online with FTP.  Put the URL to it below.
 5. (OPTIONAL FOR NOW) Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA). 
-
+### Week 5 
+All ICM Students will meet in the lounge on Friday at 11am-2pm
 
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
