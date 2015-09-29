@@ -31,6 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chino - [sketch](http://itp.chino.kim/icm/skateboard/), [blog](http://itp.chino.kim/2015/09/29/icm-week-4-functions-and-objects/)
 * Jen - [sketch](http://jkitppit.com/icm/150928_squares/), [blog](http://www.jkitppit.com/2015/09/29/icm-squares-with-for-loops/)
 * Gal - [sketch](http://gal-nissim.com/ICM/rain), [Blog](http://www.gal-nissim.com/2015/09/29/rain/)
+* Viniyata - [sketchfail](http://itp.viniyatapany.com/icm/week4/); [documentation]
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
