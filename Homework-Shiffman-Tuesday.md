@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ying He - [sketch](http://www.heying.info/Function_Alexander/) , [blog](http://www.heying.info/function_icm-week-4/)
 * Hao - [sketch](http://www.haodoyouturnthison.com/ICM/astroclass/), [blog](http://www.haodoyouturnthison.com/2015/09/icm_hw4-astro-class/)
 * Yun - 
-* Leon -
+* Leon - [yet more sliders](http://itp.leoneckert.com/icm/week4/)
 * Carrie - 
 * Nai-Chen - 
 * Yuchi -
