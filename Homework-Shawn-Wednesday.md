@@ -160,3 +160,4 @@ Homework Links
 * Shawn Van Every -- [documentation](http://itp.nyu.edu/~sve204/), 
 [sketches] (http://www.walking-productions.com/icm_2015/week4/)
 * Ian Gibson -- [documentation](http://www.iancgibson.com/gravity-v-2-multiple-independently-moving-balls/), [sketch](http://www.iancgibson.com/ICM-HW4/)
+* Kevin Stirnweis -- [documentation](http://www.itp.kevings.com/super-early-prototype/), [sketch](http://www.itp.kevings.com/week4icm/)
