@@ -44,6 +44,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Madeline Welsh -- [documentation] (http://www.madelinewelsh.com/2015/09/29/icm-week-4-the-power-of-recursion/), [sketch] (http://www.madelinewelsh.com/projects/homework_4/)
 * Nilomee Jesrani [Documentation](http://www.nilomeejesrani.com/itp/category/computational-media/),[Sketch](http://www.nilomeejesrani.com/itp/Projects/Nilomee-HW4_pacman/)
 * Naoki Ishizuka -- [documentation] (http://www.naokiishizuka.com/?p=129), [sketch] (http://www.naokiishizuka.com/projects/icm/fourth_assign/)
+* Adi Wiedersheim -- [documentation] (http://www.adiwiedersheim.com/2015/09/29/mouse-x-mouse-y-game/), [sketch] (http://www.adiwiedersheim.com/2015/09/29/mouse-x-mouse-y-game/)
+
 
 ## Week 3
 * READ AND WATCH:
