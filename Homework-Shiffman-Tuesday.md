@@ -23,10 +23,10 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
 
 #### Questions ([example questions](Example-Questions))
-- Post your question here
+- Chelsea - I have 10,000 questions.
 
 #### Add your homework here
-* Name
+* Name [Chelsea](www.chelseapfohl.nyc/pattern_blocks) [blog] (http://www.chelseapfohl.nyc/2015/09/29/pattern-blocks-struggle/) side note this post is a total bummer
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
