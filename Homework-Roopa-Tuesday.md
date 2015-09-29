@@ -27,6 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a way to draw an eight-pointed star that doesn't involve sine and cosine? (lisa)
 * How can we move images around following certain trajectories? (Serena Xue)
 * If all conditions for if statements in functions are the same, is there a sure way to combine those ifs into one larger conditional?
+* How do we make it possible for people to input information (a string, like a guess of an answer to a question) into our sketch? I'm thinking something using p5.dom but we haven't gotten there yet and I haven't played around with it much. (Jasmine)
 
 #### Add your homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
