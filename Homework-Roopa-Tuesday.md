@@ -30,6 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/130087650333/get-your-draw-on-assignment-4), [sketch](http://jasmineclee.net/projects/icm/assignment4/)
 * Andrew -- documentation, [sketch](http://telichan.com/icm-homework-week-4-simple-recursion/)
 * Eric -- [documentation], [sketch](http://computational.byethost18.com/homework4/)
+* Kasia -- [documentation](https://kasiacodes.wordpress.com/2015/09/29/itp-assignment-4/), [sketch](http://kasia.dreamhosters.com/homework/homework_4/attempt_2/)
 
 ## Week 3
 * READ AND WATCH:
