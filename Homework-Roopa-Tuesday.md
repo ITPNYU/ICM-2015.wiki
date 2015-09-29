@@ -16,7 +16,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * DO:
    - Design a sketch in an object-oriented fashion. Try to eliminate all code from the main tab (`setup()` and `draw()`) except for the core requirements (`createCanvas()`, `background()`, etc.) and calls to objects.
        - For example: Consider building a particle system. A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc. For this week, you would create a Particle class to describe a single particle and try to get two particles on the screen using separate variables. (Then next week, after we learn arrays, you would visualize hundreds (or thousands) of particles on the screen.)
-   - E-mail the code for a class to your assigned partner on the wiki. You'll get one from them too. Try incorporating the class sent to you into your sketch. Write some thoughts about this process on your blog -- Did anything not work? Could you follow your partner's code? Were comments helpful? (If you are feeling saucy, you could try to use github for this collaboration.)
+   - E-mail the code for a class to your assigned partner on the wiki. You'll get one from them too. Try incorporating the class sent to you into a sketch. Write some thoughts about this process on your blog -- Did anything not work? Could you follow your partner's code? Were comments helpful? (If you are feeling saucy, you could try to use github for this collaboration.)
   - Post a question about this week's assignment or content below.
 
 * PAIRS
