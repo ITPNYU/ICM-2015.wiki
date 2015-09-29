@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Viniyata - [sketchfail](http://itp.viniyatapany.com/icm/week4/); [documentation](http://itp.viniyatapany.com/fall2015/intro-to-computational-media/week-4/)
 * Ying He - [sketch](http://www.heying.info/Function_Alexander/) , [blog](http://www.heying.info/function_icm-week-4/)
 * Hao - [sketch](http://www.haodoyouturnthison.com/ICM/astroclass/), [blog](http://www.haodoyouturnthison.com/2015/09/icm_hw4-astro-class/)
-* Yun - 
+* Yun - [sketch](http://www.yunllii.com/ICM/week4/)
 * Leon - [yet more sliders](http://itp.leoneckert.com/icm/week4/)
 * Carrie - 
 * Nai-Chen - 
