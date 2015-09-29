@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nai-Chen - 
 * Yuchi -
 * Olivia -
-* Don - 
+* Don - [SKETCH](http://www.doyoki.com/2015/09/29/icm-week4/)
 * Skylar -
 
 ## Week 3
