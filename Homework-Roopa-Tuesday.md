@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Eric -- [documentation], [sketch](http://computational.byethost18.com/homework4/)
 * Kasia -- [documentation](https://kasiacodes.wordpress.com/2015/09/29/itp-assignment-4/), [sketch](http://kasia.dreamhosters.com/homework/homework_4/attempt_2/)
 * Lisa -- [documentation](http://lmj.io/trumpong-improved/), [sketch](http://lmj.io/projects/icm/trumpong-revised/)
-Nicola -- [documentation](http://www.nicolacarpeggiani.com/?p=183), [sketch](http:nicolacarpeggiani.com/projects/ICM/week4/Nicola_Carpeggiani_week4/After)
+* Nicola -- [documentation](http://www.nicolacarpeggiani.com/?p=183), [sketch](http:nicolacarpeggiani.com/projects/ICM/week4/Nicola_Carpeggiani_week4/After)
 
 ## Week 3
 * READ AND WATCH:
