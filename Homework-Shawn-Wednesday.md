@@ -164,3 +164,4 @@ Homework Links
 * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=191), [sketch](http://xiweihuang.com/icm/hw/week4/)
 * EunJee Kim -- [documentation](http://eunjee-kim.com/2015/09/30/minion-objects/), [sketch](http://eunjee-kim.com/MinionObject/)
 * Reema Shah -- [documentation] (http://www.reemachine.com/2015/09/30/icm-weeks-3-4/), [sketch] (http://www.reemachine.com/shah_week4/)
+* Wangshu (Serena) Sun -- [documentation] (http://www.sunwangshu.com/2015/09/30/icm-week-04-flower-valley/), [sketch] (http://sunwangshu.com/projects/fall-2015/icm/week04/) -- flower valley
