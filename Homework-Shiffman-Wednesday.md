@@ -26,7 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Paula: I've had some people say troubleshooting on the browser window is easier (if you change your P5 setting to open on the browser instead of the default feature). Is it true? what's the difference between doing either one and how can you figure out what the browser is telling you if you do the former?
 
 #### Add your homework here
-* KC [KC's sketch] (http://kclathrop.com/ICM/lathrop_week4/)
+* KC [KC's sketch] (http://kclathrop.com/ICM/lathrop_week4/), [Blog] (http://kclathrop.com/catch-and-pop/)
 * Paula [Blog Post]( http://www.itp.paulaceballos.com/icm-reorganizing-code/ ), [Apple game] (http://www.itp.paulaceballos.com/ICM/4_ICM_Week%204/fall_m/)
 * Sabrina [Blog Post]( http://sabrinaaa.com/2015/09/29/icm_week_4_function_moon/ ), [moon] (http://sabrinaaa.com/visual_language/moon/)
 * Soyeon [sketch-practice 1] (http://soyeonchung.net/icm_week04/)
