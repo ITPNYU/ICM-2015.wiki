@@ -167,3 +167,4 @@ Homework Links
 * Wangshu (Serena) Sun -- [documentation] (http://www.sunwangshu.com/2015/09/30/icm-week-04-flower-valley/), [sketch] (http://sunwangshu.com/projects/fall-2015/icm/week04/) -- flower valley
 * Shir David -- [documentation] (http://www.shirdaviditp.com/icm-week-4-piano-keyboard-colors-and-notes/), [sketch] (http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_04/Keyboard_02/)
 * Juan Jose Egusquiza --[documentation] (http://www.juanjoegusquiza.com/week-4/), [sketch] (http://juanjoegusquiza.com/assig5.2/)
+* Leslie Ruckman --[documentation] (http://www.leslieruckman.com/face-buttons-revisited/), [sketch] (http://www.leslieruckman.com/projects/ruckman_week4/)
