@@ -25,12 +25,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 - Paula: I've had some people say troubleshooting on the browser window is easier (if you change your P5 setting to open on the browser instead of the default feature). Is it true? what's the difference between doing either one and how can you figure out what the browser is telling you if you do the former?
 - Ruta: could we go through "return the value" thing in the class and maybe through few more examples? Not sure I get it quite right.
+- Zoe: Using arrays to create multiple versions of the same(ish) object!
 
 #### Add your homework here
 * KC [KC's sketch] (http://kclathrop.com/ICM/lathrop_week4/), [Blog] (http://kclathrop.com/catch-and-pop/)
 * Paula [Blog Post]( http://www.itp.paulaceballos.com/icm-reorganizing-code/ ), [Apple game] (http://www.itp.paulaceballos.com/ICM/4_ICM_Week%204/fall_m/)
 * Sabrina [Blog Post]( http://sabrinaaa.com/2015/09/29/icm_week_4_function_moon/ ), [moon] (http://sabrinaaa.com/visual_language/moon/)
 * Soyeon [sketch-practice 1] (http://soyeonchung.net/icm_week04/)
+* Zoe [Blog Post] (forthcoming), [Sol LeWitt horizontal line] (http://www.zoebachman.net/itp/ICM/bachman_week4_horizontal/), [Sol LeWitt vertical line] (http://www.zoebachman.net/itp/ICM/bachman_week4_vertical/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
