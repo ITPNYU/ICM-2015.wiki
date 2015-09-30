@@ -8,9 +8,26 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 5
 
-1. **Reminder!  All ICM students meet at 11am in the lounge this Friday, Oct. 2nd!**
-2. Videos are coming soon!  As an additional resource I would suggest Chapters 10 and 11 from Getting Started with p5.js.
-3. Design a sketch in an object-oriented fashion. Try to eliminate all code from `setup()` and `draw()` except for the core requirements (`createCanvas()`, `background()`, etc.) and calls to objects. Depending on how far you get, try duplicating the objects into an array.
+* **Reminder!  All ICM students meet at 11am in the lounge this Friday, Oct. 2nd!**
+* Videos are coming soon!  As an additional resource I would suggest Chapters 10 and 11 from Getting Started with p5.js.
+* Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+   1. Make one single object with just variables.
+   2. Put one or more functions in the object.
+   3. Try manually making two objects.
+   4. Duplicate the object using an array and make as many as you like!
+* In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  apple.eat();
+  orange.eat();
+  
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].eat();
+  }
+}
+```
 
 #### Questions ([example questions](Example-Questions))
 * add your question here
