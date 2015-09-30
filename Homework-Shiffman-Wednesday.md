@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * KC [KC's sketch] (http://kclathrop.com/ICM/lathrop_week4/), [Blog] (http://kclathrop.com/catch-and-pop/)
 * Paula [Blog Post]( http://www.itp.paulaceballos.com/icm-reorganizing-code/ ), [Apple game] (http://www.itp.paulaceballos.com/ICM/4_ICM_Week%204/fall_m/)
 * Sabrina [Blog Post]( http://sabrinaaa.com/2015/09/29/icm_week_4_function_moon/ ), [moon] (http://sabrinaaa.com/visual_language/moon/)
-* Soyeon [sketch-practice 1] (http://soyeonchung.net/icm_week04/)
+* Soyeon [blog] (http://www.soyeonchung.net/2015/09/29/icm_week-04-functions/),  [sketch-practice1] (http://soyeonchung.net/icm_week04/)
 * Zoe [Blog Post] (forthcoming), [Sol LeWitt horizontal line] (http://www.zoebachman.net/itp/ICM/bachman_week4_horizontal/), [Sol LeWitt vertical line] (http://www.zoebachman.net/itp/ICM/bachman_week4_vertical/)
 * Ruta [sketch, reorganizing code/modularity] (http://itpruta.com/ICM/shapes_house_reorganize%20code/), [multiply objects] (http://itpruta.com/ICM/shapes_house_multiply/), [functions in objects] (http://itpruta.com/ICM/shapes_house_functions%20into%20objects/)
 
