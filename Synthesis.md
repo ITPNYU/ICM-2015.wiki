@@ -37,7 +37,7 @@ To accomplish this, you can divide the project into two parts (screen and physic
 #### Experiences
 * http://inception.davepedu.com/noflash.php
 * https://airhorner.com/
-* [Black Friday Simulator](http://ettubrutesbro.github.io/#blkfriday), Jack Leng
+* [Black Friday Simulator](http://ettubrutesbro.github.io/#blkfriday)
 
 ## Show the project (1:00pm - 2:00pm)
 
