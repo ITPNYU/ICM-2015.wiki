@@ -165,3 +165,4 @@ Homework Links
 * EunJee Kim -- [documentation](http://eunjee-kim.com/2015/09/30/minion-objects/), [sketch](http://eunjee-kim.com/MinionObject/)
 * Reema Shah -- [documentation] (http://www.reemachine.com/2015/09/30/icm-weeks-3-4/), [sketch] (http://www.reemachine.com/shah_week4/)
 * Wangshu (Serena) Sun -- [documentation] (http://www.sunwangshu.com/2015/09/30/icm-week-04-flower-valley/), [sketch] (http://sunwangshu.com/projects/fall-2015/icm/week04/) -- flower valley
+* Shir David -- [documentation] (http://www.shirdaviditp.com/icm-week-4-piano-keyboard-colors-and-notes/), [sketch] (http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_04/Keyboard_02/)
