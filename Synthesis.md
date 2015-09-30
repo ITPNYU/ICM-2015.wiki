@@ -25,8 +25,10 @@ To accomplish this, you can divide the project into two parts (screen and physic
 ### Some examples to inspire you
 
 #### games
-* flappy bird
-* crossy road
+* [Flappy Bird](https://www.youtube.com/watch?v=YHH2101OFfI)
+* [Crossy Road](https://www.youtube.com/watch?v=a3pTw0jmxlg)
+* [Pancake Game](https://www.youtube.com/watch?v=0x7-RiIQaKk)
+* [Fotonica](https://www.youtube.com/watch?v=A6MnvFGUMMI)
 * http://itch.io/jam/flappyjam
 * http://jams.gamejolt.io/1button/games
 
