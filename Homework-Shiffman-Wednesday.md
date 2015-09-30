@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Melanie -- 
 * Cristina --
 * Michelle [Blog Post] (http://www.techaboom.com/icm-week-4-modularity-and-reusability/), [Under the Sea] (http://techaboom.com/underthesea/) 
-* Serena -- [Blog Post} (http://serenaparr.com/itp/2015/09/30/icm-week-4/), [Desert Truck Interactive] (http://serenaparr.com/projects/itp/icm/organized_desert/)
+* Serena -- [Blog Post] (http://serenaparr.com/itp/2015/09/30/icm-week-4/), [Desert Truck Interactive] (http://serenaparr.com/projects/itp/icm/organized_desert/)
 * Dana --
 * Emmanuel --
 * Dana --
