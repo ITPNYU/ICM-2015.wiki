@@ -62,7 +62,7 @@ y4: 945,
 * Osama [documentation](http://www.osamasehgol.com/icm-spider-man/), [sketch](http://www.osamasehgol.com/spider-man/)
 * Satbir [documentation](http://www.ssmultani.com/2015/09/30/icm-reorganize-code/), [sketch](http://www.ssmultani.com/ICM/week4_hw/)
 * Corbin [my work for this week] (https://corbinordelforever.files.wordpress.com/2015/09/icmweek41.gif), [check out this sketch why don't you] (http://stevejr.net/corbinordel/ICMweek4/index.html)
-*Yan [documentation](http://www.yanzpro.com/?p=332),[sketch](http://yanzpro.com/fishes/)
+* Yan [documentation](http://www.yanzpro.com/?p=332),[sketch](http://yanzpro.com/fishes/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
