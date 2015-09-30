@@ -22,7 +22,7 @@ function draw() {
   background(0);
   
   // A single object
-  apple.eat();
+  apple.chop();
   // Another object
   orange.peel();
   
