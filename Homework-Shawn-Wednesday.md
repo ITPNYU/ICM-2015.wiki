@@ -63,13 +63,13 @@ Homework Links
  * Francesca Rodriguez S. - [documentation](http://www.franrodriguezsawaya.com/2015/09/16/animation/), [sketch](http://franrodriguezsawaya.com/ICM/Fran_w2/) - Alice in wonderland!
  * Rebecca Leopold - [documentation](http://oldobjectsnewideas.com/09152015-2/), [sketch] (http://oldobjectsnewideas.com/_icm/09152015_riversmts/) -- vanishing point
  * Danielle Butler -- [documentation](http://www.danielleisadora.com/2015/09/16/a-systematic-approach-to-p5/), [sketch](http://danielleisadora.com/week2/)-- ya know, texture 
-* Juan Jose Egusquiza -- [documentation](http://www.juanjoegusquiza.com/lion/), [sketch](http://www.juanjoegusquiza.com/LION/)
-* Leslie Ruckman -- [documentation](http://www.leslieruckman.com/sky-writer/), [sketch](http://leslieruckman.com/projects/ruckman_week2/)
-* Shir David -- [documentation](http://www.shirdaviditp.com/icm-week-2-interactive-etch-a-sketch/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_02/Etch_02/Etch_02/)
-* Christina Choi -- [documentation] (http://itp.christinabc.com/drawing-program/) [sketch] (http://itp.christinabc.com/projects/drawing%20program/)
-* Reema Shah -- [documentation] (http://www.reemachine.com/2015/09/16/icm-week-2/), [sketch] (http://www.reemachine.com/shah_week2/)
-* Wangshu Sun -- [sketch] (http://www.sunwangshu.com/projects/fall-2015/icm/week02/flower3/)
-* Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/week-2-animation/), 
+ * Juan Jose Egusquiza -- [documentation](http://www.juanjoegusquiza.com/lion/), [sketch](http://www.juanjoegusquiza.com/LION/)
+ * Leslie Ruckman -- [documentation](http://www.leslieruckman.com/sky-writer/), [sketch](http://leslieruckman.com/projects/ruckman_week2/)
+ * Shir David -- [documentation](http://www.shirdaviditp.com/icm-week-2-interactive-etch-a-sketch/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_02/Etch_02/Etch_02/)
+ * Christina Choi -- [documentation] (http://itp.christinabc.com/drawing-program/) [sketch] (http://itp.christinabc.com/projects/drawing%20program/)
+ * Reema Shah -- [documentation] (http://www.reemachine.com/2015/09/16/icm-week-2/), [sketch] (http://www.reemachine.com/shah_week2/)
+ * Wangshu (Serena) Sun -- [sketch] (http://www.sunwangshu.com/projects/fall-2015/icm/week02/flower3/)
+ * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/week-2-animation/), 
 [sketch] (http://www.ravynwhitley.com/beyonce_week2/)
 
 2. Read and Watch:
@@ -126,7 +126,7 @@ Homework Links
 * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/category/icm/), [sketch] (http://www.ravynwhitley.com/week3homeworkICM/)
 * Francesca Rodriguez -- [documentation] (http://www.franrodriguezsawaya.com/2015/09/22/big-bang-theory/), [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w3/)
 * Christina Choi -- [documentation] (http://itp.christinabc.com/superbloodmoon/), [sketch] (http://itp.christinabc.com/projects/eclipse2/)
-* Serena Wangshu Sun -- [documentation] (http://www.sunwangshu.com/2015/09/22/icm-week-03/), [sketch] (http://www.sunwangshu.com/projects/fall-2015/icm/week03/) -- Click the leaves quickly and see what~ Try scroll up and down as well.
+* Wangshu (Serena) Sun -- [documentation] (http://www.sunwangshu.com/2015/09/22/icm-week-03/), [sketch] (http://www.sunwangshu.com/projects/fall-2015/icm/week03/) -- Click the leaves quickly and see what~ Try scroll up and down as well.
 * Shir David (+Juan José) -- [documentation](http://www.shirdaviditp.com/icm-week-3-piano-keyboard/),
 [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_03_Key_piano/).
 * EunJee Kim (+Serena Wangshu Sun) -- [documentation](http://eunjee-kim.com/2015/09/23/code-together/),
