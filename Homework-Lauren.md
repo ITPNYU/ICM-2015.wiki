@@ -23,10 +23,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * Post your question here
+* how do you arrange text in a sketch, as a poem, as one object..? - Ella
 
 #### Add your homework here
 * Name - [link](http://) - [documentation](http://)
 * Yiting Liu - [link](http://yitingliu.com/icm/week4_meteorShower/) - [documentation](http://www.yitingliu.com/icm/meteor-shower/)
+* Ella Dagan - [link](http://http://www.ella-dagan.com/drop_piece/) - [documentation](http://www.ella-dagan.com/objects-arrays-and-yoko-ono/)
 
 
 # Week 3
