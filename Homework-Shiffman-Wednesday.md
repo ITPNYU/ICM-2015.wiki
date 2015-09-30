@@ -25,6 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 - Paula: I've had some people say troubleshooting on the browser window is easier (if you change your P5 setting to open on the browser instead of the default feature). Is it true? what's the difference between doing either one and how can you figure out what the browser is telling you if you do the former?
 - Ruta: could we go through "return the value" thing in the class and maybe through few more examples? Not sure I get it quite right.
+- Ruta2: I tried building functions into objects in my house code, but once I did, the final result was only one house, not multiple as I expected: why so? Also if I'd like to make my multiple houses move, where should I include speed variable? I have it under comment now as it didn't work.
 - Zoe: Using arrays to create multiple versions of the same(ish) object!
 
 #### Add your homework here
