@@ -31,6 +31,16 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
 
 #### Questions ([example questions](Example-Questions))
 - Is there a way to call all items in an array at once? -- jason
+No you have to go into a repeat loop and do it.  There is a slightly easier repeat loop for arrays
+```
+var person = {fname:"John", lname:"Doe", age:25}; 
+
+var text = "";
+var x;
+for (x in person) {
+    text += person[x];
+}
+```
 * Can I make better use of functions and objects so that my code is more economic? This, for instance, seems like something I could clean up, but the slider values are separately mapped to the pattern fills:
   fillRect(R);
   drawRect(R.slideX, R.slideY, R.slideW, R.slideH);
