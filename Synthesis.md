@@ -24,13 +24,20 @@ To accomplish this, you can divide the project into two parts (screen and physic
 
 ### Some examples to inspire you
 
-#### games
-* [Flappy Bird](https://www.youtube.com/watch?v=YHH2101OFfI)
-* [Crossy Road](https://www.youtube.com/watch?v=a3pTw0jmxlg)
-* [Pancake Game](https://www.youtube.com/watch?v=0x7-RiIQaKk)
-* [Fotonica](https://www.youtube.com/watch?v=A6MnvFGUMMI)
+#### Games
+* http://www.onebuttongames.com/
 * http://itch.io/jam/flappyjam
 * http://jams.gamejolt.io/1button/games
+* [Canabalt](http://adamatomic.com/canabalt/)
+* [Flappy Bird](https://www.youtube.com/watch?v=YHH2101OFfI)
+* [Crossy Road](https://www.youtube.com/watch?v=a3pTw0jmxlg)
+* [Pancake](https://www.youtube.com/watch?v=0x7-RiIQaKk)
+* [Fotonica](https://www.youtube.com/watch?v=A6MnvFGUMMI)
+
+#### Experiences
+* http://inception.davepedu.com/noflash.php
+* https://airhorner.com/
+* [Black Friday Simulator](http://ettubrutesbro.github.io/#blkfriday), Jack Leng
 
 ## Show the project (1:00pm - 2:00pm)
 
