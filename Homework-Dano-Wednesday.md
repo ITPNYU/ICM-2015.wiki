@@ -473,3 +473,4 @@ Why does it not work if I say circle?
 * Osama Sehgol -- [Documentation] (http://www.osamasehgol.com/icm/), [Sketch](http://www.osamasehgol.com/moving-smile/)
 * Jesse H -- [Documentation] (http://11bsouth.com/?p=11), [Sketch](http://www.11bsouth.com/FirstCodeingICM/)
 * Yan --[Sketch](http://www.yanzpro.com/music_mixer/),[Documentation](http://www.yanzpro.com/?p=72)
+* Ian --[Documentation](http://www.innermountains.com/2015/09/30/impression-of-toru-takemitsu/), [Sketch](http://innermountains.com/compmedia/takemitsu-flock/)
