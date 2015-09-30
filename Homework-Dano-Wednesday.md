@@ -74,6 +74,7 @@ y4: 945,
 * How can I make a button pressed yield filter(INVERT), and change the text inside of said button? Drag the circles in my sketch; how can I avoid the circles combing into one circle once the mouse clicked falls within the diameter of both circles? - Gustavo
   * both sound like jobs for if statements.  if(mouseX < bla && mouseX > bla && mouseY < ....){ filter(INVERT)   and then something if (dist(mouseX, mouseY, circle1x, circle1y) > circle1.radius && dist(mouseX, mouseY, circle2x, circle2y) < circle2.radius) > circle2.radius
 * What implications does using functions have on the order of operations our programs run? -- Jesse D
+* I had a hard time with putting functions inside of objects. Is there a special way to refer to variables within the same object but outside of the function where you are trying to call them? -- Jesse H
 
 #### Add your homework here
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=285), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_04/)
@@ -88,6 +89,7 @@ y4: 945,
 * Marcela [sketch](http://itp.marcelanowak.com/ICM-2015/week_4_stars), [documentation](http://itp.marcelanowak.com/constellations/)
 * Gustavo [Lacking Fruit](http://bringyourownlasers.com/ICM/Week_4/AdditiveSubtractiveColorMixing/)[Documentation coming soon]
 * Jesse D [blog] (http://pancake.wtf/2015/09/30/icm-simplifying-with-functions/), [sketch] (http://pancake.wtf/functionchopper/)
+* Jesse D [blog post] (http://11bsouth.com/?p=104), [sketch] (http://11bsouth.com/EvilPeep0.3/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
