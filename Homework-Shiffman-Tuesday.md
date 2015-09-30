@@ -8,14 +8,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 5
 
-* **Reminder!  All ICM students meet at 11am in the lounge this Friday, October 2nd!**
-
-* READ AND WATCH
-   - Videos to come!
-   - Chapters 10 & 11 in Getting Started with P5.js
-
-* DO:
-   - Design a sketch in an object-oriented fashion. Try to eliminate all code from `setup()` and `draw()` except for the core requirements (`createCanvas()`, `background()`, etc.) and calls to objects. Depending on how far you get, try duplicating the objects into an array.
+1. **Reminder!  All ICM students meet at 11am in the lounge this Friday, October 2nd!**
+2. Videos are coming soon!  As an additional resource I would suggest Chapters 10 and 11 from Getting Started with p5.js.
+3. Design a sketch in an object-oriented fashion. Try to eliminate all code from `setup()` and `draw()` except for the core requirements (`createCanvas()`, `background()`, etc.) and calls to objects. Depending on how far you get, try duplicating the objects into an array.
 
 #### Questions ([example questions](Example-Questions))
 * add your question here
