@@ -171,3 +171,4 @@ Homework Links
 * Rebecca Leopold [sketch] (http://oldobjectsnewideas.com/_icm/09272015_rby/) -- i only did about 1/4 the assignment this week. 
 * Ravyn Whitley [documentation] (http://www.ravynwhitley.com/week-4-homework-still-learning/), [sketch] (http://www.ravynwhitley.com/week_4_hw2/)
 * Francesca Rodriguez [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w4/) -- I only played with making a function and an array.
+* Zach Coble -- [documentation](http://zachcoble.com/itp/icm-week4-documentation/), [sketch](http://zachcoble.com/itp/icm-week4-sketch/)
