@@ -77,6 +77,7 @@ y4: 945,
    * functions happened when they are called not where they appear on the page.
    * within draw (or other functions) function calls happen in order up to down.
 * I had a hard time with putting functions inside of objects. Is there a special way to refer to variables within the same object but outside of the function where you are trying to call them? -- Jesse H
+  * Hopefully "this" will be a little clearer after we talk about objects today.  You should be able to use dot notation like peep.xloc or if you had an array of peeps peeps[i].xloc
 
 #### Add your homework here
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=285), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_04/)
