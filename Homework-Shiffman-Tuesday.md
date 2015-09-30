@@ -8,7 +8,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 5
 
-1. **Reminder!  All ICM students meet at 11am in the lounge this Friday, October 2nd!**
+1. **Reminder!  All ICM students meet at 11am in the lounge this Friday, Oct. 2nd!**
 2. Videos are coming soon!  As an additional resource I would suggest Chapters 10 and 11 from Getting Started with p5.js.
 3. Design a sketch in an object-oriented fashion. Try to eliminate all code from `setup()` and `draw()` except for the core requirements (`createCanvas()`, `background()`, etc.) and calls to objects. Depending on how far you get, try duplicating the objects into an array.
 
