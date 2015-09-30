@@ -31,7 +31,7 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
 
 #### Questions ([example questions](Example-Questions))
 - Is there a way to call all items in an array at once? -- jason
-No you have to go into a repeat loop and do it.  There is a slightly easier repeat loop for arrays
+    * No you have to go into a repeat loop and do it.  There is a slightly easier repeat loop for arrays
 ```
 var person = {fname:"John", lname:"Doe", age:25}; 
 
@@ -62,9 +62,13 @@ y3: 255,
 x4: 1005,
 y4: 945,
 ?
-* How do I create unlimited size array. When I using array associated with an object, can I make this object having two different movement functions to work at the same time?  -Yan
+* How do I create unlimited size array.  When I using array associated with an object, can I make this object having two different movement functions to work at the same time?  -Yan
+    * use the push command (or slice) to dynamically resize an array
+    * not sure what you mean about two different movement functions but seems doable.
 * How do I animate 'drawing curve or bezier (in easy way)? - Marcela
+    * looks like you figured this out?
 * How do I use mouseClicked several times? (each alternate click runs another feature)
+    * maybe this is a "state machine" thing where you make a variable to keep track of which feature should be in effect and then an if statement to do different things depending on that varible?
 * How can I make a button pressed yield filter(INVERT), and change the text inside of said button? Drag the circles in my sketch; how can I avoid the circles combing into one circle once the mouse clicked falls within the diameter of both circles? - Gustavo
 * What implications does using functions have on the order of operations our programs run? -- Jesse D
 
