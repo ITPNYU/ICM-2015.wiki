@@ -66,6 +66,7 @@ y4: 945,
 * Corbin [my work for this week] (https://corbinordelforever.files.wordpress.com/2015/09/icmweek41.gif), [check out this sketch why don't you] (http://stevejr.net/corbinordel/ICMweek4/index.html)
 * Yan [documentation](http://www.yanzpro.com/?p=332),[sketch](http://yanzpro.com/fishes/)
 * Marcela [sketch](http://itp.marcelanowak.com/ICM-2015/week_4_stars), [documentation](http://itp.marcelanowak.com/constellations/)
+* Gustavo [Lacking Fruit](http://bringyourownlasers.com/ICM/Week_4/AdditiveSubtractiveColorMixing/)[Documentation coming soon]
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
