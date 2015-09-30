@@ -9,7 +9,7 @@
 
 The focus for today is a design challenge: Create an experience in the browser using p5 that responds to a single interaction -- the press of a button.  Think creatively about your button -- is it a switch, a sensor, attached to your body, invisible?  
 
-You are randomly assigned a partner and should work together on this challenge: [link to page with partners coming soon)[tba].
+You are randomly assigned a partner and should work together on this challenge: [link to page with partners coming soon](tba).
 
 ## Build the Project, 11:30am - 1:00pm
 
