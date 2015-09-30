@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 vs  var d = new Dot(mouseX, mouseY, 10);
     dots.push(d);
 - Dana: What is the difference between a class and a function? When is it advantageous to use a function over an object and vice versa?
+- Xiqiao: I was trying to create multiple balls in my canvas and each was expected to be released by mouse pressed, but I only got a ball now. How can I do this?
 
 #### Add your homework here
 * KC [KC's sketch] (http://kclathrop.com/ICM/lathrop_week4/), [Blog] (http://kclathrop.com/catch-and-pop/)
