@@ -36,6 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Zoe [Blog Post] (http://www.zoebachman.net/itp/?p=200), [Sol LeWitt horizontal line] (http://www.zoebachman.net/itp/ICM/bachman_week4_horizontal/), [Sol LeWitt vertical line] (http://www.zoebachman.net/itp/ICM/bachman_week4_vertical/)
 * Ruta [sketch, reorganizing code/modularity] (http://itpruta.com/ICM/shapes_house_reorganize%20code/), [multiply objects] (http://itpruta.com/ICM/shapes_house_multiply/), [functions in objects] (http://itpruta.com/ICM/shapes_house_functions%20into%20objects/)
 * Mathura [Blog Post](http://mathuramg.com/itp/icm/2015/09/29/icm-4.html), [Bouncing balls](http://mathuramg.com/ICMWork/Class4/BallObjects1/index.html),[Function plotter](http://mathuramg.com/ICMWork/Class4/Grapher/index.html)
+* Lindsey [Blog Post] (http://www.itp.lindseyfrances.com/2015/09/30/icm-week-4/), [Clouds] (http://www.itp.lindseyfrances.com/Week%204/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
