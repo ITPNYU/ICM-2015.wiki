@@ -41,6 +41,17 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
   fillRect(A);
   drawRect(A.slideX, A.slideY, A.slideW, A.slideH);
 * I couldn't get preload() and loadSound() working on my code. Am I doing something wrong? Thank you. Osama
+* if making and object like a quad, am I correct in saying that you have to include syntax like :+1:  
+x1: -5,
+y1: 945,
+x2: 490,
+y2: 255,
+x3: 510,
+y3: 255,
+x4: 1005,
+y4: 945,
+?
+
 
 #### Add your homework here
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=285), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_04/)
@@ -50,6 +61,7 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
 * Eve  [documentation] (http://itpblog.evejweinberg.com/category/icm/), [sketch] (http://itpblog.evejweinberg.com/Homework/Gridv5/)
 * Osama [documentation](http://www.osamasehgol.com/icm-spider-man/), [sketch](http://www.osamasehgol.com/spider-man/)
 * Satbir [documentation](http://www.ssmultani.com/2015/09/30/icm-reorganize-code/), [sketch](http://www.ssmultani.com/ICM/week4_hw/)
+* Corbin [my work for this week] (https://corbinordelforever.files.wordpress.com/2015/09/icmweek41.gif), [check out this sketch why don't you] (http://stevejr.net/corbinordel/ICMweek4/index.html)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
