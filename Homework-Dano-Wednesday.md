@@ -48,7 +48,7 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
 * Ondina - [documentation](http://ondinafrate.com/category/icm/), [sketch] (http://ondinafrate.com/icm/Homework_ICM_Week4/)
 * Jordan - [documentation](http://jordanfrand.com/2015/09/30/the-refined-carrie-bradshaw-paper-doll/), [sketch](http://jordanfrand.com/carrie%20paper%20doll%20refined/)
 * Eve  [documentation] (http://itpblog.evejweinberg.com/category/icm/), [sketch] (http://itpblog.evejweinberg.com/Homework/Gridv5/)
-* Osama [documentation](www.osamasehgol.com/icm-spider-man), [sketch](www.osamasehgol.com/spider-man)
+* Osama [documentation](www.osamasehgol.com/icm-spider-man/), [sketch](www.osamasehgol.com/spider-man/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
