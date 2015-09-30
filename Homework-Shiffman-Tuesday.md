@@ -20,11 +20,15 @@ A big part of learning at ITP is learning from each other. So share your work an
 ```javascript
 function draw() {
   background(0);
-  apple.eat();
-  orange.eat();
   
+  // A single object
+  apple.eat();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
   for (var i = 0; i < grapes.length; i++) {
-    grapes[i].eat();
+    grapes[i].pluck();
   }
 }
 ```
