@@ -89,7 +89,7 @@ y4: 945,
 * Marcela [sketch](http://itp.marcelanowak.com/ICM-2015/week_4_stars), [documentation](http://itp.marcelanowak.com/constellations/)
 * Gustavo [Lacking Fruit](http://bringyourownlasers.com/ICM/Week_4/AdditiveSubtractiveColorMixing/)[Documentation coming soon]
 * Jesse D [blog] (http://pancake.wtf/2015/09/30/icm-simplifying-with-functions/), [sketch] (http://pancake.wtf/functionchopper/)
-* Jesse D [blog post] (http://11bsouth.com/?p=104), [sketch] (http://11bsouth.com/EvilPeep0.3/)
+* Jesse H [blog post] (http://11bsouth.com/?p=104), [sketch] (http://11bsouth.com/EvilPeep0.3/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
