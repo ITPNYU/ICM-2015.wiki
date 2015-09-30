@@ -55,6 +55,7 @@ y4: 945,
 * How do I animate 'drawing curve or bezier (in easy way)? - Marcela
 * How do I use mouseClicked several times? (each alternate click runs another feature)
 * How can I make a button pressed yield filter(INVERT), and change the text inside of said button? Drag the circles in my sketch; how can I avoid the circles combing into one circle once the mouse clicked falls within the diameter of both circles? - Gustavo
+* What implications do using functions have on the order of operations our programs run? -- Jesse D
 
 #### Add your homework here
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=285), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_04/)
