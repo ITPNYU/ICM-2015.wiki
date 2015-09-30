@@ -74,6 +74,8 @@ y4: 945,
 * How can I make a button pressed yield filter(INVERT), and change the text inside of said button? Drag the circles in my sketch; how can I avoid the circles combing into one circle once the mouse clicked falls within the diameter of both circles? - Gustavo
   * both sound like jobs for if statements.  if(mouseX < bla && mouseX > bla && mouseY < ....){ filter(INVERT)   and then something if (dist(mouseX, mouseY, circle1x, circle1y) > circle1.radius && dist(mouseX, mouseY, circle2x, circle2y) < circle2.radius) > circle2.radius
 * What implications does using functions have on the order of operations our programs run? -- Jesse D
+   * functions happened when they are called not where they appear on the page.
+   * within draw (or other functions) function calls happen in order up to down.
 * I had a hard time with putting functions inside of objects. Is there a special way to refer to variables within the same object but outside of the function where you are trying to call them? -- Jesse H
 
 #### Add your homework here
