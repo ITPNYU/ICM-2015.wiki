@@ -40,6 +40,7 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
   drawRect(B.slideX, B.slideY, B.slideW, B.slideH);
   fillRect(A);
   drawRect(A.slideX, A.slideY, A.slideW, A.slideH);
+* I couldn't get preload() and loadSound() working on my code. Am I doing something wrong? Thank you. Osama
 
 #### Add your homework here
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=285), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_04/)
