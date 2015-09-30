@@ -30,11 +30,11 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
    - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
 
 #### Questions ([example questions](Example-Questions))
-- Post your question here
+- Is there a way to call all items in an array at once? -- jason
 
 #### Add your homework here
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=285), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_04/)
-
+* Jason - [documentation](http://www.jasonbeck.info/2015/09/29/fireworks/), [sketch] (http://www.jasonbeck.info/ICM_Projects/FireworksWithStars/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
