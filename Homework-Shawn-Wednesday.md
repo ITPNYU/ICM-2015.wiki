@@ -172,3 +172,4 @@ Homework Links
 * Ravyn Whitley [documentation] (http://www.ravynwhitley.com/week-4-homework-still-learning/), [sketch] (http://www.ravynwhitley.com/week_4_hw2/)
 * Francesca Rodriguez [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w4/) -- I was only able to make a function and an array.
 * Zach Coble -- [documentation](http://zachcoble.com/itp/icm-week4-documentation/), [sketch](http://zachcoble.com/itp/icm-week4-sketch/)
+* Danielle Butler [documentation] (http://www.danielleisadora.com/2015/09/30/icm-week-5/), [sketch] (http://danielleisadora.com/seabottom/)
