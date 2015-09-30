@@ -169,3 +169,4 @@ Homework Links
 * Juan Jose Egusquiza --[documentation] (http://www.juanjoegusquiza.com/week-4/), [sketch] (http://juanjoegusquiza.com/assig5.2/)
 * Leslie Ruckman --[documentation] (http://www.leslieruckman.com/face-buttons-revisited/), [sketch] (http://www.leslieruckman.com/projects/ruckman_week4/)
 * Rebecca Leopold [sketch] (http://oldobjectsnewideas.com/_icm/09272015_rby/) -- i only did about 1/4 the assignment this week. 
+* Ravyn Whitley [documentation] (http://www.ravynwhitley.com/week-4-homework-still-learning/), [sketch] (http://www.ravynwhitley.com/week_4_hw2/)
