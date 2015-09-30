@@ -45,7 +45,7 @@ vs  var d = new Dot(mouseX, mouseY, 10);
 * Lindsey [Blog Post] (http://www.itp.lindseyfrances.com/2015/09/30/icm-week-4/), [Clouds] (http://www.itp.lindseyfrances.com/Week%204/)
 * Xiqiao --
 * Melanie -- 
-* Cristina -- [sketch] (http://ccannella.com/ICMweek4_objects/)
+* Cristina -- [sketch] (http://ccannella.com/ICMweek4_objects/), [blog] (http://www.ccannella.com/2015/09/30/week-4-icm-objects/)
 * Michelle [Blog Post] (http://www.techaboom.com/icm-week-4-modularity-and-reusability/), [Under the Sea] (http://techaboom.com/underthesea/) 
 * Serena -- [Blog Post] (http://serenaparr.com/itp/2015/09/30/icm-week-4/), [Desert Truck Interactive] (http://serenaparr.com/projects/itp/icm/organized_desert/)
 * Dana -- [Blog Post] (http://www.blondishmoment.com/category/icm/), [Paceman] (http://www.blondishmoment.com/icm/DanaFunction%20Homework/)
