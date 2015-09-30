@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Add your homework here
 * KC [KC's sketch] (http://kclathrop.com/ICM/lathrop_week4/)
 * Paula [Blog Post]( http://www.itp.paulaceballos.com/icm-reorganizing-code/ ), [Apple game] (http://www.itp.paulaceballos.com/ICM/4_ICM_Week%204/fall_m/)
+* Sabrina [Blog Post]( http://sabrinaaa.com/2015/09/29/icm_week_4_function_moon/ ), [moon] (http://sabrinaaa.com/visual_language/moon/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
