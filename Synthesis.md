@@ -5,11 +5,31 @@
 * 11am-2pm
 * Bring your arduino
 
+## Introduction, 11am - 11:30am
 
-### one button examples
+The focus for today is a design challenge: Create an experience in the browser using p5 that responds to a single interaction -- the press of a button.  Think creatively about your button -- is it a switch, a sensor, attached to your body, invisible?  
 
-**games**
+You are randomly assigned a partner and should work together on this challenge: [link to page with partners coming soon)[tba].
+
+## Build the Project, 11:30am - 1:00pm
+
+To accomplish this, you can divide the project into two parts (screen and physical) and split up the work or simply work on both aspects together however you like.  Make sure you take a break to eat some lunch. For this to work, you'll need the following additional examples:
+
+* Analog Sensor
+  * [p5 example getting serial input from analog sensor](tba)
+  * [Corresponding Arduino Code](tba)
+* Digital Button/Switch
+  * [p5 example getting serial input from digital input](tba)
+  * [Corresponding Arduino Code](tba)
+
+### Some examples to inspire you
+
+#### games
 * flappy bird
 * crossy road
 * http://itch.io/jam/flappyjam
 * http://jams.gamejolt.io/1button/games
+
+## Show the project (1:00pm - 2:00pm)
+
+Set up your project in your [room assignment](tba).  For the first half hour, one of you will present your project and the other will float around other rooms and the lounge trying out other projects for 1-2 minutes each.  For the second half hour, you will switch.
