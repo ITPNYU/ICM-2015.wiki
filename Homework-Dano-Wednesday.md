@@ -50,6 +50,7 @@ for (x in person) {
   drawRect(B.slideX, B.slideY, B.slideW, B.slideH);
   fillRect(A);
   drawRect(A.slideX, A.slideY, A.slideW, A.slideH);
+    * Yep using one set of code to create multiple slider object will probably help clean things up this coming week.  Even just with functions your could clean up your code further by making all the commented clumps in your draw loop into functions eg   //POLKA PATTERN //TRIANGLE PATTERN
 * I couldn't get preload() and loadSound() working on my code. Am I doing something wrong? Thank you. Osama
 * if making and object like a quad, am I correct in saying that you have to include syntax like :+1:  
 x1: -5,
