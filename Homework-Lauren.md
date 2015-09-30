@@ -26,7 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Add your homework here
 * Name - [link](http://) - [documentation](http://)
-* Yiting Liu - [link](http://http://yitingliu.com/icm/week4_meteorShower/) - [documentation](http://http://www.yitingliu.com/icm/meteor-shower/)
+* Yiting Liu - [link](http://yitingliu.com/icm/week4_meteorShower/) - [documentation](http://www.yitingliu.com/icm/meteor-shower/)
 
 
 # Week 3
