@@ -6,6 +6,38 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 4. Post your sketch online.
 
+## Week 5
+
+* **Reminder!  All ICM students meet at 11am in the lounge this Friday, October 2nd!**
+
+* READ AND WATCH
+   - Videos to come!
+   - Chapters 10 & 11 in Getting Started with P5.js
+
+* DO:
+   - Design a sketch in an object-oriented fashion. Try to eliminate all code from `setup()` and `draw()` except for the core requirements (`createCanvas()`, `background()`, etc.) and calls to objects. Depending on how far you get, try duplicating the objects into an array.
+
+#### Questions ([example questions](Example-Questions))
+* add your question here
+
+#### Add your homework here
+* Chelsea -
+* Angela -
+* Chino -
+* Jen -
+* Gal -
+* Viniyata -
+* Ying He - 
+* Hao - 
+* Yun - 
+* Leon - 
+* Carrie - 
+* Nai-Chen - 
+* Yuchi -
+* Olivia -
+* Don - 
+* Skylar -
+
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
      - Reorganize "groups of variables" into objects.
