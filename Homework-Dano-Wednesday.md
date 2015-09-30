@@ -52,6 +52,7 @@ for (x in person) {
   drawRect(A.slideX, A.slideY, A.slideW, A.slideH);
     * Yep using one set of code to create multiple slider object will probably help clean things up this coming week.  Even just with functions your could clean up your code further by making all the commented clumps in your draw loop into functions eg   //POLKA PATTERN //TRIANGLE PATTERN
 * I couldn't get preload() and loadSound() working on my code. Am I doing something wrong? Thank you. Osama
+   * Not that I could see.  Maybe ask Jordan or Marcela.  Are you sure the file in the place it is supposed to be?
 * if making and object like a quad, am I correct in saying that you have to include syntax like :+1:  
 x1: -5,
 y1: 945,
@@ -66,7 +67,7 @@ y4: 945,
     * use the push command (or slice) to dynamically resize an array
     * not sure what you mean about two different movement functions but seems doable.
 * How do I animate 'drawing curve or bezier (in easy way)? - Marcela
-    * looks like you figured this out?
+    * looks like you figured something out?  the trick for you looks like how to gather and store the locations.
 * How do I use mouseClicked several times? (each alternate click runs another feature)
     * maybe this is a "state machine" thing where you make a variable to keep track of which feature should be in effect and then an if statement to do different things depending on that varible?
 * How can I make a button pressed yield filter(INVERT), and change the text inside of said button? Drag the circles in my sketch; how can I avoid the circles combing into one circle once the mouse clicked falls within the diameter of both circles? - Gustavo
