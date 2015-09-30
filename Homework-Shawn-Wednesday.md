@@ -168,3 +168,4 @@ Homework Links
 * Shir David -- [documentation] (http://www.shirdaviditp.com/icm-week-4-piano-keyboard-colors-and-notes/), [sketch] (http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_04/Keyboard_02/)
 * Juan Jose Egusquiza --[documentation] (http://www.juanjoegusquiza.com/week-4/), [sketch] (http://juanjoegusquiza.com/assig5.2/)
 * Leslie Ruckman --[documentation] (http://www.leslieruckman.com/face-buttons-revisited/), [sketch] (http://www.leslieruckman.com/projects/ruckman_week4/)
+* Rebecca Leopold [sketch] (http://oldobjectsnewideas.com/_icm/09272015_rby/) -- i only did half the assignment this week. :(
