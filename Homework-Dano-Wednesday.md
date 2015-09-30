@@ -93,6 +93,7 @@ y4: 945,
 * Gustavo [Lacking Fruit](http://bringyourownlasers.com/ICM/Week_4/AdditiveSubtractiveColorMixing/)[Documentation coming soon]
 * Jesse D [blog] (http://pancake.wtf/2015/09/30/icm-simplifying-with-functions/), [sketch] (http://pancake.wtf/functionchopper/)
 * Jesse H [blog post] (http://11bsouth.com/?p=104), [sketch] (http://11bsouth.com/EvilPeep0.3/)
+* Ian --[Documentation](http://www.innermountains.com/2015/09/30/impression-of-toru-takemitsu/), [Sketch](http://innermountains.com/compmedia/takemitsu-flock/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
@@ -473,4 +474,3 @@ Why does it not work if I say circle?
 * Osama Sehgol -- [Documentation] (http://www.osamasehgol.com/icm/), [Sketch](http://www.osamasehgol.com/moving-smile/)
 * Jesse H -- [Documentation] (http://11bsouth.com/?p=11), [Sketch](http://www.11bsouth.com/FirstCodeingICM/)
 * Yan --[Sketch](http://www.yanzpro.com/music_mixer/),[Documentation](http://www.yanzpro.com/?p=72)
-* Ian --[Documentation](http://www.innermountains.com/2015/09/30/impression-of-toru-takemitsu/), [Sketch](http://innermountains.com/compmedia/takemitsu-flock/)
