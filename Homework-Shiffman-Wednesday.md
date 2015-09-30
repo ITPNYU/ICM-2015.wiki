@@ -27,6 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Ruta: could we go through "return the value" thing in the class and maybe through few more examples? Not sure I get it quite right.
 - Ruta2: I tried building functions into objects in my house code, but once I did, the final result was only one house, not multiple as I expected: why so? Also if I'd like to make my multiple houses move, where should I include speed variable? I have it under comment now as it didn't work.
 - Zoe: Using arrays to create multiple versions of the same(ish) object!
+- Michelle: Using arrays; how do you create a function inside an object and then create multiple versions of it that are slightly different between each other? I could only do it without the object, using only the function. 
 
 #### Add your homework here
 * KC [KC's sketch] (http://kclathrop.com/ICM/lathrop_week4/), [Blog] (http://kclathrop.com/catch-and-pop/)
@@ -40,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Xiqiao --
 * Melanie -- 
 * Cristina --
-* Michelle -- 
+* Michelle [Blog Post] (http://www.techaboom.com/icm-week-4-modularity-and-reusability/), [Under the Sea] (http://techaboom.com/underthesea/) 
 * Serena --
 * Dana --
 * Emmanuel --
