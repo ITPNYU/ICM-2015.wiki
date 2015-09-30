@@ -1,4 +1,4 @@
-# Full Details Coming Soon!
+# Key information
 
 * Friday, Oct 2nd
 * Meet in the ITP Lounge
