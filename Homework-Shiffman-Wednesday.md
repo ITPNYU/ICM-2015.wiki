@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Cristina: why would you use one of these vs the other:    dots.push(new Dot(mouseX, mouseY,10);
 vs  var d = new Dot(mouseX, mouseY, 10);
     dots.push(d);
+- Dana: What is the difference between a class and a function? When is it advantageous to use a function over an object and vice versa?
 
 #### Add your homework here
 * KC [KC's sketch] (http://kclathrop.com/ICM/lathrop_week4/), [Blog] (http://kclathrop.com/catch-and-pop/)
@@ -47,9 +48,9 @@ vs  var d = new Dot(mouseX, mouseY, 10);
 * Cristina -- [sketch] (http://ccannella.com/ICMweek4_objects/)
 * Michelle [Blog Post] (http://www.techaboom.com/icm-week-4-modularity-and-reusability/), [Under the Sea] (http://techaboom.com/underthesea/) 
 * Serena -- [Blog Post] (http://serenaparr.com/itp/2015/09/30/icm-week-4/), [Desert Truck Interactive] (http://serenaparr.com/projects/itp/icm/organized_desert/)
-* Dana --
+* Dana -- [Blog Post] (http://www.blondishmoment.com/category/icm/), [Paceman] (http://www.blondishmoment.com/icm/DanaFunction%20Homework/)
 * Emmanuel --
-* Dana --
+
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
