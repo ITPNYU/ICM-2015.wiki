@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Francesca Rodriguez S. -- [documentation] (http://www.franrodriguezsawaya.com/icm/), [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w1/) -- 
 * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=26), [sketch](http://xiweihuang.com/icm/hw/week1/) -- So cold on the floor.
 * Zach Coble -- [documentation](http://zachcoble.com/itp/icm-week1-documentation/), [sketch](http://zachcoble.com/itp/icm-week1-sketch/)
-* Wangshu (Serena) Sun -- [documentation](http://www.sunwangshu.com/2015/09/09/icm-week-01-seven-petal-flower/), [sketch](http://www.sunwangshu.com/category/fall-2015/icm/week01/flower2/) -- I love the number seven!!
+* Wangshu (Serena) Sun -- [documentation](http://www.sunwangshu.com/2015/09/09/icm-week-01-seven-petal-flower/), [sketch](http://www.sunwangshu.com/projects/fall-2015/icm/week01/flower2/) -- I love the number seven!!
 * Leslie Ruckman -- [documentation](http://www.leslieruckman.com/2015/09/09/sketching-with-code-portal/), [sketch](http://leslieruckman.com/projects/ruckman_week1/) -- It's a portal, click the button!
 * Shir David -- [documentation](http://www.shirdaviditp.com/2015/09/09/icm-week-1-drawing-with-p5-js/), [sketch](http://www.shirdaviditp.com/Projects/ICM/ShirDavid_01/).
 * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/category/icm/), [sketch](http://www.ravynwhitley.com/whitleyweek1/)
@@ -68,7 +68,7 @@ Homework Links
 * Shir David -- [documentation](http://www.shirdaviditp.com/icm-week-2-interactive-etch-a-sketch/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_02/Etch_02/Etch_02/)
 * Christina Choi -- [documentation] (http://itp.christinabc.com/drawing-program/) [sketch] (http://itp.christinabc.com/projects/drawing%20program/)
 * Reema Shah -- [documentation] (http://www.reemachine.com/2015/09/16/icm-week-2/), [sketch] (http://www.reemachine.com/shah_week2/)
-* Wangshu Sun -- [sketch] (http://www.sunwangshu.com/category/fall-2015/icm/week02/flower3/)
+* Wangshu Sun -- [sketch] (http://www.sunwangshu.com/projects/fall-2015/icm/week02/flower3/)
 * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/week-2-animation/), 
 [sketch] (http://www.ravynwhitley.com/beyonce_week2/)
 
@@ -126,7 +126,7 @@ Homework Links
 * Ravyn Whitley -- [documentation](http://www.ravynwhitley.com/category/icm/), [sketch] (http://www.ravynwhitley.com/week3homeworkICM/)
 * Francesca Rodriguez -- [documentation] (http://www.franrodriguezsawaya.com/2015/09/22/big-bang-theory/), [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w3/)
 * Christina Choi -- [documentation] (http://itp.christinabc.com/superbloodmoon/), [sketch] (http://itp.christinabc.com/projects/eclipse2/)
-* Serena Wangshu Sun -- [documentation] (http://www.sunwangshu.com/2015/09/22/icm-week-03/), [sketch] (http://www.sunwangshu.com/category/fall-2015/icm/week03/) -- Click the leaves quickly and see what~ Try scroll up and down as well.
+* Serena Wangshu Sun -- [documentation] (http://www.sunwangshu.com/2015/09/22/icm-week-03/), [sketch] (http://www.sunwangshu.com/projects/fall-2015/icm/week03/) -- Click the leaves quickly and see what~ Try scroll up and down as well.
 * Shir David (+Juan José) -- [documentation](http://www.shirdaviditp.com/icm-week-3-piano-keyboard/),
 [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_03_Key_piano/).
 * EunJee Kim (+Serena Wangshu Sun) -- [documentation](http://eunjee-kim.com/2015/09/23/code-together/),
