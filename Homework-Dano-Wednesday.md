@@ -63,6 +63,7 @@ y3: 255,
 x4: 1005,
 y4: 945,
 ?
+    * Yep you have specify 2 coordinates for 4 corners, 8 things.
 * How do I create unlimited size array.  When I using array associated with an object, can I make this object having two different movement functions to work at the same time?  -Yan
     * use the push command (or slice) to dynamically resize an array
     * not sure what you mean about two different movement functions but seems doable.
