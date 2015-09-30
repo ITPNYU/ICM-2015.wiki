@@ -162,3 +162,4 @@ Homework Links
 * Ian Gibson -- [documentation](http://www.iancgibson.com/gravity-v-2-multiple-independently-moving-balls/), [sketch](http://www.iancgibson.com/ICM-HW4/)
 * Kevin Stirnweis -- [documentation](http://www.itp.kevings.com/super-early-prototype/), [sketch](http://www.itp.kevings.com/week4icm/)
 * Xiwei Huang -- [documentation](http://xiweihuang.com/?p=191), [sketch](http://xiweihuang.com/icm/hw/week4/)
+* EunJee Kim -- [documentation](http://eunjee-kim.com/2015/09/30/minion-objects/), [sketch](http://eunjee-kim.com/MinionObject/)
