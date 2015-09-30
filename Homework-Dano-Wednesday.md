@@ -35,6 +35,7 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
 #### Add your homework here
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=285), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_04/)
 * Jason - [documentation](http://www.jasonbeck.info/2015/09/29/fireworks/), [sketch] (http://www.jasonbeck.info/ICM_Projects/FireworksWithStars/)
+* Ondina - [documentation](http://ondinafrate.com/category/icm/), [sketch] (http://ondinafrate.com/icm/Homework_ICM_Week4/)
 
 ## Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
