@@ -173,3 +173,20 @@ Homework Links
 * Francesca Rodriguez [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w4/) -- I was only able to make a function and an array.
 * Zach Coble -- [documentation](http://zachcoble.com/itp/icm-week4-documentation/), [sketch](http://zachcoble.com/itp/icm-week4-sketch/)
 * Danielle Butler [documentation] (http://www.danielleisadora.com/2015/09/30/icm-week-5/), [sketch] (http://danielleisadora.com/seabottom/)
+
+## Week 5
+
+* **Reminder!  All ICM students meet at 11am in the lounge this Friday, Oct. 2nd!**
+* If you are looking for supplemental material, checkout Chapters 10 and 11 from Getting Started with p5.js
+* Design a sketch in an object-oriented fashion. Follow these steps:
+   1. Build a single object out of a class definition.  Use a constructor and methods such as "display" and "move".
+   2. Duplicate the object using an array and make as many as you like!
+
+Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
+
+#### Questions ([example questions](Example-Questions))
+- Post your question here
+
+#### Add your homework here
+* Shawn Van Every -- [documentation](http://itp.nyu.edu/~sve204/), 
+[sketches] (http://www.walking-productions.com/icm_2015/week5/)
