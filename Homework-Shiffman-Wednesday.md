@@ -29,6 +29,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Zoe: Using arrays to create multiple versions of the same(ish) object!
 - Michelle: Using arrays; how do you create a function inside an object and then create multiple versions of it that are slightly different between each other? I could only do it without the object, using only the function. 
 - Serena: Is there a way to simplify objects when they rely on conditional functions (ie, if mousePressed on object, then drag object)? It seems to sometimes just be too circular to fit into an array. 
+- Cristina: why would you use one of these vs the other:    dots.push(new Dot(mouseX, mouseY,10);
+vs  var d = new Dot(mouseX, mouseY, 10);
+    dots.push(d);
 
 #### Add your homework here
 * KC [KC's sketch] (http://kclathrop.com/ICM/lathrop_week4/), [Blog] (http://kclathrop.com/catch-and-pop/)
@@ -41,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lindsey [Blog Post] (http://www.itp.lindseyfrances.com/2015/09/30/icm-week-4/), [Clouds] (http://www.itp.lindseyfrances.com/Week%204/)
 * Xiqiao --
 * Melanie -- 
-* Cristina --
+* Cristina -- [sketch] (http://ccannella.com/ICMweek4_objects/)
 * Michelle [Blog Post] (http://www.techaboom.com/icm-week-4-modularity-and-reusability/), [Under the Sea] (http://techaboom.com/underthesea/) 
 * Serena -- [Blog Post] (http://serenaparr.com/itp/2015/09/30/icm-week-4/), [Desert Truck Interactive] (http://serenaparr.com/projects/itp/icm/organized_desert/)
 * Dana --
