@@ -1,8 +1,8 @@
 # Key information
 
 * Friday, Oct 2nd
-* Meet in the ITP Lounge
 * 11am-2pm
+* Meet in the ITP Lounge
 * Bring your arduino
 
 ## Introduction, 11am - 11:30am
