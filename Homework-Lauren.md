@@ -80,6 +80,8 @@ function draw() {
 * Katie Temrowski [documentation](http://www.katietworks.com/icm-clean-up-your-code-operation-color-overload/)
 * JAE WOO HA (work in progress) [documentation] (http://www.jaewooha.com/2015/10/01/playing-with-gravity-and-the-side-walls-icm-week-4/)
 * Isabel Donlon - [sketch](http://www.isabel-donlon.com/p5jsprojects/p4/)
+* Kylin Chen - [sketch](http://kylinsays.com/projects/BoomCircle/)
+
 
 **Section 4 (3:20pm to 5:50pm)**
 * Jamie Charry - [sketch](http://itp.jcharry.com/solarSystem) - [documentation](http://itp.jcharry.com/solar-music/)
