@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jamal Combs - [documentation](https://jamalcombs.wordpress.com/2015/10/01/using-objects-and-the-draw-function-in-p5-js/)
 * Jared Friedman - [sketch](http://www.gemuse.org/WordGame2W9/) - work very much still in progress!
 * Yuli Cai - [sketch](http://caiyuli.com/projects/darkIsComing/) - [documentation](http://caiyuli.com/dark-is-coming-icm-w4/)
+* Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/Week4Homework/) - [documentation](http://www.peiyu-luo.com/2015/09/30/icm04/)
 
 # Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
