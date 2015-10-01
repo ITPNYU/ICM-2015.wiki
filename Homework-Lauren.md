@@ -12,6 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
      - Break code out of `setup()` and `draw()` into functions.
      - Use a function to draw a complex design multiple times with different arguments.
 
+
 2. READ / WATCH (Nothing required, read or watch what you find most helpful)
    * [Video 2.3: JS objects](https://vimeo.com/138327558)
    * [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
@@ -40,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Melody - [documentation](http://anyemelody.com/2015/10/01/icm-week-4/)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/Game03/) - [documentation](http://www.itp.jasminesoltani.com/2015/10/01/always-lose-game-update/)
 * Katie Temrowski [documentation](http://www.katietworks.com/icm-clean-up-your-code-operation-color-overload/)
+* Jamie Charry - [sketch](http://itp.jcharry.com/solarSystem) - [documentation](http://itp.jcharry.com/solar-music/)
 
 # Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
