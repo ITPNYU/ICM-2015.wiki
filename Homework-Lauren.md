@@ -86,6 +86,7 @@ function draw() {
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/Game03/) - [documentation](http://www.itp.jasminesoltani.com/2015/10/01/always-lose-game-update/)
 * Jared Friedman - [sketch](http://www.gemuse.org/WordGame2W9/) - work very much still in progress!
 * Ella Dagan - [sketch](http://www.ella-dagan.com/drop_piece/) - [documentation](http://www.ella-dagan.com/objects-arrays-and-yoko-ono/)
+* Anne Goodfriend - [sketch](http://annekgoodfriend.com/icm/algorithm%20ORGANIZED/) - [documentation](http://annekgoodfriend.com/reorganized-code/)
 
 # Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
