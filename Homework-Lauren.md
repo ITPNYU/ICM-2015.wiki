@@ -39,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/Week4Homework/) - [documentation](http://www.peiyu-luo.com/2015/09/30/icm04/)
 * Melody - [documentation](http://anyemelody.com/2015/10/01/icm-week-4/)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/Game03/) - [documentation](http://www.itp.jasminesoltani.com/2015/10/01/always-lose-game-update/)
+
 *Katie Temrowski [documentation](http://www.katietworks.com/icm-clean-up-your-code-operation-color-overload/)
 
 # Week 3
