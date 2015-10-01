@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Quest Kennelly - [sketch and documentation](http://www.questkennelly.com/index.php/icm-2/)
 * Nicole He - [sketch](http://nicole.pizza/itp/icm/week4-allergic-to-love-v2.3/) - [documentation](http://nicole.pizza/itp/2015/10/01/icm-week-4-allergic-to-love-v2-3/)
 * Jamal Combs - [documentation](https://jamalcombs.wordpress.com/2015/10/01/using-objects-and-the-draw-function-in-p5-js/)
+* Jared Friedman - [sketch](http://www.gemuse.org/WordGame2W9/) - work very much still in progress!
 
 
 # Week 3
