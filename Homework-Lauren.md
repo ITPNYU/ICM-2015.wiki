@@ -39,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/Week4Homework/) - [documentation](http://www.peiyu-luo.com/2015/09/30/icm04/)
 * Melody - [documentation](http://anyemelody.com/2015/10/01/icm-week-4/)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/Game03/) - [documentation](http://www.itp.jasminesoltani.com/2015/10/01/always-lose-game-update/)
+*Katie Temrowski [documentation](http://www.katietworks.com/icm-clean-up-your-code-operation-color-overload/
 
 # Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
