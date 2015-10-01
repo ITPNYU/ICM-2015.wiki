@@ -126,7 +126,7 @@
 * [Animations for ITV2 British TV Channel] (http://www.fubiz.net/en/2015/08/27/colorful-animations-for-itv2-tv-channel/)
 * [Lines Horizontal / Norman McLaren](https://www.youtube.com/watch?v=qJwfeG3Mntk)
 * [A Game with Stones / Jan Svankmajer](https://vimeo.com/99961406)
-
+* [Image Atlas](http://www.imageatlas.org/)
 
 ### Early artists working with computers
 * [VICE: The Computer-Generated Acid Trips of the '60s and '70s](http://motherboard.vice.com/blog/the-early-years-of-computer-generated-acid-trips)
