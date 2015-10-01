@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nicole He - [sketch](http://nicole.pizza/itp/icm/week4-allergic-to-love-v2.3/) - [documentation](http://nicole.pizza/itp/2015/10/01/icm-week-4-allergic-to-love-v2-3/)
 * Jamal Combs - [documentation](https://jamalcombs.wordpress.com/2015/10/01/using-objects-and-the-draw-function-in-p5-js/)
 * Jared Friedman - [sketch](http://www.gemuse.org/WordGame2W9/) - work very much still in progress!
-
+* Yuli Cai - [sketch](http://caiyuli.com/projects/darkIsComing/) - [documentation](http://caiyuli.com/dark-is-coming-icm-w4/)
 
 # Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
