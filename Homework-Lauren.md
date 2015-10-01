@@ -98,6 +98,7 @@ function draw() {
 * Kritchaya Twitchsri - (work in progress)[documentation] (http://www.ppaperplane.com/2015/10/01/raindrops-work-in-progress/)
 * Sunnie Songeun We - [documentation] (http://www.sunniewe.com/organizing-code/)
 * Jed Watson - [documentation] (http://www.jeddwatson.com/2015/10/01/power-to-the-people-redo/) [sketch] (http://jeddwatson.com/home/jedwat/jeddwatson.com/Projects%20ICM/Week%203%20Revised)
+* Jamie Ruddy - [documentation] (http://jamieruddyitp.com/?p=215) [sketch] (http://jamieruddyitp.com/projects/ICM/Assignment3-remix/)
 
 # Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
