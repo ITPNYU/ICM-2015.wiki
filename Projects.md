@@ -127,6 +127,7 @@
 * [Lines Horizontal / Norman McLaren](https://www.youtube.com/watch?v=qJwfeG3Mntk)
 * [A Game with Stones / Jan Svankmajer](https://vimeo.com/99961406)
 * [Image Atlas](http://www.imageatlas.org/)
+* [Islands of Glass / Rob Clouth] (https://vimeo.com/119439725)
 
 ### Early artists working with computers
 * [VICE: The Computer-Generated Acid Trips of the '60s and '70s](http://motherboard.vice.com/blog/the-early-years-of-computer-generated-acid-trips)
