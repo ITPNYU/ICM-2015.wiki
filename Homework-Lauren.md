@@ -65,6 +65,7 @@ function draw() {
 * Post your question here
 * how do you arrange text in a sketch, as a poem, as one object..? - Ella
 * Can you use system variables like windowWidth in calculations?
+* How do you separate mousePressed() and mouseDragged()? i.e. when mouse is dragged, don't run mousePressed() function. - Jamie
 
 #### Add your homework here
 
