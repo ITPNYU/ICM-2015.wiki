@@ -96,7 +96,7 @@ function draw() {
 * Xingjian An -  [documentation](http://www.xingjianan.com/2015/10/01/icm-week4-reorganize-my-work/)
 * Jenn Tis - [documentation](http://www.jennifertis.com/2015/10/01/icm-week-4-functions/) - [sketch] (http://jennifertis.com/ICM_Week4/)
 * Kritchaya Twitchsri - (work in progress)[documentation] (http://www.ppaperplane.com/2015/10/01/raindrops-work-in-progress/)
-* Sunnie Songeun We - documentation (http://www.sunniewe.com/organizing-code/)
+* Sunnie Songeun We - [documentation] (http://www.sunniewe.com/organizing-code/)
 
 # Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
