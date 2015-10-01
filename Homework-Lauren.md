@@ -91,7 +91,7 @@ function draw() {
 * Jared Friedman - [sketch](http://www.gemuse.org/WordGame2W9/) - work very much still in progress!
 * Ella Dagan - [sketch](http://www.ella-dagan.com/drop_piece/) - [documentation](http://www.ella-dagan.com/objects-arrays-and-yoko-ono/)
 * Anne Goodfriend - [sketch](http://annekgoodfriend.com/icm/algorithm%20ORGANIZED/) - [documentation](http://annekgoodfriend.com/reorganized-code/)
-* Wipawe Sirikolkarn - [sketch](http://neon-sense.com/projects/ethereal/) - [documentation coming soon]
+* Wipawe Sirikolkarn - [sketch](http://neon-sense.com/projects/ethereal/) - [documentation](http://www.neon-sense.com/2015/10/01/ethereal-documentation/)
 * Becca Ricks - [sketch](http://rebecca-ricks.com/blog/Assignment%203%20Redux/) - [documentation](http://rebecca-ricks.com/2015/10/01/junk-food-game-redux/)
 * Xingjian An -  [documentation](http://www.xingjianan.com/2015/10/01/icm-week4-reorganize-my-work/)
 
