@@ -78,6 +78,7 @@ function draw() {
 * Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/Week4Homework/) - [documentation](http://www.peiyu-luo.com/2015/09/30/icm04/)
 * Melody - [documentation](http://anyemelody.com/2015/10/01/icm-week-4/)
 * Katie Temrowski [documentation](http://www.katietworks.com/icm-clean-up-your-code-operation-color-overload/)
+* JAE WOO HA (work in progress) [documentation] (http://www.jaewooha.com/2015/10/01/playing-with-gravity-and-the-side-walls-icm-week-4/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Jamie Charry - [sketch](http://itp.jcharry.com/solarSystem) - [documentation](http://itp.jcharry.com/solar-music/)
