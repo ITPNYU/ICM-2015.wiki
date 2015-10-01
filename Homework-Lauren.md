@@ -94,7 +94,7 @@ function draw() {
 * Wipawe Sirikolkarn - [sketch](http://neon-sense.com/projects/ethereal/) - [documentation](http://www.neon-sense.com/2015/10/01/ethereal-documentation/)
 * Becca Ricks - [sketch](http://rebecca-ricks.com/blog/Assignment%203%20Redux/) - [documentation](http://rebecca-ricks.com/2015/10/01/junk-food-game-redux/)
 * Xingjian An -  [documentation](http://www.xingjianan.com/2015/10/01/icm-week4-reorganize-my-work/)
-
+* Jenn Tis - [documentation](http://www.jennifertis.com/2015/10/01/icm-week-4-functions/) - [sketch] (http://jennifertis.com/ICM_Week4/)
 
 # Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
