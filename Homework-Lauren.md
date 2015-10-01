@@ -6,6 +6,40 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post your sketch online.
 4. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
 
+
+## Week 5
+
+* **Reminder!  All ICM students meet at 11am in the lounge this Friday, Oct. 2nd!**
+* Videos are coming soon!  As an additional resource I would suggest Chapters 10 and 11 from Getting Started with p5.js.
+* Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+   1. Make one single object with just variables.
+   2. Put one or more functions in the object.
+   3. Try manually making two objects.
+   4. Duplicate the object using an array and make as many as you like!
+* In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
+
+#### Questions ([example questions](Example-Questions))
+* add your question here
+
+#### Add your homework here
+* Name - [link](http://) - [documentation](http://)
+
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
      - Reorganize "groups of variables" into objects.
@@ -28,7 +62,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Can you use system variables like windowWidth in calculations?
 
 #### Add your homework here
-* Name - [link](http://) - [documentation](http://)
 * Yiting Liu - [sketch](http://yitingliu.com/icm/week4_meteorShower/) - [documentation](http://www.yitingliu.com/icm/meteor-shower/)
 * Ella Dagan - [sketch](http://www.ella-dagan.com/drop_piece/) - [documentation](http://www.ella-dagan.com/objects-arrays-and-yoko-ono/)
 * Regina Vetka - [sketch](http://www.blog.reginavetka.com/projects/TWJ/) - [documentation](http://www.blog.reginavetka.com/2015/09/29/the-beginning-of-twj/)
