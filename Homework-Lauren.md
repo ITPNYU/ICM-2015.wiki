@@ -82,6 +82,7 @@ function draw() {
 * JAE WOO HA (work in progress) [documentation] (http://www.jaewooha.com/2015/10/01/playing-with-gravity-and-the-side-walls-icm-week-4/)
 * Isabel Donlon - [sketch](http://www.isabel-donlon.com/p5jsprojects/p4/)
 * Kylin Chen - [sketch](http://kylinsays.com/projects/BoomCircle/)
+* Fengyi Zhu - [sketch](http://fengyizhu.com/project/A/)
 
 
 **Section 4 (3:20pm to 5:50pm)**
