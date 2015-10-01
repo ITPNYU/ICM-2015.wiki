@@ -92,6 +92,8 @@ function draw() {
 * Ella Dagan - [sketch](http://www.ella-dagan.com/drop_piece/) - [documentation](http://www.ella-dagan.com/objects-arrays-and-yoko-ono/)
 * Anne Goodfriend - [sketch](http://annekgoodfriend.com/icm/algorithm%20ORGANIZED/) - [documentation](http://annekgoodfriend.com/reorganized-code/)
 * Wipawe Sirikolkarn - [sketch](http://neon-sense.com/projects/ethereal/) - [documentation coming soon]
+* Becca Ricks - [sketch](http://rebecca-ricks.com/blog/Assignment%203%20Redux/) - [documentation](http://rebecca-ricks.com/2015/10/01/junk-food-game-redux/)
+
 
 # Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
