@@ -62,19 +62,23 @@ function draw() {
 * Can you use system variables like windowWidth in calculations?
 
 #### Add your homework here
+
+**Section 2 (12:10pm to 2:40pm)**
 * Yiting Liu - [sketch](http://yitingliu.com/icm/week4_meteorShower/) - [documentation](http://www.yitingliu.com/icm/meteor-shower/)
-* Ella Dagan - [sketch](http://www.ella-dagan.com/drop_piece/) - [documentation](http://www.ella-dagan.com/objects-arrays-and-yoko-ono/)
 * Regina Vetka - [sketch](http://www.blog.reginavetka.com/projects/TWJ/) - [documentation](http://www.blog.reginavetka.com/2015/09/29/the-beginning-of-twj/)
 * Quest Kennelly - [sketch and documentation](http://www.questkennelly.com/index.php/icm-2/)
 * Nicole He - [sketch](http://nicole.pizza/itp/icm/week4-allergic-to-love-v2.3/) - [documentation](http://nicole.pizza/itp/2015/10/01/icm-week-4-allergic-to-love-v2-3/)
 * Jamal Combs - [documentation](https://jamalcombs.wordpress.com/2015/10/01/using-objects-and-the-draw-function-in-p5-js/)
-* Jared Friedman - [sketch](http://www.gemuse.org/WordGame2W9/) - work very much still in progress!
 * Yuli Cai - [sketch](http://caiyuli.com/projects/darkIsComing/) - [documentation](http://caiyuli.com/dark-is-coming-icm-w4/)
 * Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/Week4Homework/) - [documentation](http://www.peiyu-luo.com/2015/09/30/icm04/)
 * Melody - [documentation](http://anyemelody.com/2015/10/01/icm-week-4/)
-* Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/Game03/) - [documentation](http://www.itp.jasminesoltani.com/2015/10/01/always-lose-game-update/)
 * Katie Temrowski [documentation](http://www.katietworks.com/icm-clean-up-your-code-operation-color-overload/)
+
+**Section 4 (3:20pm to 5:50pm)**
 * Jamie Charry - [sketch](http://itp.jcharry.com/solarSystem) - [documentation](http://itp.jcharry.com/solar-music/)
+* Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/Game03/) - [documentation](http://www.itp.jasminesoltani.com/2015/10/01/always-lose-game-update/)
+* Jared Friedman - [sketch](http://www.gemuse.org/WordGame2W9/) - work very much still in progress!
+* Ella Dagan - [sketch](http://www.ella-dagan.com/drop_piece/) - [documentation](http://www.ella-dagan.com/objects-arrays-and-yoko-ono/)
 
 # Week 3
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
