@@ -24,6 +24,8 @@ To accomplish this, you can divide the project into two parts (screen and physic
   * [p5 example getting serial input from digital input](tba)
   * [Corresponding Arduino Code](tba)
 
+You will also need a version of the p5 IDE that supports serial.  There is a release available [here](tba).
+
 ### Some examples to inspire you
 
 #### Games
