@@ -47,4 +47,4 @@ To accomplish this, you can divide the project into two parts (screen and physic
 
 ## Show the project (1:00pm - 2:00pm)
 
-Set up your project in your [room assignment](tba).  For the first half hour, one of you will present your project and the other will float around other rooms and the lounge trying out other projects for 1-2 minutes each.  For the second half hour, you will switch.
+Set up your project in your [room assignment](http://shiffman.github.io/randomizer/groups/?id=ROhVxhNAmi&seed=4/).  For the first half hour, one of you will present your project and the other will float around other rooms and the lounge trying out other projects for 1-2 minutes each.  For the second half hour, you will switch.
