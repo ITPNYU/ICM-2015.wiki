@@ -15,7 +15,7 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
 #### SHOW ONE BUTTON
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=285), [sketch](http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_04/)
 
-'''
+```
 ARDUINO
 void setup() {
     Serial.begin(9600);
@@ -63,7 +63,7 @@ function draw() {
   background(255)
   ellipse(input,50,20,20);
 }
-'''
+```
 
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
