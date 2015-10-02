@@ -32,7 +32,7 @@ To accomplish this, you can divide the project into two parts (screen and physic
 * http://jams.gamejolt.io/1button/games
 * [Canabalt](http://adamatomic.com/canabalt/)
 * [Geometry Dash](http://www.plonga.com/skill/Reaction/Geometry-Dash-Online)
-* [Flappy Bird](https://www.youtube.com/watch?v=YHH2101OFfI)
+* [Flappy Bird](http://flappybird.io/)
 * [Crossy Road](http://crossyroad-online.com/crossy-road-online/)
 * [Pancake](https://www.youtube.com/watch?v=0x7-RiIQaKk)
 * [Fotonica](https://www.youtube.com/watch?v=A6MnvFGUMMI)
