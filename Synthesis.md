@@ -24,7 +24,7 @@ To accomplish this, you can divide the project into two parts (screen and physic
   * [p5 example getting serial input from digital input](tba)
   * [Corresponding Arduino Code](tba)
 
-**You will also need a version of the p5 IDE that supports serial.  There is [a release available here](http://saaaam.s3.amazonaws.com/p5-5.4-beta-2-mac.zip).  If you are on windows, please see an ITP teacher or resident to get you up and running.
+**You will also need a version of the p5 IDE that supports serial.  There is [a release available here](http://saaaam.s3.amazonaws.com/p5-5.4-beta-2-mac.zip).  If you are on windows, please see an ITP teacher or resident to get you up and running.**
 
 ### Some examples to inspire you
 
