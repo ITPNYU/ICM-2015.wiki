@@ -37,8 +37,10 @@ To accomplish this, you can divide the project into two parts (screen and physic
 * [Crossy Road](http://crossyroad-online.com/crossy-road-online/)
 * [Pancake](https://www.youtube.com/watch?v=0x7-RiIQaKk)
 * [Fotonica](https://www.youtube.com/watch?v=A6MnvFGUMMI)
+* [themashing](https://twitter.com/davelynch/status/647344140422893568)
 
 #### Experiences
+* [#Fortune](http://www.fortune.ly/presskit/index.html)
 * http://inception.davepedu.com/noflash.php
 * https://airhorner.com/
 * [Black Friday Simulator](http://ettubrutesbro.github.io/#blkfriday)
