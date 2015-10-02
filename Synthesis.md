@@ -45,6 +45,7 @@ To accomplish this, you can divide the project into two parts (screen and physic
 * [Black Friday Simulator](http://ettubrutesbro.github.io/#blkfriday)
 * Reddit April Fools Button - [verge](http://www.theverge.com/2015/6/9/8749897/reddit-april-fools-the-button-experiment-end), [business insider](http://www.businessinsider.com/reddit-april-fools-joke-the-button-2015-4)
 * [one click conversations](https://emshort.wordpress.com/2010/10/08/gdc-marleigh-norton-conversation-interfaces/)
+* http://www.nowdothis.com/
 
 ## Show the project (1:00pm - 2:00pm)
 
