@@ -31,6 +31,7 @@ To accomplish this, you can divide the project into two parts (screen and physic
 * http://itch.io/jam/flappyjam
 * http://jams.gamejolt.io/1button/games
 * [Canabalt](http://adamatomic.com/canabalt/)
+* [Spinball](http://gamejolt.com/games/spinball/32897)
 * [Geometry Dash](http://www.plonga.com/skill/Reaction/Geometry-Dash-Online)
 * [Flappy Bird](http://flappybird.io/)
 * [Crossy Road](http://crossyroad-online.com/crossy-road-online/)
