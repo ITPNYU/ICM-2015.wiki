@@ -17,12 +17,10 @@ You are randomly assigned a partner and should work together on this challenge:
 
 To accomplish this, you can divide the project into two parts (screen and physical) and split up the work or simply work on both aspects together however you like.  Make sure you take a break to eat some lunch. For this to work, you'll need the following additional examples:
 
-* Analog Sensor
-  * [p5 example getting serial input from analog sensor](tba)
-  * [Corresponding Arduino Code](tba)
-* Digital Button/Switch
-  * [p5 example getting serial input from digital input](tba)
-  * [Corresponding Arduino Code](tba)
+* [Analog Sensor p5 and Arduino code](https://github.com/ITPNYU/ICM-2015/raw/master/06_synthesis/analog_sensor.zip)
+* [Digital Switch p5 and Arduino code](https://github.com/ITPNYU/ICM-2015/raw/master/06_synthesis/digital_switch.zip)
+* [Empty Example](https://github.com/ITPNYU/ICM-2015/raw/master/06_synthesis/empty_example.zip)
+* [Download all examples](https://github.com/ITPNYU/ICM-2015/raw/master/06_synthesis/06_synthesis.zip)
 
 **You will also need a version of the p5 IDE that supports serial.  There is [a release available here](http://saaaam.s3.amazonaws.com/p5-5.4-beta-2-mac.zip).  If you are on windows, please see an ITP teacher or resident to get you up and running.**
 
