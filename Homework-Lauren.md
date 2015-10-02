@@ -40,7 +40,7 @@ function draw() {
 #### Add your homework here
 
 **Section 2 (12:10pm to 2:40pm)**
-* Name - [link](http://) - [documentation](http://)
+* Fengyi Franklin Zhu - [link](http://http://fengyizhu.com/project/ICM_A4_CODE/) 
 
 **Section 4 (3:20pm to 5:50pm)**
 * Name - [link](http://) - [documentation](http://)
