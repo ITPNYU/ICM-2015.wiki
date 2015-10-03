@@ -8,6 +8,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 5
 
+* In your blog post this week, please include some thoughts on the synthesis workshop, what you liked or didn't like about it, and any documentation of what you made.
 * [Videos 6.1-6.5](https://vimeo.com/channels/learningp5js/141211396) cover more about objects, arrays, and the constructor function.
 * Getting Started with p5.js chapters 10-11 also cover the same material (see e-mail re: PDF).
 * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
