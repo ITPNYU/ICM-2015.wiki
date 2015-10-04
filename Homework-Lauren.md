@@ -11,6 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * [Videos 6.1-6.5](https://vimeo.com/channels/learningp5js/141211396) cover more about objects, arrays, and the constructor function.
 * Getting Started with p5.js chapters 10-11 also cover the same material (see e-mail re: PDF).
+* More notes on Arrays and Objects [here](https://github.com/processing/p5.js/wiki/JavaScript-basics#arrays)
 * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
    1. Make one single object with just variables.
    2. Put one or more functions in the object.
