@@ -6,8 +6,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video.  Put the URL to your post below.
 4. Post your sketch online with FTP.  Put the URL to it below.
-5. (OPTIONAL FOR NOW) Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA). 
-## Week 6
+5. (OPTIONAL FOR NOW) Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA).
+
+## Week 6 
 
 EXAMPLE FROM CLASS
 ```
