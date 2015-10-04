@@ -10,7 +10,15 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Week 6
 
 * READ AND WATCH
-   - Videos to come!
+   - examples
+   - What is an array? video tutorial 6.1
+   - declaring, intializing
+   - numeric indices
+   - arrays and for loops: video tutorial 6.2
+   - length property
+   - An array of objects! video tutorial 6.3
+   - Constructor function! video tutorial 6.4
+   - Adding and deleting from an array, push() and splice() video tutorial. 6.5
    - Chapters 10 & 11 in Getting Started with P5.js
 
 * DO:
