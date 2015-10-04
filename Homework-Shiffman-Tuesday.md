@@ -50,7 +50,7 @@ function draw() {
 * Leon - 
 * Carrie - 
 * Nai-Chen - 
-* Yuchi -
+* Yuchi - [documentation] (http://www.yuchima.com/2015/10/04/spiderman-save-the-city-week5/)
 * Olivia -
 * Don - 
 * Skylar -
