@@ -9,6 +9,55 @@ A big part of learning at ITP is learning from each other. So share your work an
 5. (OPTIONAL FOR NOW) Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA). 
 ## Week 6
 
+EXAMPLE FROM CLASS
+```
+var circles = [];
+
+function setup() {
+  createCanvas(400, 400);
+  for (var i = 0; i < 10; i++){
+    circles[i] = new Circle( i * 25 ,  i * 50);
+  }
+  fill(255,0,0);
+}
+
+function draw() {
+  background(255);
+  for (var i = 0; i < 10; i++){
+    circles[i].move();
+    circles[i].check();
+    circles[i].show();
+  }
+}
+  
+function Circle(x, y){
+  this.xpos = x;
+  this.ypos = y;
+  this.xdir = 1;
+  this.ydir = 1;
+
+  
+  this.move = function(){
+    this.xpos = this.xpos + this.xdir;
+    this.ypos = this.ypos + this.ydir;
+  }
+  
+  this.check = function(){
+    if(this.xpos < 0 || this.xpos > width){
+      this.xdir = - this.xdir;
+    }
+    if(this.ypos < 0 || this.ypos > height){
+      this.ydir = - this.ydir;
+    }
+  }
+  
+  this.show = function(){
+    ellipse(this.xpos, this.ypos, 30,30);
+  }
+  
+}
+```
+
 * READ AND WATCH
    - [Download Examples](https://github.com/ITPNYU/ICM-2015/raw/master/05_objects_arrays/05_objects_arrays.zip)
    - [What is and array? Video 6.1](https://vimeo.com/141211396)
