@@ -36,6 +36,7 @@ function Circle(x, y){
   this.ypos = y;
   this.xdir = 1;
   this.ydir = 1;
+  //go crazy adding more properties for the object here, color? width? speed?
 
   
   this.move = function(){
