@@ -77,14 +77,17 @@ function Circle(x, y){
   - Post a question about this week's assignment or content below.
 
 * PAIRS
-   - Adi & Nikita
-   - Aaron & Nilomee
-   - Yao & Jasmine
-   - Angie & Madeline
-   - Sicong & Eric
-   - Lisa & Naoki
-   - Nicola & Serena
-   - Andrew & Kasia
+    - Yan - Jason
+    - Jess - Jesse H
+    - Gustavo - Renata
+    - Aaron - Eve
+    - Satbir - Ondina
+    - Osama - Corbin
+    - Jordan - JD
+    - Marcela - Ian
+
+#### Questions ([example questions](Example-Questions))
+* question
 
 
 ## Week 5 
