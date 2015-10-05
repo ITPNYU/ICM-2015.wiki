@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Andrew & Kasia
 
 #### Questions ([example questions](Example-Questions))
-- Post your question here
+- When using arrays and constructors, what is the best way to join two objects together to display them both in draw at the same time (rather than simply drawing an ellipse, for example)? (Kasia)
 
 #### Add your homework here
 * Jasmine -- documentation, [sketch](http://jasmineclee.net/projects/icm/assignment5/)
