@@ -29,6 +29,10 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Nicola & Serena
    - Andrew & Kasia
 
+#### Add your homework here
+* Jasmine -- documentation, [sketch](http://jasmineclee.net/projects/icm/assignment5/)
+
+
 ## Week 4
 * READ AND WATCH:
    - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the Learning p5.js series.
