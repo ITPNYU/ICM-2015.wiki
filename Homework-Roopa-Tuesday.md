@@ -29,6 +29,9 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Nicola & Serena
    - Andrew & Kasia
 
+#### Questions ([example questions](Example-Questions))
+- Post your question here
+
 #### Add your homework here
 * Jasmine -- documentation, [sketch](http://jasmineclee.net/projects/icm/assignment5/)
 * Serena Xue -- [documentation](http://www.bucketlistxdesign.com/2015/10/05/boom-%E2%99%AB%E2%99%AA%E2%99%A9%E2%99%AC%F0%9F%8E%86%F0%9F%8E%86%F0%9F%8E%86/), [sketch](http://bucketlistxdesign.com/)
