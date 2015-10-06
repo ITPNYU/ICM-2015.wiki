@@ -46,6 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Eric -- [Documentation](https://ericfrenchmonge.wordpress.com/2015/10/06/big-bang-or-something-like-it/), [sketch](http://computational.byethost18.com/homework5/)
 * Adi -- [Documentation] (http://www.adiwiedersheim.com/2015/10/06/arrays-and-raindrops/), [sketch] (http://www.adiwiedersheim.com/2015/10/06/arrays-and-raindrops/)
 * Nicola -- [Documentation] (http://www.nicolacarpeggiani.com/?p=208), [sketch] (http://www.nicolacarpeggiani.com/project/ICM/week5/doublesine2/)
+* Nikita -- [Documentation] (http://www.nikitahuggins.com/2015/10/06/stars/), [sketch] (http://nikitahuggins.com/Projects/ICM/hw5_nikita/)
 
 
 ## Week 4
