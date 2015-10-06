@@ -53,6 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Anqi -- [documentation](http://angelinazhao.com/computational_media/game.html), [sketch](http://angelinazhao.com/computational_media/airCraft/)
 * Sicong -- [documentation](http://wp.me/p6OCkX-3), [sketch](http://wp.me/p6OCkX-3)
 * Aaron -- [documentation](http://www.aaronparsekian.com/?p=160), [sketch](http://www.aaronparsekian.com/projects/ICMassignment5a)
+* Madeline -- [documentation](http://www.madelinewelsh.com/2015/10/06/icm-week-5-an-array-of-images-an-array-of-issues/), [sketch] (http://www.madelinewelsh.com/projects/homework_5.2/)
 
 ## Week 4
 * READ AND WATCH:
