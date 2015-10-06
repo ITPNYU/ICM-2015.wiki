@@ -47,7 +47,7 @@ function draw() {
 * Viniyata - [sketch] (http://itp.viniyatapany.com/icm/week5/), [documentation] (http://itp.viniyatapany.com/fall2015/intro-to-computational-media/objects-arrays/)
 * Ying He - 
 * Hao - [sketch] (http://www.haodoyouturnthison.com/ICM/icm1002workshopppp/), [documentation] (http://www.haodoyouturnthison.com/2015/10/icm_hw5-meow-beat/)
-* Yun - [sketch] (http://www.yunllii.com/ICM/week5/)
+* Yun - [sketch] (http://www.yunllii.com/ICM/week5/) [documentation-synthesis](https://vimeo.com/141551246)
 * Leon - ['sperm game' from synthesis] (http://itp.leoneckert.com/icm/week5/)
 * Carrie - [sketch] (http://www.carrie-yuezhang.com/monet2/),[documentation](http://www.carrie-yuezhang.com/2015/10/06/water-lilies/)
 * Nai-Chen -  [documentation and code] （http://www.ync616.com/2015/10/06/icmweek5workshop/）
@@ -84,7 +84,7 @@ function draw() {
 * Viniyata - [sketchfail](http://itp.viniyatapany.com/icm/week4/); [documentation](http://itp.viniyatapany.com/fall2015/intro-to-computational-media/week-4/)
 * Ying He - [sketch](http://www.heying.info/Function_Alexander/) , [blog](http://www.heying.info/function_icm-week-4/)
 * Hao - [sketch](http://www.haodoyouturnthison.com/ICM/astroclass/), [blog](http://www.haodoyouturnthison.com/2015/09/icm_hw4-astro-class/)
-* Yun - [sketch](http://www.yunllii.com/ICM/week4/)
+* Yun - [sketch](http://www.yunllii.com/ICM/week4/) 
 * Leon - [yet more sliders](http://itp.leoneckert.com/icm/week4/)
 * Carrie - 
 * Nai-Chen - 
