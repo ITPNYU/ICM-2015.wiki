@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - How to prevent objects in older/former frames from drawing constantly? (Serena)
 - What license do you recommend posting under on Github? (Lisa) 
 - Why does the random size function when in an array different when you do it in an If statement? In an array it randomized the sizes of each sphere, but it wasn't drawing the sizes constantly, but that did happen when I put it under an If statement. (Eric)
+- How do you use sine and cos in code to create images? (Adi)
 
 #### Add your homework here
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/130572433033/paddle-assignment-5), [sketch](http://jasmineclee.net/projects/icm/assignment5/)
@@ -43,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lisa -- [Documentation](http://lmj.io/trumpong-again/), [sketch](http://lmj.io/projects/icm/trumpong-again/)
 * Andrew -- [Documentation](http://telichan.com/icm-homework-week-5/), [sketch](http://telichan.com/icm-homework-week-5/)
 * Eric -- [Documentation](https://ericfrenchmonge.wordpress.com/2015/10/06/big-bang-or-something-like-it/), [sketch](http://computational.byethost18.com/homework5/)
-
+* Adi -- [Documentation] (http://www.adiwiedersheim.com/2015/10/06/arrays-and-raindrops/), [sketch] (http://www.adiwiedersheim.com/2015/10/06/arrays-and-raindrops/)
 ## Week 4
 * READ AND WATCH:
    - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the Learning p5.js series.
