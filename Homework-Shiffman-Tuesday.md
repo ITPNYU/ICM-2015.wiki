@@ -43,7 +43,7 @@ function draw() {
 * Chino -
 * Jen -
 * Gal -
-* Viniyata -
+* Viniyata - [sketch] (http://itp.viniyatapany.com/icm/week5/), [documentation] (http://itp.viniyatapany.com/fall2015/intro-to-computational-media/objects-arrays/)
 * Ying He - 
 * Hao - 
 * Yun - 
