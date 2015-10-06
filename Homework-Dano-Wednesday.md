@@ -91,6 +91,11 @@ function Circle(x, y){
 #### Questions ([example questions](Example-Questions))
 * question
 
+#### SHOW OBJECTS
+* Person- [documentation](http:..), [sketch](http://...)
+
+
+
 
 ## Week 5 
 
