@@ -47,7 +47,7 @@ function draw() {
 * Viniyata - [sketch] (http://itp.viniyatapany.com/icm/week5/), [documentation] (http://itp.viniyatapany.com/fall2015/intro-to-computational-media/objects-arrays/)
 * Ying He - 
 * Hao - [sketch] (http://www.haodoyouturnthison.com/ICM/icm1002workshopppp/), [documentation] (http://www.haodoyouturnthison.com/2015/10/icm_hw5-meow-beat/)
-* Yun - [sketch] (http://www.yunllii.com/ICM/week5/) , [documentation-synthesis](http://www.yunllii.com/wp-admin/post.php?post=128&action=edit)
+* Yun - [sketch] (http://www.yunllii.com/ICM/week5/) , [documentation-synthesis](http://www.yunllii.com/2015/10/06/icm-pcomp-synthesis-are-you-ready-to-seek-treasure/)
 * Leon - ['sperm game' from synthesis] (http://itp.leoneckert.com/icm/week5/)
 * Carrie - [sketch] (http://www.carrie-yuezhang.com/monet2/),[documentation](http://www.carrie-yuezhang.com/2015/10/06/water-lilies/)
 * Nai-Chen - [documentation and code] (http://www.ync616.com/2015/10/06/icmweek5workshop/)
