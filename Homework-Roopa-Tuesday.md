@@ -7,6 +7,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' shared Dropbox folder. 
 
+## Week 7
+
+* READ AND WATCH
+  - Videos to come!
+  - Chapter 13 in Getting Started with P5.js
+
+* DO
+  - Create a webpage that extends beyond the canvas, using p5.dom.js. You are welcome to incorporate other javascript libraries as well if you're feeling ambitious. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.
+
+#### Questions ([example questions](Example-Questions))
+* Post your question here
+
+#### Add Homework Here
+* Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
+
 ## Week 5
 
 * READ AND WATCH
