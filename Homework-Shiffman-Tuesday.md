@@ -35,12 +35,12 @@ function draw() {
 ```
 
 #### Questions ([example questions](Example-Questions))
-* add your question here
+* Chino - What's a good way to create variable object properties that are dependent on other properties of the same object?
 
 #### Add your homework here
 * Chelsea -
 * Angela -
-* Chino -
+* Chino - [sketch] (http://itp.chino.kim/icm/boil/), [blog] (http://itp.chino.kim/2015/10/05/boil/)
 * Jen -
 * Gal -
 * Viniyata - [sketch] (http://itp.viniyatapany.com/icm/week5/), [documentation] (http://itp.viniyatapany.com/fall2015/intro-to-computational-media/objects-arrays/)
