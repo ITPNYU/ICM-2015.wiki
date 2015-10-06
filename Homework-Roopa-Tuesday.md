@@ -52,7 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Naoki -- [Documentation] (http://www.naokiishizuka.com/?p=138), [sketch] (http://naokiishizuka.com/projects/icm/fifth_assignment/)
 * Anqi -- [documentation](http://angelinazhao.com/computational_media/game.html), [sketch](http://angelinazhao.com/computational_media/airCraft/)
 * Sicong -- [documentation](http://wp.me/p6OCkX-3), [sketch](http://wp.me/p6OCkX-3)
-
+* Aaron -- [documentation](http://www.aaronparsekian.com/?p=160), [sketch](http://www.aaronparsekian.com/projects/ICMassignment5a)
 
 ## Week 4
 * READ AND WATCH:
