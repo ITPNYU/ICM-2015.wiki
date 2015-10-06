@@ -40,6 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kasia -- [documentation](https://kasiacodes.wordpress.com/2015/10/05/itp-assignment-5/), [sketch](http://kasia.dreamhosters.com/homework/homework_5/raindrops/)
 * Nilomee -- [Documentation](http://www.nilomeejesrani.com/itp/the-constructor-function-particle-system/),[Sketch](http://www.nilomeejesrani.com/itp/Projects/triangles/)
 * Lisa -- [Documentation](http://lmj.io/trumpong-again/), [sketch](http://lmj.io/projects/icm/trumpong-again/)
+* Andrew -- [Documentation](http://telichan.com/icm-homework-week-5/), [sketch](http://telichan.com/icm-homework-week-5/)
 
 ## Week 4
 * READ AND WATCH:
