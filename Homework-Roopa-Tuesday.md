@@ -45,6 +45,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andrew -- [Documentation](http://telichan.com/icm-homework-week-5/), [sketch](http://telichan.com/icm-homework-week-5/)
 * Eric -- [Documentation](https://ericfrenchmonge.wordpress.com/2015/10/06/big-bang-or-something-like-it/), [sketch](http://computational.byethost18.com/homework5/)
 * Adi -- [Documentation] (http://www.adiwiedersheim.com/2015/10/06/arrays-and-raindrops/), [sketch] (http://www.adiwiedersheim.com/2015/10/06/arrays-and-raindrops/)
+
+
 ## Week 4
 * READ AND WATCH:
    - [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the Learning p5.js series.
