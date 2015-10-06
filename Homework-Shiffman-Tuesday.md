@@ -39,7 +39,7 @@ function draw() {
 * Angela - How can you add a mousePressed function to an array like that in video 6.2? ALSO - I keep getting syntax errors in p5js when following along in the lab. For example (and this is not the first time), I am unable to perform the tasks in 6.5 mousePressed because of a syntax error with Bubbles.push.  In past examples in the 6 videos, I had trouble having "move" recognized as being defined. What could be contributing to these issues - if everything has been copied exactly?
 
 #### Add your homework here
-* Chelsea - [sketch1] (http://www.chelseapfohl.com/blocks), [sketch2] (http://www.chelseapfohl.com/blocks_1)  
+* Chelsea - [sketch1] (http://www.chelseapfohl.nyc/blocks), [sketch2] (http://www.chelseapfohl.nyc/blocks_1)  
 * Angela - [blog] (http://www.angelaitp.com/2015/10/05/objects-arrays-loops-oh-my/), [sketch] (http://angelaitp.com/PROJECTS/6.3%20Arrays%20of%20Objects%20Gildas/), [blog-synthesis] (http://www.angelaitp.com/2015/10/06/synthesized/)
 * Chino - [sketch] (http://itp.chino.kim/icm/boil/), [blog] (http://itp.chino.kim/2015/10/05/boil/), [synthesis blog] (http://itp.chino.kim/2015/10/05/synthesis/)
 * Jen -
