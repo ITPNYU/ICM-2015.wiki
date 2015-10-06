@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - What license do you recommend posting under on Github? (Lisa) 
 - Why does the random size function when in an array different when you do it in an If statement? In an array it randomized the sizes of each sphere, but it wasn't drawing the sizes constantly, but that did happen when I put it under an If statement. (Eric)
 - How do you use sine and cos in code to create images? (Adi)
+- With my sketch, I noticed that when I tried to draw the stars behind the sun, they did not appear. Can you help me troubleshoot that? (Nikita)
 
 #### Add your homework here
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/130572433033/paddle-assignment-5), [sketch](http://jasmineclee.net/projects/icm/assignment5/)
