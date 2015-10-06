@@ -38,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - With my sketch, I noticed that when I tried to draw the stars behind the sun, they did not appear. Can you help me troubleshoot that? (Nikita)
 - How do you use images with arrays? and with loaded images that have pre-defined limits, what do you put for the neccessary arguments? (Madeline)
 - How do you loop arrays? (Aaron)
+- How do I remove something from an array without it messing up the for loop? (How do we make 2D arrays with for loops? -- I forgot to write these earlier so I'll add them for next week if we don't get to them!) (Jasmine)
 
 #### Add your homework here
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/130572433033/paddle-assignment-5), [sketch](http://jasmineclee.net/projects/icm/assignment5/)
