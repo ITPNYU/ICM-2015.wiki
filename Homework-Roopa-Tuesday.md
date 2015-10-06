@@ -50,6 +50,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nikita -- [Documentation] (http://www.nikitahuggins.com/2015/10/06/stars/), [sketch] (http://nikitahuggins.com/Projects/ICM/hw5_nikita/)
 * Naoki -- [Documentation] (http://www.naokiishizuka.com/?p=138), [sketch] (http://naokiishizuka.com/projects/icm/fifth_assignment/)
 * Anqi -- [documentation](http://angelinazhao.com/computational_media/game.html), [sketch](http://angelinazhao.com/computational_media/airCraft/)
+* Sicong -- [documentation](http://wp.me/p6OCkX-3), [sketch](http://wp.me/p6OCkX-3)
+
 
 ## Week 4
 * READ AND WATCH:
