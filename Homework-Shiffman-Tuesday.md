@@ -36,10 +36,11 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
 * Chino - What's a good way to create variable object properties that are dependent on other properties of the same object?
+* Angela - How can you add a mousePressed function to an array like that in video 6.2?
 
 #### Add your homework here
 * Chelsea -
-* Angela -
+* Angela - [blog] (http://www.angelaitp.com/2015/10/05/objects-arrays-loops-oh-my/)[sketch] (http://angelaitp.com/PROJECTS/6.3%20Arrays%20of%20Objects%20Gildas/) 
 * Chino - [sketch] (http://itp.chino.kim/icm/boil/), [blog] (http://itp.chino.kim/2015/10/05/boil/)
 * Jen -
 * Gal -
