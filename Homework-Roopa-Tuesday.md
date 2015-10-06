@@ -71,6 +71,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sicong -- [documentation](http://wp.me/p6OCkX-3), [sketch](http://wp.me/p6OCkX-3)
 * Aaron -- [documentation](http://www.aaronparsekian.com/?p=160), [sketch](http://www.aaronparsekian.com/projects/ICMassignment5a)
 * Madeline -- [documentation](http://www.madelinewelsh.com/2015/10/06/icm-week-5-an-array-of-images-an-array-of-issues/), [sketch] (http://www.madelinewelsh.com/projects/homework_5.2/)
+* Yao -- [documentation] (), [sketch] (http://wangxinyao-design.com/icm/assignment5/)
+
 
 ## Week 4
 * READ AND WATCH:
@@ -114,7 +116,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Naoki Ishizuka -- [documentation] (http://www.naokiishizuka.com/?p=129), [sketch] (http://www.naokiishizuka.com/projects/icm/fourth_assign/)
 * Adi Wiedersheim -- [documentation] (http://www.adiwiedersheim.com/2015/09/29/mouse-x-mouse-y-game/), [sketch] (http://www.adiwiedersheim.com/2015/09/29/mouse-x-mouse-y-game/)
 * Sicong Chen -- [documentation] (http://www.sicongchen.com/2015/09/23/week-4-function/), [sketch] ()
-* Yao -- [documentation] (), [sketch] (http://wangxinyao-design.com/icm/assignment5/)
 
 ## Week 3
 * READ AND WATCH:
