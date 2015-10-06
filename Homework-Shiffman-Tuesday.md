@@ -41,7 +41,7 @@ function draw() {
 #### Add your homework here
 * Chelsea -
 * Angela - [blog] (http://www.angelaitp.com/2015/10/05/objects-arrays-loops-oh-my/), [sketch] (http://angelaitp.com/PROJECTS/6.3%20Arrays%20of%20Objects%20Gildas/), [blog-synthesis] (http://www.angelaitp.com/2015/10/06/synthesized/)
-* Chino - [sketch] (http://itp.chino.kim/icm/boil/), [blog] (http://itp.chino.kim/2015/10/05/boil/)
+* Chino - [sketch] (http://itp.chino.kim/icm/boil/), [blog] (http://itp.chino.kim/2015/10/05/boil/), [synthesis blog] (http://itp.chino.kim/2015/10/05/synthesis/)
 * Jen -
 * Gal - [sketch](http://gal-nissim.com/ICM/Kaki), [blog](http://www.gal-nissim.com/2015/10/06/kaki/)
 * Viniyata - [sketch] (http://itp.viniyatapany.com/icm/week5/), [documentation] (http://itp.viniyatapany.com/fall2015/intro-to-computational-media/objects-arrays/)
