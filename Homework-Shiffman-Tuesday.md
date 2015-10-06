@@ -48,7 +48,7 @@ function draw() {
 * Hao - 
 * Yun - 
 * Leon - 
-* Carrie - [sketch] (http://www.carrie-yuezhang.com/monet2/)
+* Carrie - [sketch] (http://www.carrie-yuezhang.com/monet2/)，[documentation]（http://www.carrie-yuezhang.com/2015/10/06/water-lilies/）
 * Nai-Chen - 
 * Yuchi - [documentation] (http://www.yuchima.com/2015/10/04/spiderman-save-the-city-week5/)
 * Olivia -
