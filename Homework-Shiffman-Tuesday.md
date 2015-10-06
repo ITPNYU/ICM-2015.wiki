@@ -50,7 +50,7 @@ function draw() {
 * Yun - [sketch] (http://www.yunllii.com/ICM/week5/)
 * Leon - ['sperm game' from synthesis] (http://itp.leoneckert.com/icm/week5/)
 * Carrie - [sketch] (http://www.carrie-yuezhang.com/monet2/),[documentation](http://www.carrie-yuezhang.com/2015/10/06/water-lilies/)
-* Nai-Chen - 
+* Nai-Chen -  [documentation and code] （http://www.ync616.com/2015/10/06/icmweek5workshop/）
 * Yuchi - [documentation] (http://www.yuchima.com/2015/10/04/spiderman-save-the-city-week5/)
 * Olivia -[documentation and code] (http://www.cuevainteractive.com/?p=242)
 * Don - 
