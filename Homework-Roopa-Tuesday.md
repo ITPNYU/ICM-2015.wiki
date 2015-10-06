@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nicola -- [Documentation] (http://www.nicolacarpeggiani.com/?p=208), [sketch] (http://www.nicolacarpeggiani.com/project/ICM/week5/doublesine2/)
 * Nikita -- [Documentation] (http://www.nikitahuggins.com/2015/10/06/stars/), [sketch] (http://nikitahuggins.com/Projects/ICM/hw5_nikita/)
 * Naoki -- [Documentation] (http://www.naokiishizuka.com/?p=138), [sketch] (http://naokiishizuka.com/projects/icm/fifth_assignment/)
-*Anqi -- [documentation](http://angelinazhao.com/computational_media/game.html), [sketch](http://angelinazhao.com/computational_media/airCraft/)
+* Anqi -- [documentation](http://angelinazhao.com/computational_media/game.html), [sketch](http://angelinazhao.com/computational_media/airCraft/)
 
 ## Week 4
 * READ AND WATCH:
