@@ -31,10 +31,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 - When using arrays and constructors, what is the best way to join two objects together to display them both in draw at the same time (rather than simply drawing an ellipse, for example)? (Kasia)
+- How to prevent objects in older/former frames from drawing constantly? (Serena)
 
 #### Add your homework here
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/130572433033/paddle-assignment-5), [sketch](http://jasmineclee.net/projects/icm/assignment5/)
-* Serena Xue -- [documentation](http://www.bucketlistxdesign.com/2015/10/05/boom-%E2%99%AB%E2%99%AA%E2%99%A9%E2%99%AC%F0%9F%8E%86%F0%9F%8E%86%F0%9F%8E%86/), [sketch](http://bucketlistxdesign.com/)
+* Serena Xue -- [documentation](http://www.bucketlistxdesign.com/2015/10/05/boom-%E2%99%AB%E2%99%AA%E2%99%A9%E2%99%AC%F0%9F%8E%86%F0%9F%8E%86%F0%9F%8E%86/), [sketch](http://bucketlistxdesign.com/hw5_YuanXue/)
 * Kasia -- [documentation](https://kasiacodes.wordpress.com/2015/10/05/itp-assignment-5/), [sketch](http://kasia.dreamhosters.com/homework/homework_5/raindrops/)
 
 
