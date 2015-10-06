@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - When using arrays and constructors, what is the best way to join two objects together to display them both in draw at the same time (rather than simply drawing an ellipse, for example)? (Kasia)
 - How to prevent objects in older/former frames from drawing constantly? (Serena)
 - What license do you recommend posting under on Github? (Lisa) 
+- Why does the random size function when in an array different when you do it in an If statement? In an array it randomized the sizes of each sphere, but it wasn't drawing the sizes constantly, but that did happen when I put it under an If statement. (Eric)
 
 #### Add your homework here
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/130572433033/paddle-assignment-5), [sketch](http://jasmineclee.net/projects/icm/assignment5/)
@@ -41,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nilomee -- [Documentation](http://www.nilomeejesrani.com/itp/the-constructor-function-particle-system/),[Sketch](http://www.nilomeejesrani.com/itp/Projects/triangles/)
 * Lisa -- [Documentation](http://lmj.io/trumpong-again/), [sketch](http://lmj.io/projects/icm/trumpong-again/)
 * Andrew -- [Documentation](http://telichan.com/icm-homework-week-5/), [sketch](http://telichan.com/icm-homework-week-5/)
+* Eric -- [Documentation](https://ericfrenchmonge.wordpress.com/2015/10/06/big-bang-or-something-like-it/), [sketch](http://computational.byethost18.com/homework5/)
 
 ## Week 4
 * READ AND WATCH:
