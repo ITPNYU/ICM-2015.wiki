@@ -37,6 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - How do you use sine and cos in code to create images? (Adi)
 - With my sketch, I noticed that when I tried to draw the stars behind the sun, they did not appear. Can you help me troubleshoot that? (Nikita)
 - How do you use images with arrays? and with loaded images that have pre-defined limits, what do you put for the neccessary arguments? (Madeline)
+- How do you loop arrays? (Aaron)
 
 #### Add your homework here
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/130572433033/paddle-assignment-5), [sketch](http://jasmineclee.net/projects/icm/assignment5/)
