@@ -47,7 +47,7 @@ function draw() {
 * Viniyata - [sketch] (http://itp.viniyatapany.com/icm/week5/), [documentation] (http://itp.viniyatapany.com/fall2015/intro-to-computational-media/objects-arrays/)
 * Ying He - 
 * Hao - [sketch] (http://www.haodoyouturnthison.com/ICM/icm1002workshopppp/), [documentation] (http://www.haodoyouturnthison.com/2015/10/icm_hw5-meow-beat/)
-* Yun - 
+* Yun - [sketch] (http://www.yunllii.com/ICM/week5/)
 * Leon - 
 * Carrie - [sketch] (http://www.carrie-yuezhang.com/monet2/),[documentation](http://www.carrie-yuezhang.com/2015/10/06/water-lilies/)
 * Nai-Chen - 
