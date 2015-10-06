@@ -82,7 +82,7 @@ function Circle(x, y){
     - Yan - Jason
     - Jess - Jesse H
     - Gustavo - Renata
-    - Aaron - Eve
+    - Aaron - Eve: http://itpblog.evejweinberg.com/2015/10/06/collaboration-icm-week5/
     - Satbir - Ondina
     - Osama - Corbin
     - Jordan - JD
@@ -98,6 +98,7 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
 
 #### SHOW ONE BUTTON
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=355), [sketch](http://www.aaronmontoyamoraga.com/?p=355)
+* Eve- [documentation] http://itpblog.evejweinberg.com/2015/10/02/tree-spin-digital-and-real/
 
 ```
 ARDUINO
