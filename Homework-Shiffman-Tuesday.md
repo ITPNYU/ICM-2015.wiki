@@ -48,7 +48,7 @@ function draw() {
 * Ying He - 
 * Hao - [sketch] (http://www.haodoyouturnthison.com/ICM/icm1002workshopppp/), [documentation] (http://www.haodoyouturnthison.com/2015/10/icm_hw5-meow-beat/)
 * Yun - [sketch] (http://www.yunllii.com/ICM/week5/)
-* Leon - 
+* Leon - ['sperm game' from synthesis] (http://itp.leoneckert.com/icm/week5/)
 * Carrie - [sketch] (http://www.carrie-yuezhang.com/monet2/),[documentation](http://www.carrie-yuezhang.com/2015/10/06/water-lilies/)
 * Nai-Chen - 
 * Yuchi - [documentation] (http://www.yuchima.com/2015/10/04/spiderman-save-the-city-week5/)
