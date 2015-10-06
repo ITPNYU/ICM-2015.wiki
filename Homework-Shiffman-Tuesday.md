@@ -36,7 +36,7 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
 * Chino - What's a good way to create variable object properties that are dependent on other properties of the same object?
-* Angela - How can you add a mousePressed function to an array like that in video 6.2?
+* Angela - How can you add a mousePressed function to an array like that in video 6.2? ALSO - I keep getting syntax errors in p5js when following along in the lab. For example (and this is not the first time), I am unable to perform the tasks in 6.5 mousePressed because of a syntax error with Bubbles.push.  In past examples in the 6 videos, I had trouble having "move" recognized as being defined. What could be contributing to these issues - if everything has been copied exactly?
 
 #### Add your homework here
 * Chelsea -
