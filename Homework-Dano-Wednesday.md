@@ -91,7 +91,7 @@ function Circle(x, y){
 #### Questions ([example questions](Example-Questions))
 * question
 * How does serial communication work b/w p5 and Arduino? How do I get readings from multiple sensors from Arduino into p5? - Jordan
-* Does it matter which functions I call first? Does it make a difference?
+* Does it matter which functions I call first? Does it make any difference? Ondina
 
 #### SHOW OBJECTS
 * Person- [documentation](http:..), [sketch](http://...)
