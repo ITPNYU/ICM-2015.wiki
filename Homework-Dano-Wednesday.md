@@ -110,8 +110,8 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=355), [sketch](http://www.aaronmontoyamoraga.com/?p=355)
 * Eve- [documentation] (http://itpblog.evejweinberg.com/2015/10/02/tree-spin-digital-and-real/)
 *Jordan [documentation](http://jordanfrand.com/2015/10/03/synthesis-project/)
+* Ondina [documentation](http://ondinafrate.com/category/icm/) [game](http://ondinafrate.com/icm/Synthesis/)
 
-```
 ARDUINO
 void setup() {
     Serial.begin(9600);
