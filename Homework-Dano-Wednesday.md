@@ -93,6 +93,7 @@ function Circle(x, y){
 
 #### SHOW OBJECTS
 * Person- [documentation](http:..), [sketch](http://...)
+* Jason - [documentation] (http://www.jasonbeck.info/2015/10/06/drawing-lines-and-balls-with-arrays/), [sketch] (http://www.jasonbeck.info/ICM_Projects/ConnectDotsV8/)
 
 
 
