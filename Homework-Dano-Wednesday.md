@@ -83,7 +83,7 @@ function Circle(x, y){
     - Jess - Jesse H
     - Gustavo - Renata
     - Aaron - Eve: http://itpblog.evejweinberg.com/2015/10/06/collaboration-icm-week5/
-    - Satbir - Ondina [documentation](http://ondinafrate.com/category/icm/) [Ondina sketch 1](http://ondinafrate.com/icm/Ellipse_Homework_ICM_5/) [Ondina sketch 2] (http://ondinafrate.com/icm/CurveVertex_Homework_ICM_5/)
+    - Satbir - Ondina 
     - Osama - Corbin
     - Jordan - JD
     - Marcela - Ian
@@ -91,11 +91,13 @@ function Circle(x, y){
 #### Questions ([example questions](Example-Questions))
 * question
 * How does serial communication work b/w p5 and Arduino? How do I get readings from multiple sensors from Arduino into p5? - Jordan
+* Does it matter which functions I call first? Does it make a difference?
 
 #### SHOW OBJECTS
 * Person- [documentation](http:..), [sketch](http://...)
 * Jason - [documentation] (http://www.jasonbeck.info/2015/10/06/drawing-lines-and-balls-with-arrays/), [sketch] (http://www.jasonbeck.info/ICM_Projects/ConnectDotsV8/)
 * Jordan - [documentation] (http://jordanfrand.com/2015/10/06/dont-quit-playing-with-your-hair/), [sketch] (http://jordanfrand.com/play%20with%20your%20hair/)
+* Ondina - [documentation](http://ondinafrate.com/category/icm/) [sketch 1](http://ondinafrate.com/icm/Ellipse_Homework_ICM_5/) [sketch 2] (http://ondinafrate.com/icm/CurveVertex_Homework_ICM_5/)
 
 
 
