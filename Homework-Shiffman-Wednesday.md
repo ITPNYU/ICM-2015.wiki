@@ -44,6 +44,8 @@ function draw() {
 * Michelle: [blog post] (http://www.techaboom.com/arrays-in-p5/), [sketch] (http://techaboom.com/feedtheshark2/)
 * Mathura: [sketch](http://mathuramg.com/ICMWork/Class5/Objects/index.html)
 * Melanie: [sketch](http://artdelicorp.com/Homework/self-search-particlelist/), [blog post](http://www.artdelicorp.com/2015/10/07/self-search/)
+* Cristina: [sketch] (http://ccannella.com/ICMweek5-paint/paintsketch/), [blog post] (http://www.ccannella.com/2015/10/07/week-5-icm-objects-contd/)
+
 
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
