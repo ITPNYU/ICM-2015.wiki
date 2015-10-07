@@ -112,18 +112,40 @@ function gotData(){
     //print(input2 + "Got data" + input);
   }
 }
-* Does it matter which functions I call first? Does it make any difference? Ondina
-* is there anyway to manipulate color (lets say background color) when it is called in the setup function with a function that is called in the draw function? Almost like a transparent effect or something...
 
+````
+
+* Does it matter which functions I call first? Does it make any difference? Ondina
+    - sometimes yes sometimes no
+* is there anyway to manipulate color (lets say background color) when it is called in the setup function with a function that is called in the draw function? Almost like a transparent effect or something...
+    - would have to see the application
 * My majority problem of this week is how to make my objects communicating with each other. So my first question is what is the basic logic of making two objects know what is the action of each other in order to react to that action. -Yan +Jess
 
-* Can I use a function which is already defined by p5 such as mousePressed() inside of an object function? -Yan  
+```
+you have to check every object against every other
+for each object
+   for each object
+```
 
+* Can I use a function which is already defined by p5 such as mousePressed() inside of an object function? -Yan 
+
+```
+void mousePressed(){
+    for each object
+      am I clicking in you
+} 
+
+```
 * How can we use more than one digital or analog input as part of our programs? Jesse D +Yan +Jess
+    - see above
 
 * Is there a special way to reset object arrays? I was trying to make a restart button in my peep game but seemed to run into trouble after the restart. 
 
+    - array = [] ?
+
 * When I added an acceleration to the balls they eventually disappeared. Are they moving faster than the frame rate? Jess
+
+    - don't know maybe jumping over your borders
 
 
 #### SHOW OBJECTS
