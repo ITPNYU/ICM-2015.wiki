@@ -92,6 +92,7 @@ function Circle(x, y){
 * question
 * How does serial communication work b/w p5 and Arduino? How do I get readings from multiple sensors from Arduino into p5? - Jordan
 * Does it matter which functions I call first? Does it make any difference? Ondina
+* is there anyway to manipulate color (lets say background color) when it is called in the setup function with a function that is called in the draw function? Almost like a transparent effect or something...
 
 #### SHOW OBJECTS
 * Person- [documentation](http:..), [sketch](http://...)
@@ -100,6 +101,7 @@ function Circle(x, y){
 * Ondina - [documentation](http://ondinafrate.com/category/icm/) [sketch 1](http://ondinafrate.com/icm/Ellipse_Homework_ICM_5/) [sketch 2] (http://ondinafrate.com/icm/CurveVertex_Homework_ICM_5/)
 * Yan -[documentation](http://www.yanzpro.com/?p=359) [sketch] (http://yanzpro.com/fishes_2/)
 * Satbir - [sketch](http://www.ssmultani.com/ICM/hw_wk_5/) [documentation on it's way]
+* Corbin [sketch] (http://stevejr.net/corbinordel/wigglejiggle/index.html)
 
 
 
