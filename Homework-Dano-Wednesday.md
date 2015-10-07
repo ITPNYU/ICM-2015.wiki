@@ -83,7 +83,7 @@ function Circle(x, y){
     - Jess - Jesse H
     - Gustavo - Renata
     - Aaron - Eve: http://itpblog.evejweinberg.com/2015/10/06/collaboration-icm-week5/
-    - Satbir - Ondina
+    - Satbir - Ondina [documentation](http://ondinafrate.com/category/icm/) [Ondina sketch 1](http://ondinafrate.com/icm/Ellipse_Homework_ICM_5/) [Ondina sketch 2] (http://ondinafrate.com/icm/CurveVertex_Homework_ICM_5/)
     - Osama - Corbin
     - Jordan - JD
     - Marcela - Ian
