@@ -52,7 +52,7 @@ function draw() {
 * Zoe: [sketch] (http://zoebachman.net/itp/ICM/bachman_week5_final/), [blog post] (http://www.zoebachman.net/itp/?p=233), [synthesis lab] (http://www.zoebachman.net/itp/?p=244)
 * Paula  -- 
 * Sabrina -- [sketch](http://sabrinaaa.com/ICM_Week_5/)
-* Soyeon  -- 
+* Soyeon  --  [array exercise 1](soyeonchung.net/icm_week05_a/),[exercise 2](soyeonchung.net/icm_week05_b/)
 * Lindsey  -- [blog post](http://www.itp.lindseyfrances.com/2015/10/07/icm-week-5-galaxies-and-synthesis/), [sketch] (http://www.itp.lindseyfrances.com/Week5/galaxy_objects/)
 * Xiqiao  -- 
 * Serena -- [blog post] (http://serenaparr.com/itp/2015/10/07/icm-week-5/), [sketch 1] (http://serenaparr.com/projects/officepong/), [sketch 2] (http://serenaparr.com/projects/_officepong/)
