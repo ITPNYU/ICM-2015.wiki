@@ -98,6 +98,9 @@ function Circle(x, y){
 
 * Can I use a function which is already defined by p5 such as mousePressed() inside of an object function? -Yan  
 
+* How can we use more than one digital or analog input as part of our programs? Jesse D
+
+
 #### SHOW OBJECTS
 * Person- [documentation](http:..), [sketch](http://...)
 * Jason - [documentation] (http://www.jasonbeck.info/2015/10/06/drawing-lines-and-balls-with-arrays/), [sketch] (http://www.jasonbeck.info/ICM_Projects/ConnectDotsV8/)
