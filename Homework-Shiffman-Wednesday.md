@@ -39,6 +39,7 @@ function draw() {
 * Michelle: Deleting objets from the array.
 * Zoe: changing the state of something in an array and getting it to stay that way
 * Dana: Can you use an array to iterate an object in a circular pattern? 
+* Lindsey: What is the best method to restart an object's function?
 
 #### Add your homework here
 * Ruta: [blog / synthesis workshop] (http://www.itpruta.com/icm-and-pcomp-synthesis-workshop/), [sketch1] (http://itpruta.com/ICM/exc4_construction_function2/), [sketch2] (http://itpruta.com/ICM/exc5_push_splice4/)
@@ -51,7 +52,7 @@ function draw() {
 * Paula  -- 
 * Sabrina -- 
 * Soyeon  -- 
-* Lindsey  -- 
+* Lindsey  -- [blog post](http://www.itp.lindseyfrances.com/2015/10/07/icm-week-5-galaxies-and-synthesis/), [sketch] (http://www.itp.lindseyfrances.com/Week5/galaxy_objects/)
 * Xiqiao  -- 
 * Serena -- 
 * Dana -- [sketch] (http://www.blondishmoment.com/icm/ASMR%20Array/)
