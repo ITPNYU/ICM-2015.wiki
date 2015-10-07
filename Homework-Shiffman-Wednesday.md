@@ -36,7 +36,7 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
 * add your question here
-Michelle: Deleting objets from the array.
+* Michelle: Deleting objets from the array.
 
 #### Add your homework here
 * Ruta: [blog / synthesis workshop] (http://www.itpruta.com/icm-and-pcomp-synthesis-workshop/)
