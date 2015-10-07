@@ -40,8 +40,7 @@ function draw() {
 * Zoe: changing the state of something in an array and getting it to stay that way
 * Dana: Can you use an array to iterate an object in a circular pattern? 
 * Lindsey: What is the best method to restart an object's function?
-* Serena: How can you place an image(img) into an array? And how can you create a loop whose forward progression is determined by the state of another object, ie if a ball is at width, draw next line? 
-
+* Serena: How can you place an image(img) into an array? 
 #### Add your homework here
 * Ruta: [blog / synthesis workshop] (http://www.itpruta.com/icm-and-pcomp-synthesis-workshop/), [sketch1] (http://itpruta.com/ICM/exc4_construction_function2/), [sketch2] (http://itpruta.com/ICM/exc5_push_splice4/)
 * KC: [sketch] (http://kclathrop.com/ICM/_week5_lathrop/), [blog] (http://kclathrop.com/functions-arrays-objects-oh-my/)
