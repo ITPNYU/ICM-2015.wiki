@@ -56,7 +56,7 @@ function draw() {
 * Lindsey  -- [blog post](http://www.itp.lindseyfrances.com/2015/10/07/icm-week-5-galaxies-and-synthesis/), [sketch] (http://www.itp.lindseyfrances.com/Week5/galaxy_objects/)
 * Xiqiao  -- [colorball] (http://zhouxiqiao.com/itp/icm/05/colorball/) [blog](http://www.zhouxiqiao.com/?p=156)
 * Serena -- [blog post] (http://serenaparr.com/itp/2015/10/07/icm-week-5/), [sketch 1] (http://serenaparr.com/projects/officepong/), [sketch 2] (http://serenaparr.com/projects/_officepong/)
-* Dana -- [sketch] (http://www.blondishmoment.com/icm/ASMR%20Array/)
+* Dana -- [sketch] (http://www.blondishmoment.com/icm/ASMR%20Array/) [blog] (http://www.blondishmoment.com/category/icm/)
 * Emmanuel --
 
 ## Week 4
