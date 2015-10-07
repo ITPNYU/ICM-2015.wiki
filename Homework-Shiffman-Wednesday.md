@@ -42,6 +42,7 @@ Michelle: Deleting objets from the array.
 * Ruta: [blog / synthesis workshop] (http://www.itpruta.com/icm-and-pcomp-synthesis-workshop/)
 * KC: [sketch] (http://kclathrop.com/ICM/_week5_lathrop/)
 * Michelle: [blog post] (http://www.techaboom.com/arrays-in-p5/), [sketch] (http://techaboom.com/feedtheshark2/)
+* Mathura: [sketch](http://mathuramg.com/ICMWork/Class5/Objects/index.html)
 
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
