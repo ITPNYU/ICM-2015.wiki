@@ -197,6 +197,5 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Wangshu Sun -- [documentation](http://www.sunwangshu.com/2015/10/07/week-05-a-great-many-shooting-stars/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week05/) -- Shooting stars! Try move, scroll and click.
 * Xiwei -- [documentation] (http://xiweihuang.com/?cat=3), [sketch] (http://xiweihuang.com/icm/hw/week5/)
 * Danielle -- [documentation] (http://www.danielleisadora.com/wp-admin/post.php?post=171&action=edit), [a lonely seal] (http://danielleisadora.com/fish2/)
-
 * Juan Jose Egusquiza -- [documentation] (http://www.juanjoegusquiza.com/using-arrays/), [sketch] (http://juanjoegusquiza.com/usingarrays/)
 * Rebecca Leopold -- [documentation] (http://oldobjectsnewideas.com/10072015_leavespillarsblades/), [sketch] (http://oldobjectsnewideas.com/_icm/10062015_leavespillarsblades/)
