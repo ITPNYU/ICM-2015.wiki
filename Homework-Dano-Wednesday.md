@@ -94,7 +94,7 @@ function Circle(x, y){
 * Does it matter which functions I call first? Does it make any difference? Ondina
 * is there anyway to manipulate color (lets say background color) when it is called in the setup function with a function that is called in the draw function? Almost like a transparent effect or something...
 
-* My majority problem of this week is how to make my objects communicating with each other. So my first question is how to make the values of var and boolean inside of one object been used by other objects and functions.I tried global variables but didn't get the result. -Yan
+* My majority problem of this week is how to make my objects communicating with each other. So my first question is what is the basic logic of making two objects know what is the action of each other in order to react to that action. -Yan
 
 * Can I use a function which is already defined by p5 such as mousePressed() inside of an object function? -Yan  
 
