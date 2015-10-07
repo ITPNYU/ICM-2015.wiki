@@ -162,6 +162,7 @@ void mousePressed(){
 * Jess - [documentation] (http://itp.jscottdutcher.com/?p=74), [sketch](http://itp.jscottdutcher.com/ball_array/)
 * Marcela - [documentation] (http://itp.marcelanowak.com/fireworks/) [sketch] (http://itp.marcelanowak.com/ICM-2015/week_5_fireworks/)
 * Eve - [sketch] (http://itpblog.evejweinberg.com/Homework/Week4_ManualExplode/)
+* gfunk - [I spent too much time on this] (http://www.bringyourownlasers.com/ICM/Week_5/)
 
 
 
