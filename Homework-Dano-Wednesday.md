@@ -101,7 +101,7 @@ function Circle(x, y){
 * Ondina - [documentation](http://ondinafrate.com/category/icm/) [sketch 1](http://ondinafrate.com/icm/Ellipse_Homework_ICM_5/) [sketch 2] (http://ondinafrate.com/icm/CurveVertex_Homework_ICM_5/)
 * Yan -[documentation](http://www.yanzpro.com/?p=359) [sketch] (http://yanzpro.com/fishes_2/)
 * Satbir - [sketch](http://www.ssmultani.com/ICM/hw_wk_5/) [documentation on it's way]
-* Corbin [sketch] (http://stevejr.net/corbinordel/wigglejiggle/index.html)
+* Corbin [sketch] (http://stevejr.net/corbinordel/wigglejiggle/index.html) , [documentation] (https://corbinordelforever.wordpress.com/2015/10/07/icm-week-5-wiggle-jiggle-and-bonus-poem/)
 
 
 
