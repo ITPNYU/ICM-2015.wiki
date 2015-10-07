@@ -83,7 +83,7 @@ function Circle(x, y){
     - Jess - Jesse H
     - Gustavo - Renata
     - Aaron - Eve: http://itpblog.evejweinberg.com/2015/10/06/collaboration-icm-week5/
-    - Satbir - Ondina 
+    - Satbir - Ondina [sketch] (http://ondinafrate.com/icm/Ondina&Satbir/)
     - Osama - Corbin
     - Jordan - JD
     - Marcela - Ian
