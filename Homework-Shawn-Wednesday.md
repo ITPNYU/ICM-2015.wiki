@@ -202,3 +202,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Zach Coble -- [documentation](http://zachcoble.com/itp/icm-week5-documentation/), [sketch](http://zachcoble.com/itp/icm-week5-sketch/)
 * Christina Choi -- [documentation] (http://itp.christinabc.com/class/icm/), [sketch] (http://itp.christinabc.com/projects/snowfall/)
 * Francesca Rodriguez -- [sketch] http://www.franrodriguezsawaya.com/ICM/Fran_w5/
+* Ravyn Whitley -- I did not have success this week :(. [documentation](http://www.ravynwhitley.com/category/icm/)
