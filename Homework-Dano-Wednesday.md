@@ -106,7 +106,7 @@ function Circle(x, y){
 * Yan -[documentation](http://www.yanzpro.com/?p=359) [sketch] (http://yanzpro.com/fishes_2/)
 * Satbir - [sketch](http://www.ssmultani.com/ICM/hw_wk_5/) [documentation on it's way]
 * Corbin [sketch] (http://stevejr.net/corbinordel/wigglejiggle/index.html) , [documentation] (https://corbinordelforever.wordpress.com/2015/10/07/icm-week-5-wiggle-jiggle-and-bonus-poem/)
-
+* Jesse D - [documentation] (http://pancake.wtf/2015/10/07/serial-communication-games-and-seeing-the-light/), [sketch] (http://pancake.wtf/invaderzzz/)
 
 
 
