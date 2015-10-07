@@ -49,7 +49,7 @@ function draw() {
 * Mathura: [sketch](http://mathuramg.com/ICMWork/Class5/Objects/index.html)
 * Melanie: [sketch](http://artdelicorp.com/Homework/self-search-particlelist/), [blog post](http://www.artdelicorp.com/2015/10/07/self-search/)
 * Cristina: [sketch] (http://ccannella.com/ICMweek5-paint/paintsketch/), [blog post] (http://www.ccannella.com/2015/10/07/week-5-icm-objects-contd/)
-* Zoe: [sketch] (http://zoebachman.net/itp/ICM/bachman_week5_final/), [blog post] (http://www.zoebachman.net/itp/?p=233)
+* Zoe: [sketch] (http://zoebachman.net/itp/ICM/bachman_week5_final/), [blog post] (http://www.zoebachman.net/itp/?p=233), [synthesis lab] (http://www.zoebachman.net/itp/?p=244)
 * Paula  -- 
 * Sabrina -- [sketch](http://sabrinaaa.com/ICM_Week_5/)
 * Soyeon  -- 
