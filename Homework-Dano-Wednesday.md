@@ -91,6 +91,27 @@ function Circle(x, y){
 #### Questions ([example questions](Example-Questions))
 * question
 * How does serial communication work b/w p5 and Arduino? How do I get readings from multiple sensors from Arduino into p5? - Jordan
+
+```
+
+ARDUINO
+void loop() {  //send two things separated by a commma
+  Serial.print(analogRead(A0));
+  Serial.print(",");
+  Serial.println(analogRead(A0));
+  delay(10);
+}
+
+PROCESSING
+function gotData(){
+  var myData = serial.readStringUntil("\n");
+  if (myData){
+    var parts = myData.split(",");  //split the incoming into an array based on the comma
+    input = int(parts[0]);
+    input2 = int(parts[1]);
+    //print(input2 + "Got data" + input);
+  }
+}
 * Does it matter which functions I call first? Does it make any difference? Ondina
 * is there anyway to manipulate color (lets say background color) when it is called in the setup function with a function that is called in the draw function? Almost like a transparent effect or something...
 
