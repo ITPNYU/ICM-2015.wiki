@@ -90,11 +90,12 @@ function Circle(x, y){
 
 #### Questions ([example questions](Example-Questions))
 * question
+* How does serial communication work b/w p5 and Arduino? How do I get readings from multiple sensors from Arduino into p5? - Jordan
 
 #### SHOW OBJECTS
 * Person- [documentation](http:..), [sketch](http://...)
 * Jason - [documentation] (http://www.jasonbeck.info/2015/10/06/drawing-lines-and-balls-with-arrays/), [sketch] (http://www.jasonbeck.info/ICM_Projects/ConnectDotsV8/)
-*Jordan - [documentation] (http://jordanfrand.com/2015/10/06/dont-quit-playing-with-your-hair/), [sketch] (http://jordanfrand.com/play%20with%20your%20hair/)
+* Jordan - [documentation] (http://jordanfrand.com/2015/10/06/dont-quit-playing-with-your-hair/), [sketch] (http://jordanfrand.com/play%20with%20your%20hair/)
 
 
 
