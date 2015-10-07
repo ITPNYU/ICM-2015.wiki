@@ -94,6 +94,7 @@ function Circle(x, y){
 #### SHOW OBJECTS
 * Person- [documentation](http:..), [sketch](http://...)
 * Jason - [documentation] (http://www.jasonbeck.info/2015/10/06/drawing-lines-and-balls-with-arrays/), [sketch] (http://www.jasonbeck.info/ICM_Projects/ConnectDotsV8/)
+*Jordan - [documentation] (http://jordanfrand.com/2015/10/06/dont-quit-playing-with-your-hair/), [sketch] (http://jordanfrand.com/play%20with%20your%20hair/)
 
 
 
@@ -105,6 +106,7 @@ All ICM Students will meet in the lounge on Friday at 11am-2pm
 #### SHOW ONE BUTTON
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=355), [sketch](http://www.aaronmontoyamoraga.com/?p=355)
 * Eve- [documentation] (http://itpblog.evejweinberg.com/2015/10/02/tree-spin-digital-and-real/)
+*Jordan [documentation](http://jordanfrand.com/2015/10/03/synthesis-project/)
 
 ```
 ARDUINO
