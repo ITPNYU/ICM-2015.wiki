@@ -37,6 +37,7 @@ function draw() {
 #### Questions ([example questions](Example-Questions))
 * add your question here
 * Michelle: Deleting objets from the array.
+* Zoe: changing the state of something in an array and getting it to stay that way
 
 #### Add your homework here
 * Ruta: [blog / synthesis workshop] (http://www.itpruta.com/icm-and-pcomp-synthesis-workshop/), [sketch1] (http://itpruta.com/ICM/exc4_construction_function2/), [sketch2] (http://itpruta.com/ICM/exc5_push_splice4/)
@@ -45,6 +46,7 @@ function draw() {
 * Mathura: [sketch](http://mathuramg.com/ICMWork/Class5/Objects/index.html)
 * Melanie: [sketch](http://artdelicorp.com/Homework/self-search-particlelist/), [blog post](http://www.artdelicorp.com/2015/10/07/self-search/)
 * Cristina: [sketch] (http://ccannella.com/ICMweek5-paint/paintsketch/), [blog post] (http://www.ccannella.com/2015/10/07/week-5-icm-objects-contd/)
+*Zoe: [sketch] (http://zoebachman.net/itp/ICM/bachman_week5_final/), [blog post] (http://www.zoebachman.net/itp/?p=233)
 
 
 ## Week 4
