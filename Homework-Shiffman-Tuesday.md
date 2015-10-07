@@ -53,7 +53,7 @@ function draw() {
 * Nai-Chen - [documentation and code] (http://www.ync616.com/2015/10/06/icmweek5workshop/)
 * Yuchi - [documentation] (http://www.yuchima.com/2015/10/04/spiderman-save-the-city-week5/)
 * Olivia -[documentation and sketch] (http://www.cuevainteractive.com/?p=242)
-* Don - 
+* Don - [SKETCH](http://www.doyoki.com/2015/10/07/icm-week5/)
 * Skylar -
 
 ## Week 4
