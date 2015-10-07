@@ -199,3 +199,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Danielle -- [documentation] (http://www.danielleisadora.com/wp-admin/post.php?post=171&action=edit), [a lonely seal] (http://danielleisadora.com/fish2/)
 
 * Juan Jose Egusquiza -- [documentation] (http://www.juanjoegusquiza.com/using-arrays/), [sketch] (http://juanjoegusquiza.com/usingarrays/)
+* Rebecca Leopold -- [documentation] (http://oldobjectsnewideas.com/10072015_leavespillarsblades/), [sketch] (http://oldobjectsnewideas.com/_icm/10062015_leavespillarsblades/)
