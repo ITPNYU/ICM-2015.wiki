@@ -201,3 +201,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Rebecca Leopold -- [documentation] (http://oldobjectsnewideas.com/10072015_leavespillarsblades/), [sketch] (http://oldobjectsnewideas.com/_icm/10062015_leavespillarsblades/)
 * Zach Coble -- [documentation](http://zachcoble.com/itp/icm-week5-documentation/), [sketch](http://zachcoble.com/itp/icm-week5-sketch/)
 * Christina Choi -- [documentation] (http://itp.christinabc.com/class/icm/), [sketch] (http://itp.christinabc.com/projects/snowfall/)
+* Francesca Rodriguez -- [sketch] http://www.franrodriguezsawaya.com/ICM/Fran_w5/
