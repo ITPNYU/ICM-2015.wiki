@@ -100,6 +100,8 @@ function Circle(x, y){
 
 * How can we use more than one digital or analog input as part of our programs? Jesse D +Yan
 
+* Is there a special way to reset object arrays? I was trying to make a restart button in my peep game but seemed to run into trouble after the restart. 
+
 
 #### SHOW OBJECTS
 * Person- [documentation](http:..), [sketch](http://...)
@@ -111,6 +113,7 @@ function Circle(x, y){
 * Corbin [sketch] (http://stevejr.net/corbinordel/wigglejiggle/index.html) , [documentation] (https://corbinordelforever.wordpress.com/2015/10/07/icm-week-5-wiggle-jiggle-and-bonus-poem/)
 * Jesse D - [documentation] (http://pancake.wtf/2015/10/07/serial-communication-games-and-seeing-the-light/), [sketch] (http://pancake.wtf/invaderzzz/)
 * Aaron - [documentation] (http://www.aaronmontoyamoraga.com/?p=362) [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_06/)
+* Jesse H - [documentation] (http://11bsouth.com/?p=132) [sketch] (http://www.11bsouth.com/EvilPeep0.5/)
 
 
 
