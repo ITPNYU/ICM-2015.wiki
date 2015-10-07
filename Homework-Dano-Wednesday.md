@@ -94,13 +94,15 @@ function Circle(x, y){
 * Does it matter which functions I call first? Does it make any difference? Ondina
 * is there anyway to manipulate color (lets say background color) when it is called in the setup function with a function that is called in the draw function? Almost like a transparent effect or something...
 
-* My majority problem of this week is how to make my objects communicating with each other. So my first question is what is the basic logic of making two objects know what is the action of each other in order to react to that action. -Yan
+* My majority problem of this week is how to make my objects communicating with each other. So my first question is what is the basic logic of making two objects know what is the action of each other in order to react to that action. -Yan +Jess
 
 * Can I use a function which is already defined by p5 such as mousePressed() inside of an object function? -Yan  
 
-* How can we use more than one digital or analog input as part of our programs? Jesse D +Yan
+* How can we use more than one digital or analog input as part of our programs? Jesse D +Yan +Jess
 
 * Is there a special way to reset object arrays? I was trying to make a restart button in my peep game but seemed to run into trouble after the restart. 
+
+* When I added an acceleration to the balls they eventually disappeared. Are they moving faster than the frame rate? Jess
 
 
 #### SHOW OBJECTS
@@ -114,6 +116,7 @@ function Circle(x, y){
 * Jesse D - [documentation] (http://pancake.wtf/2015/10/07/serial-communication-games-and-seeing-the-light/), [sketch] (http://pancake.wtf/invaderzzz/)
 * Aaron - [documentation] (http://www.aaronmontoyamoraga.com/?p=362) [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_06/)
 * Jesse H - [documentation] (http://11bsouth.com/?p=132) [sketch] (http://www.11bsouth.com/EvilPeep0.5/)
+* Jess - [documentation] (http://itp.jscottdutcher.com/?p=74), [sketch](http://itp.jscottdutcher.com/ball_array/)
 
 
 
