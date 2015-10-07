@@ -160,6 +160,7 @@ void mousePressed(){
 * Aaron - [documentation] (http://www.aaronmontoyamoraga.com/?p=362) [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_06/)
 * Jesse H - [documentation] (http://11bsouth.com/?p=132) [sketch] (http://www.11bsouth.com/EvilPeep0.5/)
 * Jess - [documentation] (http://itp.jscottdutcher.com/?p=74), [sketch](http://itp.jscottdutcher.com/ball_array/)
+* Marcela - [documentation] (http://itp.marcelanowak.com/fireworks/) [sketch] (http://itp.marcelanowak.com/ICM-2015/week_5_fireworks/)
 
 
 
