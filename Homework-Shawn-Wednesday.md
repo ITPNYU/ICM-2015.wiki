@@ -194,3 +194,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Kevin Stirnweis -- [documentation](http://www.itp.kevings.com/2015-us-school-shootings/), [sketch](http://www.itp.kevings.com/2015schoolshootings/)
 * Shir David -- [documentation](http://www.shirdaviditp.com/category/icm/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_05/HW%235/Keyboard_03/)
 * EunJee Kim -- [documentation](http://eunjee-kim.com/2015/10/07/rene-magritte/), [sketch](http://eunjee-kim.com/ReneMagritte/)
+* Wangshu Sun -- [documentation](http://www.sunwangshu.com/2015/10/07/week-05-a-great-many-shooting-stars/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week05/) -- Shooting stars! Try every function of the mouse and see what happens xD
