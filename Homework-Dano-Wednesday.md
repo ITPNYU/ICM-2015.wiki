@@ -161,7 +161,7 @@ void mousePressed(){
 * Jesse H - [documentation] (http://11bsouth.com/?p=132) [sketch] (http://www.11bsouth.com/EvilPeep0.5/)
 * Jess - [documentation] (http://itp.jscottdutcher.com/?p=74), [sketch](http://itp.jscottdutcher.com/ball_array/)
 * Marcela - [documentation] (http://itp.marcelanowak.com/fireworks/) [sketch] (http://itp.marcelanowak.com/ICM-2015/week_5_fireworks/)
-* Eve - [sketch] (http://itpblog.evejweinberg.com/Homework/Week4_ManualExplode/)
+* Eve - [sketch] (http://itpblog.evejweinberg.com/Homework/Week4_ManualExplode/)[documentation collaboration] (http://itpblog.evejweinberg.com/2015/10/06/collaboration-icm-week5/)
 * gfunk - [I spent too much time on this] (http://www.bringyourownlasers.com/ICM/Week_5/)
 
 
