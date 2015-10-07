@@ -50,7 +50,7 @@ function draw() {
 * Melanie: [sketch](http://artdelicorp.com/Homework/self-search-particlelist/), [blog post](http://www.artdelicorp.com/2015/10/07/self-search/)
 * Cristina: [sketch] (http://ccannella.com/ICMweek5-paint/paintsketch/), [blog post] (http://www.ccannella.com/2015/10/07/week-5-icm-objects-contd/)
 * Zoe: [sketch] (http://zoebachman.net/itp/ICM/bachman_week5_final/), [blog post] (http://www.zoebachman.net/itp/?p=233), [synthesis lab] (http://www.zoebachman.net/itp/?p=244)
-* Paula  -- 
+* Paula  -- [Blog Post](http://www.itp.paulaceballos.com/icm-objects-and-arrays/), [Bubbles](http://www.itp.paulaceballos.com/ICM/5_ICM_Week%205/bubbles.2/)
 * Sabrina -- [sketch](http://sabrinaaa.com/ICM_Week_5/)
 * Soyeon  --  [array exercise1](http://soyeonchung.net/icm_week05_a/),[exercise2](http://soyeonchung.net/icm_week05_b/)
 * Lindsey  -- [blog post](http://www.itp.lindseyfrances.com/2015/10/07/icm-week-5-galaxies-and-synthesis/), [sketch] (http://www.itp.lindseyfrances.com/Week5/galaxy_objects/)
