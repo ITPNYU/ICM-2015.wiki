@@ -191,3 +191,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Shawn Van Every -- [documentation](http://itp.nyu.edu/~sve204/), 
 [sketches] (http://www.walking-productions.com/icm_2015/week5/)
 * Ian Gibson -- [documentation](http://www.iancgibson.com/gravity-v3-user-determined-number-of-balls/), [sketch](http://www.iancgibson.com/ICM-HW5/)
+* Kevin Stirnweis -- [documentation](http://www.itp.kevings.com/2015-us-school-shootings/), [sketch](http://www.itp.kevings.com/2015schoolshootings/)
