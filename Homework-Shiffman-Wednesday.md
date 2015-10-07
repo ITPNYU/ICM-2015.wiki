@@ -40,7 +40,7 @@ Michelle: Deleting objets from the array.
 
 #### Add your homework here
 * Ruta: [blog / synthesis workshop] (http://www.itpruta.com/icm-and-pcomp-synthesis-workshop/)
-* KC: [sketch] (http://kclathrop.com/ICM/_week5_lathrop/)
+* KC: [sketch] (http://kclathrop.com/ICM/_week5_lathrop/), [blog] (http://kclathrop.com/functions-arrays-objects-oh-my/)
 * Michelle: [blog post] (http://www.techaboom.com/arrays-in-p5/), [sketch] (http://techaboom.com/feedtheshark2/)
 * Mathura: [sketch](http://mathuramg.com/ICMWork/Class5/Objects/index.html)
 
