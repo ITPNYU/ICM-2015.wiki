@@ -38,6 +38,7 @@ function draw() {
 * add your question here
 * Michelle: Deleting objets from the array.
 * Zoe: changing the state of something in an array and getting it to stay that way
+* Dana: Using an array to iterate objects in a circular pattern -- is it possible? 
 
 #### Add your homework here
 * Ruta: [blog / synthesis workshop] (http://www.itpruta.com/icm-and-pcomp-synthesis-workshop/), [sketch1] (http://itpruta.com/ICM/exc4_construction_function2/), [sketch2] (http://itpruta.com/ICM/exc5_push_splice4/)
@@ -53,7 +54,7 @@ function draw() {
 * Lindsey  -- 
 * Xiqiao  -- 
 * Serena -- 
-* Dana -- 
+* Dana -- [sketch] (http://www.blondishmoment.com/icm/ASMR%20Array/)
 * Emmanuel --
 
 ## Week 4
