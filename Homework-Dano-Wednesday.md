@@ -8,6 +8,24 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 5. (OPTIONAL FOR NOW) Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA).
 
+
+
+## Week 7
+
+* READ AND WATCH
+  - Videos to come!
+  - Chapter 13 in Getting Started with P5.js
+  - [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+
+* DO
+  - Create a webpage that extends beyond the canvas, using p5.dom.js. You are welcome to incorporate other javascript libraries as well if you're feeling ambitious. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.
+
+#### Questions ([example questions](Example-Questions))
+* Post your question here
+
+#### Add Homework Here
+* Person -- [documentation](http://...), [sketch](http://...)
+
 ## Week 6 
 
 EXAMPLE FROM CLASS
