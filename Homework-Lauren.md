@@ -36,7 +36,8 @@ function draw() {
 ```
 
 #### Questions ([example questions](Example-Questions))
-* add your question here
+* What is a good way to set the duration of something on the screen?
+* Can you set an array to a local array variable, the same way you would with a regular variable in an object (var newArray = this.oldArray)?
 
 #### Add your homework here
 
@@ -57,6 +58,7 @@ function draw() {
 * Wipawe Sirikolkarn - [sketch] (http://neon-sense.com/projects/branch3.0/)
 * Jamie Charry - [sketch](http://www.itp.jcharry.com/webgl/)
 * Becca Ricks - [sketch](http://rebecca-ricks.com/blog/Lake%20Powell%20water%20elevation/) - [documentation](http://rebecca-ricks.com/2015/10/08/water-elevation-in-lake-powell/)
+* Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/homework05/), [documentation](http://www.itp.jasminesoltani.com/2015/10/08/my-friends-twitter-poetry-animated/)
 
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
