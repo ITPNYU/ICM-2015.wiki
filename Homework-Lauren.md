@@ -43,7 +43,7 @@ function draw() {
 **Section 2 (12:10pm to 2:40pm)**
 * Fengyi Franklin Zhu - [link](http://fengyizhu.com/project/ICM_A4_CODE/) 
 * Yue(Melody) Hu - [link](http://anyemelody.com/ICM/fifthwork/)
-* Yiting Liu - [link](http://http://yitingliu.com/icm/week5_rhythm/)
+* Yiting Liu - [link](http://yitingliu.com/icm/week5_rhythm/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Name - [link](http://) - [documentation](http://www.fengyizhu.com/archives/422)
