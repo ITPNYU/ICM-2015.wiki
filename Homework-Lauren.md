@@ -78,6 +78,7 @@ function draw() {
 * Becca Ricks - [sketch](http://rebecca-ricks.com/blog/Lake%20Powell%20water%20elevation/) - [documentation](http://rebecca-ricks.com/2015/10/08/water-elevation-in-lake-powell/)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/homework05/), [documentation](http://www.itp.jasminesoltani.com/2015/10/08/my-friends-twitter-poetry-animated/)
 * Xingjian An - [sketch](http://xingjianan.com/projects/icm_week5/)
+
 *Jed Watson - [Documentation] (http://www.jeddwatson.com/2015/10/06/week-4-icm-stuff/) [Sketch] (http://jeddwatson.com/Projects%20ICM/Week%204/Cool%20stuff%20using%20functions%20part%202/10_7/)
 
 ## Week 4
