@@ -78,6 +78,7 @@ function draw() {
 * Becca Ricks - [sketch](http://rebecca-ricks.com/blog/Lake%20Powell%20water%20elevation/) - [documentation](http://rebecca-ricks.com/2015/10/08/water-elevation-in-lake-powell/)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/homework05/), [documentation](http://www.itp.jasminesoltani.com/2015/10/08/my-friends-twitter-poetry-animated/)
 * Xingjian An - [sketch](http://xingjianan.com/projects/icm_week5/)
+*Jed Watson - [Documentation] (http://www.jeddwatson.com/2015/10/06/week-4-icm-stuff/) [Sketch] (http://jeddwatson.com/Projects%20ICM/Week%204/Cool%20stuff%20using%20functions%20part%202/10_7/)
 
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
