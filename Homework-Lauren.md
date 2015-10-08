@@ -7,6 +7,23 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
 
 
+## Week 7
+
+* READ AND WATCH
+  - Videos to come!
+  - Chapter 13 in Getting Started with P5.js
+  - [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+
+* DO
+  - Create a webpage that extends beyond the canvas, using p5.dom.js. You are welcome to incorporate other javascript libraries as well if you're feeling ambitious. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.
+
+#### Questions ([example questions](Example-Questions))
+* Post your question here
+
+#### Add Homework Here
+**Section 2 (12:10pm to 2:40pm)**
+**Section 4 (3:20pm to 5:50pm)**
+
 ## Week 5
 
 * [Videos 6.1-6.5](https://vimeo.com/channels/learningp5js/141211396) cover more about objects, arrays, and the constructor function.
