@@ -46,7 +46,7 @@ function draw() {
 **Section 4 (3:20pm to 5:50pm)**
 * Name - [link](http://) - [documentation](http://www.fengyizhu.com/archives/422)
 * Anne Goodfriend - [Project 1](http://annekgoodfriend.com/icm/rgb%20organized/), [Project 2](http://annekgoodfriend.com/icm/circle%20game/) - [documentation](http://annekgoodfriend.com/making-games-games-games-games/)
-* Jared Friedman - [sketch] (http://www.gemuse.org/WordsAmokGame/)
+* Jared Friedman - [sketch] (http://www.gemuse.org/WordsAmokGame/) [documentation] (http://www.gemuse.org/2015/10/08/words-amok/)
 
 ## Week 4
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
