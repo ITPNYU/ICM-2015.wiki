@@ -46,6 +46,7 @@ function draw() {
 * Yiting Liu - [sketch](http://yitingliu.com/icm/week5_rhythm/)
 * Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/ICMweek5/)
 * Yuli Cai - [sketch](http://caiyuli.com/projects/force_ball_music/)
+* Xuhui Xu - [sketch](http://www.alexxu1992.com/icm/assignments/The%20control%20of%20the%20spacecraft/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Name - [link](http://) - [documentation](http://www.fengyizhu.com/archives/422)
