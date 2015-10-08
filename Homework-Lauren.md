@@ -43,6 +43,7 @@ function draw() {
 **Section 2 (12:10pm to 2:40pm)**
 * Fengyi Franklin Zhu - [link](http://fengyizhu.com/project/ICM_A4_CODE/) 
 * Yue(Melody) Hu - [link](http://anyemelody.com/ICM/fifthwork/)
+
 **Section 4 (3:20pm to 5:50pm)**
 * Name - [link](http://) - [documentation](http://www.fengyizhu.com/archives/422)
 * Anne Goodfriend - [Project 1](http://annekgoodfriend.com/icm/rgb%20organized/), [Project 2](http://annekgoodfriend.com/icm/circle%20game/) - [documentation](http://annekgoodfriend.com/making-games-games-games-games/)
