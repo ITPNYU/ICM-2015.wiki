@@ -14,7 +14,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 
 * DO
-  - Create a webpage that extends beyond the canvas, using p5.dom.js. You are welcome to incorporate other javascript libraries as well if you're feeling ambitious. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.
+  - Create a webpage that extends beyond the canvas, using p5.dom. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.
 
 #### Questions ([example questions](Example-Questions))
 * Post your question here
