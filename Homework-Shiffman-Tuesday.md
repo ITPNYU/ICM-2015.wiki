@@ -12,6 +12,9 @@ A big part of learning at ITP is learning from each other. So share your work an
   - Videos to come!
   - Chapter 13 in Getting Started with P5.js
   - [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+  - [p5.js dom reference](http://p5js.org/reference/#/libraries/p5.dom)
+  - [CSS reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
+  - [download all examples](https://github.com/ITPNYU/ICM-2015/raw/master/07_dom/07_dom.zip)
 
 * DO
   - Create a webpage that extends beyond the canvas, using p5.dom.js. You are welcome to incorporate other javascript libraries as well if you're feeling ambitious. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.
