@@ -171,7 +171,7 @@ void mousePressed(){
 * Jason - [documentation] (http://www.jasonbeck.info/2015/10/06/drawing-lines-and-balls-with-arrays/), [sketch] (http://www.jasonbeck.info/ICM_Projects/ConnectDotsV8/)
 * Jordan - [documentation] (http://jordanfrand.com/2015/10/06/dont-quit-playing-with-your-hair/), [sketch] (http://jordanfrand.com/play%20with%20your%20hair/)
 * Ondina - [documentation](http://ondinafrate.com/category/icm/) [sketch 1](http://ondinafrate.com/icm/Ellipse_Homework_ICM_5/) [sketch 2] (http://ondinafrate.com/icm/CurveVertex_Homework_ICM_5/) [sketch 3] (http://ondinafrate.com/icm/Ondina&Satbir/)
-* Yan -[documentation](http://www.yanzpro.com/?p=359) [sketch] (http://yanzpro.com/fishes_2/)
+* Yan -[documentation](http://www.yanzpro.com/?p=359) [sketch] (http://yanzpro.com/fishes_final/)
 * Satbir - [sketch](http://www.ssmultani.com/ICM/hw_wk_5/) [documentation] (http://www.ssmultani.com/2015/10/07/bubbles-turned-into-glow-bugs-with-orangey-foamy-lava/)
 * Corbin [sketch] (http://stevejr.net/corbinordel/wigglejiggle/index.html) , [documentation] (https://corbinordelforever.wordpress.com/2015/10/07/icm-week-5-wiggle-jiggle-and-bonus-poem/)
 * Jesse D - [documentation] (http://pancake.wtf/2015/10/07/serial-communication-games-and-seeing-the-light/), [sketch] (http://pancake.wtf/invaderzzz/)
