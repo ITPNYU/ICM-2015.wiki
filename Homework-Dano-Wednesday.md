@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - Create a webpage that extends beyond the canvas, using p5.dom.js. You are welcome to incorporate other javascript libraries as well if you're feeling ambitious. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.
 
 #### Questions ([example questions](Example-Questions))
-* Post your question here
+* Post your question here <br/>
 Osama: Referencing DOM example 08_mouseover_mouseout, there's a img.hide() in setup() - it's also in uniHide() which gets called on mouseOut(). I notice that it's in setup() to keep the image from popping up when the play button is hit, but if I comment it out, I see the image once but on the right side of the canvas - not as defined in img.style("padding","100px"); I'm confused about it, is there a reason for that?
 
 #### Add Homework Here
