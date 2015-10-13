@@ -220,4 +220,5 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Post your question here
 
 #### Add Homework Here
+* Shawn Van Every -- [examples from class](http://www.walking-productions.com/icm_2015/week6/)
 * name, links
