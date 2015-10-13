@@ -21,8 +21,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   - Create a webpage that extends beyond the canvas, using p5.dom. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.
 
 #### Questions ([example questions](Example-Questions))
-* Post your question here
-Mathura: Using mousePressed in the button element seems to take more than one input. So, if I wish to toggle a value using it, it doesn't always work. Is there an equivalent to the onClick function in p5 library?
+* Mathura: Using mousePressed in the button element seems to take more than one input. So, if I wish to toggle a value using it, it doesn't always work. Is there an equivalent to the onClick function in p5 library?
+* Paula: I don't quite understand the purpose of the DOM. If I wanted to manage the element within the canvas I would use the js page, and for managing the HTML elements (at a scale) wouldn't I just use the HTML page? Why would we ever want to affect the HTML elements within the js file if not to create a button/slider? @_@
 
 #### Add Homework Here
 * name, links
