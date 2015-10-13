@@ -23,12 +23,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * Mathura: Using mousePressed in the button element seems to take more than one input. So, if I wish to toggle a value using it, it doesn't always work. Is there an equivalent to the onClick function in p5 library?
 * Paula: I don't quite understand the purpose of the DOM. If I wanted to manage the element within the canvas I would use the js page, and for managing the HTML elements (at a scale) wouldn't I just use the HTML page? Why would we ever want to affect the HTML elements within the js file if not to create a button/slider? @_@
-* Ruta1: why do I get the impression of water circles under rectangles when the background is in setup? I understand this is the reason but am not sure why.
+* Ruta: why do I get the impression of water circles under rectangles when the background is in setup? I understand this is the reason but am not sure why. Also, mousePressed still doesn't work, could we check why?
 * Paula: Is there a way to lead fonts so that they show while using the DOM elements? It works fine if I use the text() function, but not if I try to style it using the DOM. 
 
 #### Add Homework Here
 * name, links
-* Ruta: [sketch](http://itpruta.com/ICM/w7_homework3/)
+* Ruta: [sketch](http://itpruta.com/ICM/w7_homework3/), [blog post] (http://www.itpruta.com/week7-homework-playing-with-dom/)
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
