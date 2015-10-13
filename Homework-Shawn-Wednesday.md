@@ -203,3 +203,21 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Christina Choi -- [documentation] (http://itp.christinabc.com/class/icm/), [sketch] (http://itp.christinabc.com/projects/snowfall/)
 * Francesca Rodriguez -- [sketch] http://www.franrodriguezsawaya.com/ICM/Fran_w5/
 * Ravyn Whitley -- I did not have success this week :(. [documentation](http://www.ravynwhitley.com/category/icm/)
+
+## Week 7
+
+* READ AND WATCH
+  - Chapter 13 in Getting Started with P5.js
+  - [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+  - [Introduction to HTML and CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS)
+  - [p5.js dom reference](http://p5js.org/reference/#/libraries/p5.dom)
+  - [download examples](https://github.com/ITPNYU/ICM-2015/raw/master/07_dom/07_dom.zip)
+
+* DO
+  - Create a webpage that extends beyond the canvas, using p5.dom.js.
+
+#### Questions ([example questions](Example-Questions))
+* Post your question here
+
+#### Add Homework Here
+* name, links
