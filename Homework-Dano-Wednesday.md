@@ -8,7 +8,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 5. (OPTIONAL FOR NOW) Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA).
 
-COMBINES OBJECTS, DATA AND DOM
+FOR NEXT WEEKCOMBINES OBJECTS, DATA AND DOM
 ```
 // http://developer.nytimes.com
 var newsItems = [];
