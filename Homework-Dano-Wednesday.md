@@ -124,7 +124,7 @@ function NewsItem(x, y, data) {
 * Osama: Referencing DOM example 08_mouseover_mouseout, there's a img.hide() in setup() - it's also in uniHide() which gets called on mouseOut(). I notice that it's in setup() to keep the image from popping up when the play button is hit, but if I comment it out, I see the image once but on the right side of the canvas - not as defined in img.style("padding","100px"); I'm confused about it, is there a reason for that?
     - Not really sure.  Somewhere in setting the visibility of the image all the elements of the page are being reflowed.  If it is important, you should not rely on the browser to determine the flow of elements but instead set their absolute position with with the position property.
 * Eve: What is a callback?
-    -  A call back is where you ask your program to alert you when something happens in the future by calling one of your functions.
+    -  A call back is where you arrange for your program to alert you by calling one of your functions in the future when something happens (eg user input, receive communication) .
 * Eve: What are the advantages of creating DOM elements in the p5 editor as opposed to html and css directly?
     - Kind of the same advantage of drawing in the second week vs the first week.  It can be tedious to write out all the HTML for a lot of elements.  Also if the elements are going to change, better to create them in code than hard code them in html.
 #### Add Homework Here
