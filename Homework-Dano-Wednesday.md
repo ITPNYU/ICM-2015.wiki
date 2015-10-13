@@ -14,6 +14,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * READ AND WATCH
   - Chapter 13 in Getting Started with P5.js
+  - [Dom Reference](http://p5js.org/reference/#/libraries/p5.dom)
   - [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 
 * DO
