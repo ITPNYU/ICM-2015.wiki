@@ -27,7 +27,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 **Section 2 (12:10pm to 2:40pm)**
 
 **Section 4 (3:20pm to 5:50pm)**
-* Jamie Charry - [sketch1](itp.jcharry.com/albers) , [sketch2](itp.jcharry.com/cardMatch) , [documentation](http://itp.jcharry.com/playing-with-the-dom/)
+* Jamie Charry - [sketch1](http://itp.jcharry.com/albers) , [sketch2](http://itp.jcharry.com/cardMatch) , [documentation](http://itp.jcharry.com/playing-with-the-dom/)
 
 ## Week 5
 
