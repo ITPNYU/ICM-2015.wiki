@@ -23,9 +23,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * Mathura: Using mousePressed in the button element seems to take more than one input. So, if I wish to toggle a value using it, it doesn't always work. Is there an equivalent to the onClick function in p5 library?
 * Paula: I don't quite understand the purpose of the DOM. If I wanted to manage the element within the canvas I would use the js page, and for managing the HTML elements (at a scale) wouldn't I just use the HTML page? Why would we ever want to affect the HTML elements within the js file if not to create a button/slider? @_@
-*Ruta1: why do I get the impression of water circles under rectangles? I assume it has something to do that it's in a draw function, because I didn't get it when it was in setup.
-
-*Ruta2: Why doesn't it go to initial position (both size and gap) when I move sliders back? Again, I assume it has something to do with the function draw, but I don't understand why. I initially had everything in setup but then moved to draw to be able to work with the button (it didn't work when I had it in setup).
+* Ruta1: why do I get the impression of water circles under rectangles? I assume it has something to do that it's in a draw function, because I didn't get it when it was in setup.
+* Ruta2: Why doesn't it go to initial position (both size and gap) when I move sliders back? Again, I assume it has something to do with the function draw, but I don't understand why. I initially had everything in setup but then moved to draw to be able to work with the button (it didn't work when I had it in setup).
 
 #### Add Homework Here
 * name, links
