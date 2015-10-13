@@ -13,7 +13,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Week 7
 
 * READ AND WATCH
-  - Videos to come!
   - Chapter 13 in Getting Started with P5.js
   - [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 
