@@ -221,4 +221,5 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 
 #### Add Homework Here
 * Shawn Van Every -- [examples from class](http://www.walking-productions.com/icm_2015/week6/)
+* Ian Gibson -- [documentation](http://www.iancgibson.com/gravity-p5-dom-increased-user-control/), [sketch](http://www.iancgibson.com/ICM-HW6/)
 * name, links
