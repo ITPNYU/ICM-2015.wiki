@@ -224,3 +224,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Ian Gibson -- [documentation](http://www.iancgibson.com/gravity-p5-dom-increased-user-control/), [sketch](http://www.iancgibson.com/ICM-HW6/)
 * Juan Jose Egusquiza -- [sketch](http://juanjoegusquiza.com/UsarrDOM/)
 * Zach Coble [documentation](http://zachcoble.com/itp/icm-week7-documentation/), [sketch](http://zachcoble.com/itp/icm-week7-sketch/)
+* Leslie Ruckman [documentation](http://www.leslieruckman.com/hypnodisc-color-wheel/), [sketch](http://leslieruckman.com/projects/ruckman_week6/)
