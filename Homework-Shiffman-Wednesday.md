@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sabrina : [sketch] (http://sabrinaaa.com/ICM_Week_7/)
 * Soyeon : [sketch] (http://soyeonchung.net/icm_week07/)
 * Sneaky Chino: [The Greatest Show on Earth] (http://itp.chino.kim/icm/06_freakshow)
-* Melanie: [sketch] (http://artdelicorp.com/Homework/SHIFFMAN_CLASS_FRIKI/)
+* Melanie: [sketch] (http://artdelicorp.com/Homework/SHIFFMAN_CLASS_FRIKI/), [blog post] (http://www.artdelicorp.com/2015/10/14/shiffman_class_friki/)
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
