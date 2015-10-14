@@ -225,3 +225,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Juan Jose Egusquiza -- [sketch](http://juanjoegusquiza.com/UsarrDOM/)
 * Zach Coble [documentation](http://zachcoble.com/itp/icm-week7-documentation/), [sketch](http://zachcoble.com/itp/icm-week7-sketch/)
 * Leslie Ruckman [documentation](http://www.leslieruckman.com/hypnodisc-color-wheel/), [sketch](http://leslieruckman.com/projects/ruckman_week6/)
+* Kevin Stirnweis [documentation](http://www.itp.kevings.com/a-crappy-photobooth/), [sketch](http://www.itp.kevings.com/actfast/) - this isn't working for me :/
