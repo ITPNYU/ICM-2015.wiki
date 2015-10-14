@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * KC : [sketch] (http://kclathrop.com/ICM/lathrop_week7/)
 * Sabrina : [sketch] (http://sabrinaaa.com/ICM_Week_7/)
 * Soyeon : [sketch] (http://soyeonchung.net/icm_week07/)
-* Sneaky Chino: [The Greatest Show on Earth] (itp.chino.kim/icm/06_freakshow)
+* Sneaky Chino: [The Greatest Show on Earth] (http://itp.chino.kim/icm/06_freakshow)
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
