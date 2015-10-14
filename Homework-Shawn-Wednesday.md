@@ -217,7 +217,8 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
   - Create a webpage that extends beyond the canvas, using p5.dom.js.
 
 #### Questions ([example questions](Example-Questions))
-* Post your question here
+* When trying to change slider volume - do you get the information from 
+"volume" inside the DOM library or you use the p5 "Sound Library"?..Could't figure how to connect my slider to the volume.. 
 
 #### Add Homework Here
 * Shawn Van Every -- [examples from class](http://www.walking-productions.com/icm_2015/week6/)
@@ -227,3 +228,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Leslie Ruckman [documentation](http://www.leslieruckman.com/hypnodisc-color-wheel/), [sketch](http://leslieruckman.com/projects/ruckman_week6/)
 * Kevin Stirnweis [documentation](http://www.itp.kevings.com/a-crappy-photobooth/), [sketch](http://www.itp.kevings.com/actfast/) - this isn't working for me :/
 * EunJee Kim [documentation](http://eunjee-kim.com/2015/10/14/sparkles/), [sketch](http://eunjee-kim.com/Sparkle/) - SPARKLES
+* Shir David [documentation](http://www.shirdaviditp.com/icm-week-6-piano-sliders/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_06/Piano_06b/) - SPARKLES
