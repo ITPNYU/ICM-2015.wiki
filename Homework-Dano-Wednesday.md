@@ -134,7 +134,7 @@ function NewsItem(x, y, data) {
 * Person -- [documentation](http://...), [sketch](http://...)
 * Satbir -- [documentation](http://www.ssmultani.com/2015/10/13/icm-starting-dom/), [sketch](http://www.ssmultani.com/ICM/hw_wk_6/)
 * Jason -- [documentation] (http://www.jasonbeck.info/2015/10/13/dom-library/), [sketch] (http://www.jasonbeck.info/ICM_Projects/WebCamDomV3/)
-*Yan --[documentation](http://www.yanzpro.com/?p=426),[sketch](http://yanzpro.com/new_website/)
+* Yan --[documentation](http://www.yanzpro.com/?p=426),[sketch](http://yanzpro.com/new_website/)
 
 
 
