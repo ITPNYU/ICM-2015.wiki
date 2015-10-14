@@ -223,4 +223,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Shawn Van Every -- [examples from class](http://www.walking-productions.com/icm_2015/week6/)
 * Ian Gibson -- [documentation](http://www.iancgibson.com/gravity-p5-dom-increased-user-control/), [sketch](http://www.iancgibson.com/ICM-HW6/)
 * Juan Jose Egusquiza -- [sketch](http://juanjoegusquiza.com/UsarrDOM/)
-* name, links
+* Zach Coble [documentation](http://zachcoble.com/itp/icm-week7-documentation/), [sketch](http://zachcoble.com/itp/icm-week7-sketch/)
