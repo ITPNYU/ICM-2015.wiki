@@ -33,8 +33,10 @@ FOR NEXT WEEKCOMBINES OBJECTS, DATA AND DOM
     - Kind of the same advantage of drawing in the second week vs the first week.  It can be tedious to write out all the HTML for a lot of elements.  Also if the elements are going to change, better to create them in code than hard code them in html.
 
 * When creating a button with an image, where is the triggering range for the callback located?  It seemed like some of the buttons I created I had to click on the image a bit before I hit the place where the callback function would launch. -- jason
+   -  Once click should do it if the web page is the focus of the machine. Do you mean on non rectangular images you had to click on something that other than white?  
 
 * I added images in html file and it worked pretty well on my local laptop. But when I uploaded everything onto cyberduck, these images don't display at all. Why and how to fix? --Yan
+   - Did your upload the images into a folder in the same position relative to the html and js?
 
 * I heard I can insert something like mousePressed into a dom object like a slider - this sounds too good to be true? -- Corbin
 
