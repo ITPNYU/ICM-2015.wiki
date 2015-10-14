@@ -185,6 +185,8 @@ function sliderMoved(){
 ```
     - Maybe in draw put text.value(someValue);
 
+* Can I creative multiple canvas on one webpage? What is the advantage of using p5.dom since there are many other javascript libraries to do beautiful buttons, sliders, etc.
+
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
 * Satbir -- [documentation](http://www.ssmultani.com/2015/10/13/icm-starting-dom/), [sketch](http://www.ssmultani.com/ICM/hw_wk_6/)
