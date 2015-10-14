@@ -129,12 +129,14 @@ function NewsItem(x, y, data) {
     - Kind of the same advantage of drawing in the second week vs the first week.  It can be tedious to write out all the HTML for a lot of elements.  Also if the elements are going to change, better to create them in code than hard code them in html.
 * When creating a button with an image, where is the triggering range for the callback located?  It seemed like some of the buttons I created I had to click on the image a bit before I hit the place where the callback function would launch. -- jason
 * I added images in html file and it worked pretty well on my local laptop. But when I uploaded everything onto cyberduck, these images don't display at all. Why and how to fix? --Yan
-
+*I heard I can insert something like mousePressed into a dom object like a slider - this sounds too good to be true?
+-Corbin
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
 * Satbir -- [documentation](http://www.ssmultani.com/2015/10/13/icm-starting-dom/), [sketch](http://www.ssmultani.com/ICM/hw_wk_6/)
 * Jason -- [documentation] (http://www.jasonbeck.info/2015/10/13/dom-library/), [sketch] (http://www.jasonbeck.info/ICM_Projects/WebCamDomV3/)
 * Yan --[documentation](http://www.yanzpro.com/?p=426),[sketch](http://yanzpro.com/new_website/)
+* Corbin [Blog Post] (https://corbinordelforever.wordpress.com/2015/10/14/physical-computing-and-icm-week-7-circle-manipulation-linear-color-wheel/), [Please, Tell me what I can do (sketch)] (http://stevejr.net/corbinordel/colorwheel/)
 
 
 
