@@ -130,6 +130,9 @@ function NewsItem(x, y, data) {
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
 * Satbir -- [documentation](http://www.ssmultani.com/2015/10/13/icm-starting-dom/), [sketch](www.ssmultani.com/ICM/hw_wk_6/)
+
+
+
 ## Week 6 
 
 EXAMPLE FROM CLASS
