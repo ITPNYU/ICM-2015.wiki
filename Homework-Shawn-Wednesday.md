@@ -233,6 +233,7 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Christina Choi [documentation] (http://www.itp.christinabc.com/), [sketch] (http://itp.christinabc.com/projects/moonset/)
 * Xiwei Huang [documentation] [sketch] (http://xiweihuang.com/icm/hw/week6dom/)
 * Wangshu Sun [documentation] (http://www.sunwangshu.com/2015/10/14/week-06-a-hymmnos-transcriber/), [sketch] (http://sunwangshu.com/projects/fall-2015/icm/week06/) - Hymmnos transcriber
+* Francesca Rodriguez [sketch] (http://www.franrodriguezsawaya.com/ICM/DOM+lines/) PROBLEMS!
 
 ## Week 8
 * READ AND WATCH
