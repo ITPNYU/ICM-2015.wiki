@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Post your question here
 
 #### Add Homework Here
-* Chino - [sketch](http://itp.chino.kim/icm/06_freakshow/)
+* Chino - [The Greatest Show on Earth](http://itp.chino.kim/icm/06_freakshow/)
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
