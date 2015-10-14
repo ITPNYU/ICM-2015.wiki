@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Paula: [Fairytale Story](http://www.itp.paulaceballos.com/ICM/6_ICM_Week%206/Fairytale/), [blog post] (http://www.itp.paulaceballos.com/icm-dom/)
 * KC : [sketch] (http://kclathrop.com/ICM/lathrop_week7/)
 * Sabrina : [sketch] (http://sabrinaaa.com/ICM_Week_7/)
-
+* Soyeon : [sketch] (http://soyeonchung.net/icm_week07/)
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
