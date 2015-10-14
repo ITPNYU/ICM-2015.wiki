@@ -251,3 +251,5 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 
 ### Add Link Your Homework
 Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "media" (video/sound) assignment the following week. You should all complete both assignments. Feel free e-mail me if you would like to switch weeks.
+
+* Your Name [documentation](URL to Documentation), [sketch](URL to Sketch)
