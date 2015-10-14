@@ -25,6 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Paula: I don't quite understand the purpose of the DOM. If I wanted to manage the element within the canvas I would use the js page, and for managing the HTML elements (at a scale) wouldn't I just use the HTML page? Why would we ever want to affect the HTML elements within the js file if not to create a button/slider? @_@
 * Ruta: why do I get the impression of water circles under rectangles when the background is in setup? I understand this is the reason but am not sure why. Also, mousePressed still doesn't work, could we check why?
 * Paula: Is there a way to lead fonts so that they show while using the DOM elements? It works fine if I use the text() function, but not if I try to style it using the DOM. 
+* Lindsey:  Is there a reason it is more useful to put HTML and CSS elements in the Javascript file than having them in their own individual files?  Is there a way to have font from an HTML element put behind an JS element? Can the font style be put together in one style function rather than multiple lines?
 
 #### Add Homework Here
 * name, links
