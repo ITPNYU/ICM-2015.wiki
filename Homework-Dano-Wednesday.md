@@ -198,6 +198,7 @@ function sliderMoved(){
 * Ian -- [sketch] (http://innermountains.com/hell/)
 * Renata -- [documentation](http://www.gauirenata.com/2015/10/14/icm-week-07-dom-arrays/), [sketch] (http://www.gauirenata.com/projects/renatagaui_week07/)
 * Aaron -- [documentation](http://www.aaronmontoyamoraga.com/?p=421), [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_07/)
+* Marcela -- [documentation] (http://itp.marcelanowak.com/blocks/), [sketch] (http://itp.marcelanowak.com/ICM-2015/week_6_blocks/)
 
 ## Week 6 
 
