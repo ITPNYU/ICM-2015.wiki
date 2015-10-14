@@ -38,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mathura: [sketch](http://mathuramg.com/ICMWork/Class7/ClockDial/index.html) , [Blog](http://mathuramg.com/itp/icm/2015/10/11/icm-7.html)
 * Zoe: [sketch](http://www.zoebachman.net/itp/ICM/bachman_week5_withButton/), [blog post](http://www.zoebachman.net/itp/?p=252)
 * Paula: [Fairytale Story](http://www.itp.paulaceballos.com/ICM/6_ICM_Week%206/Fairytale/), [blog post] (http://www.itp.paulaceballos.com/icm-dom/)
+* KC : [sketch] (http://kclathrop.com/ICM/lathrop_week7/)
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
