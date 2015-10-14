@@ -231,3 +231,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Shir David [documentation](http://www.shirdaviditp.com/icm-week-6-piano-sliders/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_06/Piano_06b/) - SPARKLES
 * Ravyn Whitley [sketch](http://www.ravynwhitley.com/week_7/)
 * Christina Choi [documentation] (http://www.itp.christinabc.com/), [sketch] (http://itp.christinabc.com/projects/moonset/)
+* Xiwei Huang [documentation] [sketch] (http://xiweihuang.com/icm/hw/week6dom/)
