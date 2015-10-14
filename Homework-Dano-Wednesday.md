@@ -42,6 +42,8 @@ FOR NEXT WEEKCOMBINES OBJECTS, DATA AND DOM
 
 * I added an image on my 3D box but a 600 pixels image or 1200 pixels is very small but when I tried with a 510 pixels or 1020 pixels it fits perfectly. Is that a p5 bug?
 
+* 1) Is there a way to reload the canvas with a new program chosen by clicking on text you defined in your CSS stylesheet? 2) Do you add hyperlinks in the CSS stylesheet, HTML file, or within the p5 environment? Jesse D
+
 
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
@@ -51,6 +53,7 @@ FOR NEXT WEEKCOMBINES OBJECTS, DATA AND DOM
 * Corbin [Blog Post] (https://corbinordelforever.wordpress.com/2015/10/14/physical-computing-and-icm-week-7-circle-manipulation-linear-color-wheel/), [Please, Tell me what I can do (sketch)]  (http://stevejr.net/corbinordel/colorwheel/) Maybe make a button for each word? -Dan
 * gfunk -- [HSB Saves](http://www.bringyourownlasers.com/ICM/Week_6/MicShapes/), [Dock-You](http://www.bringyourownlasers.com/2015/10/14/week-6-sound-as-color/)
 * Ondina - [documentation] (http://ondinafrate.com/2015/10/14/dom-3d-box/) [sketch] (http://ondinafrate.com/icm/3DBox_Homework_ICM_6/)
+* Jesse D -- [documentation] (http://pancake.wtf/2015/10/14/intro-to-the-dom-library/), [sketch] (http://pancake.wtf/domv4/)
 
 ## Week 6 
 
