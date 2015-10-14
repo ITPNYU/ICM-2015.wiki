@@ -195,7 +195,7 @@ function sliderMoved(){
 * Ondina - [documentation] (http://ondinafrate.com/2015/10/14/dom-3d-box/) [sketch] (http://ondinafrate.com/icm/3DBox_Homework_ICM_6/)
 * Jesse D -- [documentation] (http://pancake.wtf/2015/10/14/intro-to-the-dom-library/), [sketch] (http://pancake.wtf/domv5/)
 * Jesse H -- [documentation] (http://11bsouth.com/?p=158), [sketch] (http://11bsouth.com/SLidersDOM/)
-* Ian -- [documentation] (http://www.innermountains.com/2015/10/14/all-hell-broke-loose/), [sketch] (http://innermountains.com/hell/)
+* Ian -- [documentation] (http://www.innermountains.com/2015/10/14/all-hell-broke-loose/), [sketch] (http://innermountains.com/compmedia/hell/)
 * Renata -- [documentation](http://www.gauirenata.com/2015/10/14/icm-week-07-dom-arrays/), [sketch] (http://www.gauirenata.com/projects/renatagaui_week07/)
 * Aaron -- [documentation](http://www.aaronmontoyamoraga.com/?p=421), [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_07/)
 * Marcela -- [documentation] (http://itp.marcelanowak.com/blocks/), [sketch] (http://itp.marcelanowak.com/ICM-2015/week_6_blocks/)
