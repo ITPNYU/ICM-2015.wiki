@@ -51,6 +51,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Paula: My code is lagging terribly. I'm 99% sure it's because of the font and the fact that there's so many text. I tried separating it into more manageable pieces (and moving the whole text to preload) but that doesn't seem to be working. Is there a way to fix this?
 * Sabrina: I can't have words printed when the submit button is clicked, I don't know why. Is there a way to fix? And how to refer to fonts in css?
 * Dana: How does the capture() work? When I would use the function, 2 videos showed up: one on the canvas and one off the canvas. 
+* Xiqiao: I am still confused about CSS commands to make my page pretty. There are some bugs when I run the game, shut down automatically or can’t shoot a bullet, why was that happened?
 
 #### Add Homework Here
 * name, links
