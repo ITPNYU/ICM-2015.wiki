@@ -128,6 +128,7 @@ function NewsItem(x, y, data) {
 * Eve: What are the advantages of creating DOM elements in the p5 editor as opposed to html and css directly?
     - Kind of the same advantage of drawing in the second week vs the first week.  It can be tedious to write out all the HTML for a lot of elements.  Also if the elements are going to change, better to create them in code than hard code them in html.
 * When creating a button with an image, where is the triggering range for the callback located?  It seemed like some of the buttons I created I had to click on the image a bit before I hit the place where the callback function would launch. -- jason
+* I added images in html file and it worked pretty well on my local laptop. But when I uploaded everything onto cyberduck, these images don't display at all. Why and how to fix? --Yan
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
 * Satbir -- [documentation](http://www.ssmultani.com/2015/10/13/icm-starting-dom/), [sketch](http://www.ssmultani.com/ICM/hw_wk_6/)
