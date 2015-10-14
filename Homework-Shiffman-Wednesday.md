@@ -71,7 +71,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Cristina: [sketch] (ccannella.com/ICMweek6_paint)
 * Dana: [sketches] (http://www.blondishmoment.com/icm/DOM%20Element%20Assignment/), [blog post] (http://www.blondishmoment.com/category/icm/)
 * Xiqiao: [game] (http://zhouxiqiao.com/itp/icm/07/bullet/),[blog post] (http://www.zhouxiqiao.com/?p=161)
-* Serena: [sketch] (http://serenaparr.com/projects/dogs/), [blog] (http://serenaparr.com/itp/2015/10/14/icm-week-6/)
+* Serena: [audio sketch] (http://serenaparr.com/projects/dogs/), [blog] (http://serenaparr.com/itp/2015/10/14/icm-week-6/)
 
 
 ## Week 5
