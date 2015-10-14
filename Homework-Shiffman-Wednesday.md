@@ -29,6 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * KC: If I'm using strings in an array to display text, is there a way to control the text inside? For example, change the location or size of the text?
 * Zoe: One thing I'm not entirely sure about is how to create different styles and formatting with DOM. Is that done within the HTML portion or is that also in the p5.js script? I'm a bit confused as to where certain code elements are supposed to go. 
 * Paula: My code is lagging terribly. I'm 99% sure it's because of the font and the fact that there's so many text. I tried separating it into more manageable pieces (and moving the whole text to preload) but that doesn't seem to be working. Is there a way to fix this?
+* Sabrina: I can't have words printed when the submit button is clicked, I don't know why. Is there a way to fix? And how to refer to fonts in css?
 
 #### Add Homework Here
 * name, links
