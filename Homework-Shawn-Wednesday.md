@@ -204,7 +204,7 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Francesca Rodriguez -- [sketch] http://www.franrodriguezsawaya.com/ICM/Fran_w5/
 * Ravyn Whitley -- I did not have success this week :(. [documentation](http://www.ravynwhitley.com/category/icm/)
 
-## Week 7
+## Week 6
 
 * READ AND WATCH
   - Chapter 13 in Getting Started with P5.js
@@ -232,3 +232,4 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Ravyn Whitley [sketch](http://www.ravynwhitley.com/week_7/)
 * Christina Choi [documentation] (http://www.itp.christinabc.com/), [sketch] (http://itp.christinabc.com/projects/moonset/)
 * Xiwei Huang [documentation] [sketch] (http://xiweihuang.com/icm/hw/week6dom/)
+* Wangshu Sun [documentation] (http://www.sunwangshu.com/2015/10/14/week-06-a-hymmnos-transcriber/), [sketch] (http://sunwangshu.com/projects/fall-2015/icm/week06/) - Hymmnos transcriber
