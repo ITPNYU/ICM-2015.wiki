@@ -129,7 +129,7 @@ function NewsItem(x, y, data) {
     - Kind of the same advantage of drawing in the second week vs the first week.  It can be tedious to write out all the HTML for a lot of elements.  Also if the elements are going to change, better to create them in code than hard code them in html.
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
-
+* Satbir -- [documentation](http://www.ssmultani.com/2015/10/13/icm-starting-dom/), [sketch](www.ssmultani.com/ICM/hw_wk_6/)
 ## Week 6 
 
 EXAMPLE FROM CLASS
@@ -205,7 +205,7 @@ function Circle(x, y){
     - Jess - Jesse H
     - Gustavo - Renata
     - [Aaron] (http://www.aaronmontoyamoraga.com/?p=362) - [Eve,documentation] (http://itpblog.evejweinberg.com/2015/10/06/collaboration-icm-week5/) [E&A sketch] (http://itpblog.evejweinberg.com/Homework/collab_v3/)
-    - Satbir - Ondina [sketch] (http://ondinafrate.com/icm/Ondina&Satbir/) [sketch2]  (www.ssmultani.com/ICM/mytakeonondinacode)
+    - Satbir - Ondina [sketch] (http://ondinafrate.com/icm/Ondina&Satbir/) [sketch2]  (www.ssmultani.com/ICM/mytakeonondinacode/)
     - Osama - Corbin
     - Jordan - JD
     - Marcela - Ian
