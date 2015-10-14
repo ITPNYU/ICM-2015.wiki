@@ -127,9 +127,11 @@ function NewsItem(x, y, data) {
     -  A call back is where you arrange for your program to alert you by calling one of your functions in the future when something happens (eg user input, receive communication) .
 * Eve: What are the advantages of creating DOM elements in the p5 editor as opposed to html and css directly?
     - Kind of the same advantage of drawing in the second week vs the first week.  It can be tedious to write out all the HTML for a lot of elements.  Also if the elements are going to change, better to create them in code than hard code them in html.
+* When creating a button with an image, where is the triggering range for the callback located?  It seemed like some of the buttons I created I had to click on the image a bit before I hit the place where the callback function would launch. -- jason
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
 * Satbir -- [documentation](http://www.ssmultani.com/2015/10/13/icm-starting-dom/), [sketch](http://www.ssmultani.com/ICM/hw_wk_6/)
+* Jason -- [documentation] (http://www.jasonbeck.info/2015/10/13/dom-library/), [sketch] (http://www.jasonbeck.info/ICM_Projects/WebCamDomV3/)
 
 
 
