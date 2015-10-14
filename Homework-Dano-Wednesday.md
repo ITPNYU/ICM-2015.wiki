@@ -47,7 +47,7 @@ FOR NEXT WEEKCOMBINES OBJECTS, DATA AND DOM
 * Yan --[documentation](http://www.yanzpro.com/?p=426),[sketch](http://yanzpro.com/new_website/)
 * Corbin [Blog Post] (https://corbinordelforever.wordpress.com/2015/10/14/physical-computing-and-icm-week-7-circle-manipulation-linear-color-wheel/), [Please, Tell me what I can do (sketch)] (http://stevejr.net/corbinordel/colorwheel/)
 * gfunk -- [HSB Saves](http://www.bringyourownlasers.com/ICM/Week_6/MicShapes/), [Dock-You](http://www.bringyourownlasers.com/2015/10/14/week-6-sound-as-color/)
-* Ondina - [documentation] [sketch] (http://ondinafrate.com/icm/3DBox_Homework_ICM_6/)
+* Ondina - [documentation] (http://ondinafrate.com/2015/10/14/dom-3d-box/) [sketch] (http://ondinafrate.com/icm/3DBox_Homework_ICM_6/)
 
 ## Week 6 
 
