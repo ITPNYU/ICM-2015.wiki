@@ -169,14 +169,21 @@ function sliderMoved(){
 ```
 
 * I added an image on my 3D box but a 600 pixels image or 1200 pixels is very small but when I tried with a 510 pixels or 1020 pixels it fits perfectly. Is that a p5 bug?
+    - don't know about that.
 
 * 1) Is there a way to reload the canvas with a new program chosen by clicking on text you defined in your CSS stylesheet? 2) Do you add hyperlinks in the CSS stylesheet, HTML file, or within the p5 environment? Jesse D
+    - you can put a link to another program in the html (not css) and if they click on it, it will go there.
+    - in html or p5 you can add links.  the ones in p5 can be more dynamically added
+
 
 * How can I make a DOM text outside the canvas to load over and over again (like when we put a text inside the canvas? code bellow:
+```
   var text = createP(cor1);
   text.position(360, 525);
   text.id("texto");
 -- Renata
+```
+    - Maybe in draw put text.value(someValue);
 
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
