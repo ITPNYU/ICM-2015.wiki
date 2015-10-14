@@ -129,7 +129,7 @@ function NewsItem(x, y, data) {
     - Kind of the same advantage of drawing in the second week vs the first week.  It can be tedious to write out all the HTML for a lot of elements.  Also if the elements are going to change, better to create them in code than hard code them in html.
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
-* Satbir -- [documentation](http://www.ssmultani.com/2015/10/13/icm-starting-dom/), [sketch](www.ssmultani.com/ICM/hw_wk_6/)
+* Satbir -- [documentation](http://www.ssmultani.com/2015/10/13/icm-starting-dom/), [sketch](http://www.ssmultani.com/ICM/hw_wk_6/)
 
 
 
