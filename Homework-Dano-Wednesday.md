@@ -156,6 +156,17 @@ function NewsItem(x, y, data) {
    - Did your upload the images into a folder in the same position relative to the html and js?
 
 * I heard I can insert something like mousePressed into a dom object like a slider - this sounds too good to be true? -- Corbin
+   - use mouseMoved with a slider
+```
+var slider
+function setup() {
+  slider = createSlider(0,10,5);
+  slider.mouseMoved(sliderMoved);
+}
+function sliderMoved(){
+  print (slider.value());
+}
+```
 
 * I added an image on my 3D box but a 600 pixels image or 1200 pixels is very small but when I tried with a 510 pixels or 1020 pixels it fits perfectly. Is that a p5 bug?
 
