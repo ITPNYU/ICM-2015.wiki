@@ -131,6 +131,7 @@ function NewsItem(x, y, data) {
 * I added images in html file and it worked pretty well on my local laptop. But when I uploaded everything onto cyberduck, these images don't display at all. Why and how to fix? --Yan
 *I heard I can insert something like mousePressed into a dom object like a slider - this sounds too good to be true?
 -Corbin
+* I added an image on my 3D box but a 600 pixels image or 1200 pixels is very small but when I tried with a 510 pixels or 1020 pixels it fits perfectly. Is that a p5 bug?
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
 * Satbir -- [documentation](http://www.ssmultani.com/2015/10/13/icm-starting-dom/), [sketch](http://www.ssmultani.com/ICM/hw_wk_6/)
