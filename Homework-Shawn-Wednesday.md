@@ -228,7 +228,7 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Leslie Ruckman [documentation](http://www.leslieruckman.com/hypnodisc-color-wheel/), [sketch](http://leslieruckman.com/projects/ruckman_week6/)
 * Kevin Stirnweis [documentation](http://www.itp.kevings.com/a-crappy-photobooth/), [sketch](http://www.itp.kevings.com/actfast/) - this isn't working for me :/
 * EunJee Kim [documentation](http://eunjee-kim.com/2015/10/14/sparkles/), [sketch](http://eunjee-kim.com/Sparkle/) - SPARKLES
-* Shir David [documentation](http://www.shirdaviditp.com/icm-week-6-piano-sliders/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_06/Piano_06b/) - SPARKLES
+* Shir David [documentation](http://www.shirdaviditp.com/icm-week-6-piano-sliders/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_06/Piano_06b/)
 * Ravyn Whitley [sketch](http://www.ravynwhitley.com/week_7/)
 * Christina Choi [documentation] (http://www.itp.christinabc.com/), [sketch] (http://itp.christinabc.com/projects/moonset/)
 * Xiwei Huang [documentation] [sketch] (http://xiweihuang.com/icm/hw/week6dom/)
