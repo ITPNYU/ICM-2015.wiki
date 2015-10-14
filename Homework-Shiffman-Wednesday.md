@@ -61,7 +61,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Mathura: [sketch](http://mathuramg.com/ICMWork/Class7/ClockDial/index.html) , [Blog](http://mathuramg.com/itp/icm/2015/10/11/icm-7.html)
 * Zoe: [sketch](http://www.zoebachman.net/itp/ICM/bachman_week5_withButton/), [blog post](http://www.zoebachman.net/itp/?p=252)
 * Paula: [Fairytale Story](http://www.itp.paulaceballos.com/ICM/6_ICM_Week%206/Fairytale/), [blog post] (http://www.itp.paulaceballos.com/icm-dom/)
-* KC : [sketch] (http://kclathrop.com/ICM/lathrop_week7/)
+* KC : [sketch] (http://kclathrop.com/ICM/lathrop_week7/), [blog] (http://kclathrop.com/dom-what-are-you/)
 * Sabrina : [sketch] (http://sabrinaaa.com/ICM_Week_7/)
 * Soyeon : [sketch] (http://soyeonchung.net/icm_week07/)
 * Sneaky Chino: [The Greatest Show on Earth] (http://itp.chino.kim/icm/06_freakshow)
