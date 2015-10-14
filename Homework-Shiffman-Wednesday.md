@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * name, links
 * Ruta: [sketch](http://itpruta.com/ICM/w7_homework3/), [blog post] (http://www.itpruta.com/week7-homework-playing-with-dom/)
 * Lindsey: [sketch](http://www.itp.lindseyfrances.com/Week7/w8_assignment/), [blog post] (http://www.itp.lindseyfrances.com/2015/10/14/icm-week-7-dom/)
+* Michelle: [icm X applications](http://techaboom.com/icmXapplications/), [Blog Post] (http://www.techaboom.com/dom-getting-html-css-and-javascript-together/)
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
