@@ -199,6 +199,7 @@ function sliderMoved(){
 * Renata -- [documentation](http://www.gauirenata.com/2015/10/14/icm-week-07-dom-arrays/), [sketch] (http://www.gauirenata.com/projects/renatagaui_week07/)
 * Aaron -- [documentation](http://www.aaronmontoyamoraga.com/?p=421), [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_07/)
 * Marcela -- [documentation] (http://itp.marcelanowak.com/blocks/), [sketch] (http://itp.marcelanowak.com/ICM-2015/week_6_blocks/)
+* Jordan -- [documentation[ (http://jordanfrand.com/2015/10/14/playing-with-dom/), [sketch] (http://jordanfrand.com/play%20with%20your%20own%20hair%20%20no%20mirror/)
 
 ## Week 6 
 
