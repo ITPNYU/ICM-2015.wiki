@@ -25,6 +25,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 
 #### Add Homework Here
 **Section 2 (12:10pm to 2:40pm)**
+* Nicole He - [The Beautifying Mirror](http://nicole.pizza/itp/icm/week7-the-beautifying-mirror/), [documentation](http://nicole.pizza/itp/2015/10/14/icm-week-7-the-beautifying-mirror/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Jamie Charry - [sketch1](http://itp.jcharry.com/albers) , [sketch2](http://itp.jcharry.com/cardMatch) , [documentation](http://itp.jcharry.com/playing-with-the-dom/)
