@@ -182,7 +182,7 @@ function sliderMoved(){
 * gfunk -- [HSB Saves](http://www.bringyourownlasers.com/ICM/Week_6/MicShapes/), [Dock-You](http://www.bringyourownlasers.com/2015/10/14/week-6-sound-as-color/)
 * Ondina - [documentation] (http://ondinafrate.com/2015/10/14/dom-3d-box/) [sketch] (http://ondinafrate.com/icm/3DBox_Homework_ICM_6/)
 * Jesse D -- [documentation] (http://pancake.wtf/2015/10/14/intro-to-the-dom-library/), [sketch] (http://pancake.wtf/domv4/)
-* Jesse D -- [documentation] (http://11bsouth.com/?p=158), [sketch] (http://11bsouth.com/SLidersDOM/)
+* Jesse H -- [documentation] (http://11bsouth.com/?p=158), [sketch] (http://11bsouth.com/SLidersDOM/)
 
 ## Week 6 
 
