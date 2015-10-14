@@ -50,6 +50,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Zoe: One thing I'm not entirely sure about is how to create different styles and formatting with DOM. Is that done within the HTML portion or is that also in the p5.js script? I'm a bit confused as to where certain code elements are supposed to go. 
 * Paula: My code is lagging terribly. I'm 99% sure it's because of the font and the fact that there's so many text. I tried separating it into more manageable pieces (and moving the whole text to preload) but that doesn't seem to be working. Is there a way to fix this?
 * Sabrina: I can't have words printed when the submit button is clicked, I don't know why. Is there a way to fix? And how to refer to fonts in css?
+* Dana: How does the capture() work? When I would use the function, 2 videos showed up: one on the canvas and one off the canvas. 
 
 #### Add Homework Here
 * name, links
@@ -66,6 +67,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Melanie: [sketch] (http://artdelicorp.com/Homework/SHIFFMAN_CLASS_FRIKI/), [blog post] (http://www.artdelicorp.com/2015/10/14/shiffman_class_friki/)
 * Emmanuel: [sketch] (http://emmanuelklein.com/classes/icm/hearts/), [blog post] (http://www.emmanuelklein.com/?p=178)
 * Cristina: [sketch] (ccannella.com/ICMweek6_paint)
+* Dana: [sketches] (http://www.blondishmoment.com/icm/DOM%20Element%20Assignment/)
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
