@@ -204,7 +204,7 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Francesca Rodriguez -- [sketch] http://www.franrodriguezsawaya.com/ICM/Fran_w5/
 * Ravyn Whitley -- I did not have success this week :(. [documentation](http://www.ravynwhitley.com/category/icm/)
 
-## Week 6
+## Week 7
 
 * READ AND WATCH
   - Chapter 13 in Getting Started with P5.js
@@ -233,3 +233,21 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 * Christina Choi [documentation] (http://www.itp.christinabc.com/), [sketch] (http://itp.christinabc.com/projects/moonset/)
 * Xiwei Huang [documentation] [sketch] (http://xiweihuang.com/icm/hw/week6dom/)
 * Wangshu Sun [documentation] (http://www.sunwangshu.com/2015/10/14/week-06-a-hymmnos-transcriber/), [sketch] (http://sunwangshu.com/projects/fall-2015/icm/week06/) - Hymmnos transcriber
+
+## Week 8
+* READ AND WATCH
+  - Getting Started with p5.js - chapter 12
+  - [Tutorial about data](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+  - [Tutorial about data from Shiffman's Text A to Z class](http://shiffman.github.io/A2Z-F15/week4/notes.html) - beware, has some advanced materials.
+  - Ideas and inspiration
+     - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
+     - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
+
+* DO
+  - Create a sketch that uses an external data source.  Here are some ideas:
+    - Track any data over the course of a few days (exercise, sleep, computer use, emails sent, emails read, phone usage, eating, etc.).  Create a JSON file with the data and visualize the results.
+    - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
+    - Gather data from a Google Form/Spreadsheet and use in a sketch.
+
+### Add Link Your Homework
+Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "media" (video/sound) assignment the following week. You should all complete both assignments. Feel free e-mail me if you would like to switch weeks.
