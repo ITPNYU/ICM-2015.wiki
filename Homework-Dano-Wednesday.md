@@ -172,6 +172,11 @@ function sliderMoved(){
 
 * 1) Is there a way to reload the canvas with a new program chosen by clicking on text you defined in your CSS stylesheet? 2) Do you add hyperlinks in the CSS stylesheet, HTML file, or within the p5 environment? Jesse D
 
+* How can I make a DOM text outside the canvas to load over and over again (like when we put a text inside the canvas? code bellow:
+  var text = createP(cor1);
+  text.position(360, 525);
+  text.id("texto");
+-- Renata
 
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
@@ -184,6 +189,7 @@ function sliderMoved(){
 * Jesse D -- [documentation] (http://pancake.wtf/2015/10/14/intro-to-the-dom-library/), [sketch] (http://pancake.wtf/domv5/)
 * Jesse H -- [documentation] (http://11bsouth.com/?p=158), [sketch] (http://11bsouth.com/SLidersDOM/)
 * Ian -- [sketch] (http://innermountains.com/hell/)
+* Renata -- [documentation](http://www.gauirenata.com/2015/10/14/icm-week-07-dom-arrays/), [sketch] (http://www.gauirenata.com/projects/renatagaui_week07/)
 
 ## Week 6 
 
