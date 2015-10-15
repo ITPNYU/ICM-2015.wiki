@@ -22,7 +22,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 
 #### Questions ([example questions](Example-Questions))
 * Post your question here
-
+* I try to draw an ellipse on the canvas, before do that I used the createImage to draw an image also located in the canvas, however, the ellipse just be cover by the image and I want to know why? --Melody
 #### Add Homework Here
 **Section 2 (12:10pm to 2:40pm)**
 * Nicole He - [The Beautifying Mirror](http://nicole.pizza/itp/icm/week7-the-beautifying-mirror/) (only works in Chrome I think?), [documentation](http://nicole.pizza/itp/2015/10/14/icm-week-7-the-beautifying-mirror/)
