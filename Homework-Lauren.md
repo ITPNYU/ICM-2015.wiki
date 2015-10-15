@@ -87,7 +87,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Jed Watson - [documentation](http://www.jeddwatson.com/2015/10/15/week-6-dom-documentation/), [sketch](http://jeddwatson.com/Projects%20ICM/Week%206/10_14)
 * David Lockard -[sketch](http://www.davidlockard.net/projects/collage/), [documentation](http://www.davidlockard.net/computationalmedia/dom-collage/#more-127)
 * Jared Friedman [documentation] (http://www.gemuse.org/2015/10/15/ugly-ugly-ugly-code/), [sketch] (http://www.gemuse.org/PartyTime/)
-* Becca Ricks - [sketch1](http://rebecca-ricks.com/blog/Donald%20Trump%20does%20haikus/)
+* Becca Ricks - [sketch1](http://rebecca-ricks.com/blog/Donald%20Trump%20does%20haikus/), [sketch2](http://rebecca-ricks.com/blog/Photobooth/) - [documentation](http://rebecca-ricks.com/2015/10/15/the-photobooth-an-interactive-film-using-p5-dom/)
 * Jamie Ruddy - [sketch1](http://jamieruddyitp.com/projects/ICM/QuincyWarhol/) , [sketch2](http://jamieruddyitp.com/projects/ICM/Rainbow%20Spiral/) , [documentation1](http://jamieruddyitp.com/?p=235), [documentation2] (http://jamieruddyitp.com/?p=262)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/photoCube/), [documentation](http://www.itp.jasminesoltani.com/)
 
