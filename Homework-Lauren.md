@@ -30,7 +30,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Yiting Liu-[Sketch](http://yitingliu.com/icm/week7_dom%20practice/)
 * Fengyi Zhu - [Red](http://fengyizhu.com/project/Red/),[Blue](http://fengyizhu.com/project/Blue/),[Pink](http://fengyizhu.com/project/Pink/)
 * Quest Kennelly - [Sketch and Documentation](http://www.questkennelly.com/index.php/icm-2/)
-* Katie Temrowski - [Sketch](http://www.katietworks.com/ICM_NightSky/), []Documentation} (http://www.katietworks.com/icm-learning-dom/)
+* Katie Temrowski - [Sketch](http://www.katietworks.com/ICM_NightSky/), [Documentation] (http://www.katietworks.com/icm-learning-dom/)
 
 
 **Section 4 (3:20pm to 5:50pm)**
