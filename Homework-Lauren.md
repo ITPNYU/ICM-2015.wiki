@@ -81,6 +81,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Kylin Che - [Sketch](http://kylinsays.com/projects/1/)
 *Isabel Donlon - [Documentation](http://www.isabel-donlon.com/blob/2015/10/15/dom-days/)
 * Xuhui Xu - [Sketch](http://www.alexxu1992.com/icm/assignments/6.The%20scene/)
+* Esther Hersh - [Sketch](http://estherhershitp.com/guitar/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Jamie Charry - [sketch1](http://itp.jcharry.com/albers) , [sketch2](http://itp.jcharry.com/cardMatch) , [documentation](http://itp.jcharry.com/playing-with-the-dom/)
