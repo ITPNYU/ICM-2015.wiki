@@ -10,6 +10,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 This week and next are mini-projects that you can consider trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week.
 
+### APIs that might be interesting
+* [ProgrammableWeb](http://www.programmableweb.com/)
+* http://en.wikipedia.org/wiki/List_of_open_APIs
+* https://gist.github.com/afeld/4952991
+* OpenWeatherMap - http://openweathermap.org/API
+* NYTimes - http://developer.nytimes.com/
+* The Guardian - http://www.theguardian.com/open-platform
+* flickr - https://www.flickr.com/services/api/
+* MTA - http://web.mta.info/developers/developer-data-terms.html#data
+* Foursquare - https://developer.foursquare.com/
+* Sunlight Foundation - http://sunlightfoundation.com/api/
+* [apievangelist.com/](http://apievangelist.com/)
+* [Museum APIs list](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
+* [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
+
 ## Week 7
 
 1. Create a webpage that extends beyond the canvas, using p5.dom.js. You are welcome to incorporate other javascript libraries as well if you're feeling ambitious. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.
