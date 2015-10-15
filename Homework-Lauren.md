@@ -29,6 +29,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Peiyu Luo - [Sketch](http://www.peiyu-luo.com/Projects/ICM-Week6/)
 * Yiting Liu-[Sketch](http://yitingliu.com/icm/week7_dom%20practice/)
 * Fengyi Zhu - [Red](http://fengyizhu.com/project/Red/),[Blue](http://fengyizhu.com/project/Blue/),[Pink](http://fengyizhu.com/project/Pink/)
+* Quest Kennelly - [Sketch and Documentation](http://www.questkennelly.com/index.php/icm-2/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Jamie Charry - [sketch1](http://itp.jcharry.com/albers) , [sketch2](http://itp.jcharry.com/cardMatch) , [documentation](http://itp.jcharry.com/playing-with-the-dom/)
