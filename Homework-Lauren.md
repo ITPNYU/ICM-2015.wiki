@@ -23,9 +23,8 @@ This week and next are mini-projects that you can consider trial runs for a fina
   - Getting Started with p5.js - chapter 12
   - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
   - [Tutorial about data 2](http://shiffman.github.io/A2Z-F15/week4/notes.html) - this one comes from the A to Z class and has some materials out of scope of our class.
-  - Ideas and inspiration
-     - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
-     - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
+  - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
+  - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
 
 #### APIs that might be interesting
