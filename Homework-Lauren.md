@@ -72,7 +72,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 **Section 2 (12:10pm to 2:40pm)**
 * Nicole He - [The Beautifying Mirror](http://nicole.pizza/itp/icm/week7-the-beautifying-mirror/) (only works in Chrome I think?), [documentation](http://nicole.pizza/itp/2015/10/14/icm-week-7-the-beautifying-mirror/)
 * Peiyu Luo - [Sketch](http://www.peiyu-luo.com/Projects/ICM-Week6/)
-* Yiting Liu-[Sketch](http://yitingliu.com/icm/week7_dom%20practice/)
+* Yiting Liu-[Sketch](http://yitingliu.com/icm/week7_dom)
 * Fengyi Zhu - [Red](http://fengyizhu.com/project/Red/),[Blue](http://fengyizhu.com/project/Blue/),[Pink](http://fengyizhu.com/project/Pink/)
 * Quest Kennelly - [Sketch and Documentation](http://www.questkennelly.com/index.php/icm-2/)
 * Katie Temrowski - [Sketch](http://www.katietworks.com/ICM_NightSky/), [Documentation] (http://www.katietworks.com/icm-learning-dom/)
