@@ -67,6 +67,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 #### Questions ([example questions](Example-Questions))
 * Post your question here
 * I try to draw an ellipse on the canvas, before do that I used the createImage to draw an image also located in the canvas, however, the ellipse just be cover by the image and I want to know why? --Melody
+*How do I get rid of the words "The canvas below is absolute positioned"?? - Sunnie
 
 #### Add Homework Here
 **Section 2 (12:10pm to 2:40pm)**
@@ -91,6 +92,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Becca Ricks - [sketch1](http://rebecca-ricks.com/blog/Donald%20Trump%20does%20haikus/), [sketch2](http://rebecca-ricks.com/blog/Photobooth/) - [documentation](http://rebecca-ricks.com/2015/10/15/the-photobooth-an-interactive-film-using-p5-dom/)
 * Jamie Ruddy - [sketch1](http://jamieruddyitp.com/projects/ICM/QuincyWarhol/) , [sketch2](http://jamieruddyitp.com/projects/ICM/Rainbow%20Spiral/) , [documentation1](http://jamieruddyitp.com/?p=235), [documentation2] (http://jamieruddyitp.com/?p=262)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/photoCube/), [documentation](http://www.itp.jasminesoltani.com/)
+* Sunnie We - [sketch] (http://sunniewe.com/butt%203/)
 * Wipawe Sirikolkarn - [sketch](http://www.neon-sense.com/projects/EndlessEmail/)
 ## Week 5
 
