@@ -28,7 +28,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Nicole He - [The Beautifying Mirror](http://nicole.pizza/itp/icm/week7-the-beautifying-mirror/) (only works in Chrome I think?), [documentation](http://nicole.pizza/itp/2015/10/14/icm-week-7-the-beautifying-mirror/)
 * Peiyu Luo - [Sketch](http://www.peiyu-luo.com/Projects/ICM-Week6/)
 * Yiting Liu-[Sketch](http://yitingliu.com/icm/week7_dom%20practice/)
-* Fengyi Zhu - [Red](http://http://fengyizhu.com/project/Red/),[Blue](http://http://fengyizhu.com/project/Blue/),[Pink](http://http://fengyizhu.com/project/Pink/)
+* Fengyi Zhu - [Red](http://fengyizhu.com/project/Red/),[Blue](http://fengyizhu.com/project/Blue/),[Pink](http://fengyizhu.com/project/Pink/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Jamie Charry - [sketch1](http://itp.jcharry.com/albers) , [sketch2](http://itp.jcharry.com/cardMatch) , [documentation](http://itp.jcharry.com/playing-with-the-dom/)
