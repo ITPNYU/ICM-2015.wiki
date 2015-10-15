@@ -92,9 +92,8 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Becca Ricks - [sketch1](http://rebecca-ricks.com/blog/Donald%20Trump%20does%20haikus/), [sketch2](http://rebecca-ricks.com/blog/Photobooth/) - [documentation](http://rebecca-ricks.com/2015/10/15/the-photobooth-an-interactive-film-using-p5-dom/)
 * Jamie Ruddy - [sketch1](http://jamieruddyitp.com/projects/ICM/QuincyWarhol/) , [sketch2](http://jamieruddyitp.com/projects/ICM/Rainbow%20Spiral/) , [documentation1](http://jamieruddyitp.com/?p=235), [documentation2] (http://jamieruddyitp.com/?p=262)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/photoCube/), [documentation](http://www.itp.jasminesoltani.com/)
-* Sunnie We - [sketch] (http://sunniewe.com/butt%203/)
+* Sunnie We - [sketch] (http://sunniewe.com/butt%203/), [documentation] (http://www.sunniewe.com/p5-js-dom-assignment/)
 * Wipawe Sirikolkarn - [sketch](http://www.neon-sense.com/projects/EndlessEmail/)
-* Jenn Tis - [sketch] (http://jennifertis.com/ICM_Week7_WIP/) (work in progress)
 ## Week 5
 
 * [Videos 6.1-6.5](https://vimeo.com/channels/learningp5js/141211396) cover more about objects, arrays, and the constructor function.
