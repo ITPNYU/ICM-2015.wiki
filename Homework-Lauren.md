@@ -94,6 +94,8 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/photoCube/), [documentation](http://www.itp.jasminesoltani.com/)
 * Sunnie We - [sketch] (http://sunniewe.com/butt%203/), [documentation] (http://www.sunniewe.com/p5-js-dom-assignment/)
 * Wipawe Sirikolkarn - [sketch](http://www.neon-sense.com/projects/EndlessEmail/)
+
+
 ## Week 5
 
 * [Videos 6.1-6.5](https://vimeo.com/channels/learningp5js/141211396) cover more about objects, arrays, and the constructor function.
