@@ -96,6 +96,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Wipawe Sirikolkarn - [sketch](http://www.neon-sense.com/projects/EndlessEmail/)
 * Jenn Tis - [sketch](http://jennifertis.com/ICM_Week7_WIP/) (work in progress)
 * Anne Goodfriend - [sketch1](http://annekgoodfriend.com/icm/Color%20Mode%20with%20buttons%203/), [sketch2](http://annekgoodfriend.com/icm/RGB%20W%20LABELS%202/), [documentation] (http://annekgoodfriend.com/rgb-and-p5js-hue-saturation-color/)
+* Kritchaya Twitchsri - [sketch] (http://ppaperplane.com/ICM/pastelrainbow), [documentation] (coming up)
 
 ## Week 5
 
