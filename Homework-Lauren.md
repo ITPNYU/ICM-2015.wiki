@@ -8,7 +8,25 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 8
 
-This week and next are mini-projects that you can consider trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week.
+This week and next are mini-projects that you can consider trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
+
+1. Create a sketch that uses an external data source.  You can present in class using your laptop or put your sketch online.  Here are some ideas:
+    - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
+    - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
+    - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
+    - Gather data from a google spreadsheet and use in a sketch.
+
+2. Create a blog post documenting your work. __Also include two links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.__
+
+3. READ AND WATCH (optional):
+  - Videos to come!
+  - Getting Started with p5.js - chapter 12
+  - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+  - [Tutorial about data 2](http://shiffman.github.io/A2Z-F15/week4/notes.html) - this one comes from the A to Z class and has some materials out of scope of our class.
+  - Ideas and inspiration
+     - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
+     - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
+
 
 ### APIs that might be interesting
 * [ProgrammableWeb](http://www.programmableweb.com/)
