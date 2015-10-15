@@ -39,6 +39,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * David Lockard -[sketch](http://www.davidlockard.net/projects/collage/), [documentation](http://www.davidlockard.net/computationalmedia/dom-collage/#more-127)
 * Jared Friedman [documentation] (http://www.gemuse.org/2015/10/15/ugly-ugly-ugly-code/), [sketch] (http://www.gemuse.org/PartyTime/)
 * Becca Ricks - [sketch1](http://rebecca-ricks.com/blog/Donald%20Trump%20does%20haikus/)
+* Jamie Ruddy - [sketch1](http://jamieruddyitp.com/projects/ICM/QuincyWarhol/) , [sketch2](http://jamieruddyitp.com/projects/ICM/Rainbow%20Spiral/) , [documentation1](http://jamieruddyitp.com/?p=235), [documentation2] (http://jamieruddyitp.com/?p=262)
 
 
 ## Week 5
