@@ -18,7 +18,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - Create a webpage that extends beyond the canvas, using p5.dom.js. You are welcome to incorporate other javascript libraries as well if you're feeling ambitious. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.
 
 #### Questions ([example questions](Example-Questions))
-* Post your question here
+* What's the difference between attribute and style? I wasn't able to use them interchangeably but I couldn't figure out the rules for them. Also, how do I clear the page and then put a new div on top? Lastly, how can I apply style to multiple things without having to copy and paste? (Jasmine)
 
 #### Add Homework Here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
