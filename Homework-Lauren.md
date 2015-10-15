@@ -43,7 +43,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Jared Friedman [documentation] (http://www.gemuse.org/2015/10/15/ugly-ugly-ugly-code/), [sketch] (http://www.gemuse.org/PartyTime/)
 * Becca Ricks - [sketch1](http://rebecca-ricks.com/blog/Donald%20Trump%20does%20haikus/)
 * Jamie Ruddy - [sketch1](http://jamieruddyitp.com/projects/ICM/QuincyWarhol/) , [sketch2](http://jamieruddyitp.com/projects/ICM/Rainbow%20Spiral/) , [documentation1](http://jamieruddyitp.com/?p=235), [documentation2] (http://jamieruddyitp.com/?p=262)
-
+* Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/photoCube/), [documentation](http://www.itp.jasminesoltani.com/)
 
 ## Week 5
 
