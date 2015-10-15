@@ -33,6 +33,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Quest Kennelly - [Sketch and Documentation](http://www.questkennelly.com/index.php/icm-2/)
 * Katie Temrowski - [Sketch](http://www.katietworks.com/ICM_NightSky/), [Documentation] (http://www.katietworks.com/icm-learning-dom/)
 * Yue(Melody) Hu - [Sketch](http://anyemelody.com/ICM/sixthwork/)
+* Yuli Cai - [Sketch](http://caiyuli.com/projects/icm_w6/)
 
 
 **Section 4 (3:20pm to 5:50pm)**
