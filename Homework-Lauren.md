@@ -31,6 +31,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Jamie Charry - [sketch1](http://itp.jcharry.com/albers) , [sketch2](http://itp.jcharry.com/cardMatch) , [documentation](http://itp.jcharry.com/playing-with-the-dom/)
 * Jed Watson - [documentation](http://www.jeddwatson.com/2015/10/15/week-6-dom-documentation/), [sketch](http://jeddwatson.com/Projects%20ICM/Week%206/10_14)
 * David Lockard -[sketch](http://www.davidlockard.net/projects/collage/)
+* Jared Friedman [documentation] (http://www.gemuse.org/2015/10/15/ugly-ugly-ugly-code/), [sketch] (http://www.gemuse.org/PartyTime/)
 
 
 ## Week 5
