@@ -87,6 +87,7 @@ This week and next are mini-projects that you can consider trial runs for a fina
 **Section 4 (3:20pm to 5:50pm)**
 * Jamie Charry - [sketch1](http://itp.jcharry.com/albers) , [sketch2](http://itp.jcharry.com/cardMatch) , [documentation](http://itp.jcharry.com/playing-with-the-dom/)
 * Jed Watson - [documentation](http://www.jeddwatson.com/2015/10/15/week-6-dom-documentation/), [sketch](http://jeddwatson.com/Projects%20ICM/Week%206/10_14)
+* Daniel Silber-Baker - [sketch](http://www.languagerecreation.com/Week7ICMProjectICMHype/)
 * David Lockard -[sketch](http://www.davidlockard.net/projects/collage/), [documentation](http://www.davidlockard.net/computationalmedia/dom-collage/#more-127)
 * Jared Friedman [documentation] (http://www.gemuse.org/2015/10/15/ugly-ugly-ugly-code/), [sketch] (http://www.gemuse.org/PartyTime/)
 * Becca Ricks - [sketch1](http://rebecca-ricks.com/blog/Donald%20Trump%20does%20haikus/), [sketch2](http://rebecca-ricks.com/blog/Photobooth/) - [documentation](http://rebecca-ricks.com/2015/10/15/the-photobooth-an-interactive-film-using-p5-dom/)
