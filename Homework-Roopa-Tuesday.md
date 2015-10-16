@@ -30,6 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lisa Jamhoury -- [documentation](http://lmj.io/trumpong-all-domd-up/), [sketch](http://trumpong.com/)
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/10/16/messi-riddle/), [sketch](http://computational.byethost18.com/riddle/)
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/10/16/itp-assignment-6/), [sketch](http://kasia.dreamhosters.com/homework/homework_6/fox_lies/)
+* Andrew Telichan-Phillips [documentations] (http://telichan.com/icm-homework-week-7/), [sketch] (ftp://anon%40telichan.com:anon0@telichan.com/ATP_hw7f/)
 
 ## Week 5
 
