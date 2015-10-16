@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yun - [Triathlon](http://www.yunllii.com/ICM/week6/) 
 * Don - [Sketch in progress....](http://doyoki.com/project/icm/icm_week7/)
 * Yuchi -[courses](http://www.yuchima.com/projects/DOM1015/)
+* Nai-Chen -[Sketch](http://www.ync616.com/ICM_week6_newcat/)
 
 
 ## Week 5
