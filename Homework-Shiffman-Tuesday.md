@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * what are "parent" and "child" for?
 
 #### Add Homework Here
-* Chino - [The Greatest Show on Earth](http://itp.chino.kim/icm/06_freakshow/)
+* Chino - [The Greatest Show on Earth](http://itp.chino.kim/icm/06_freakshow/)  I love this! by Hao
 * Angela - [Gilda's Birthday Sketch] (http://angelaitp.com/PROJECTS/GildaSketchFINAL/)
 
 ## Week 5
