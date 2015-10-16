@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Aaron Parsekian [documentation] (http://www.aaronparsekian.com/?p=203), [sketch] (http://www.aaronparsekian.com/projects/RGBW_LED_p5/)
 * Nicola Carpeggiani [documentation] (), [sketch] (http://www.nicolacarpeggiani.com/projects/ICM/WEEK7/)
 * Naoki Ishizuka [documentation] (), [sketch] (http://www.naokiishizuka.com/projects/icm/assignment6_v1/)
-
+* Yao [documentation] (), [sketch] (http://wangxinyao-design.com/icm/assignment6/)
 
 
 ## Week 5
