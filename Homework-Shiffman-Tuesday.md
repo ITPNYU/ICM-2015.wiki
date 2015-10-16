@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Angela - [Gilda's Birthday Sketch] (http://angelaitp.com/PROJECTS/GildaSketchFINAL/)
 * Carrie - [Create A Ball](http://carrie-yuezhang.com/donut/) [documentation](http://www.carrie-yuezhang.com/2015/10/16/create-a-ball/)
 * Gal - [sketch](http://gal-nissim.com/ICM/Cat/)
+* Ying - [RainbowBox](http://heying.info/child_rainbow_box/)
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
