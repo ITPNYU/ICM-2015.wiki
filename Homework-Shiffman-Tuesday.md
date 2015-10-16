@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * what are "parent" and "child" for? also: i was trying to load images that were not named in the 0, 1, 2... format. is there a way to have images in a file and also have a spreadsheet where one column is the list of images, another column is 0, 1, 2... and then have p5 associate the number in the second column with the right image? basically, instead of changing all the file names, assign each image name a number that p5 can use for an array?- JEN
 
 #### Add Homework Here
-* Chino - [The Greatest Show on Earth](http://itp.chino.kim/icm/06_freakshow/)  I love this! by Hao
+* Chino - [The Greatest Show on Earth](http://itp.chino.kim/icm/06_freakshow/)  
 * Angela - [Gilda's Birthday Sketch] (http://angelaitp.com/PROJECTS/GildaSketchFINAL/)
 * Carrie - [Create A Ball](http://carrie-yuezhang.com/donut/) [documentation](http://www.carrie-yuezhang.com/2015/10/16/create-a-ball/)
 
