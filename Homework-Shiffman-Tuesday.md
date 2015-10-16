@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ying - [RainbowBox](http://heying.info/child_rainbow_box/)
 * Hao - [NyanCat](http://www.haodoyouturnthison.com/ICM/nyancat/), [doc](http://www.haodoyouturnthison.com/2015/10/icm_hw6-nyancat/)
 * Yun - [Triathlon](http://www.yunllii.com/ICM/week6/) 
-* Don - [Sketch in progress....](http://doyoki.com/project/icm/icm_week7/)
+* Don - [Sketch in progress....](http://www.doyoki.com/2015/10/16/icm-week7/)
 * Yuchi -[courses](http://www.yuchima.com/projects/DOM1015/)
 * Nai-Chen -[Sketch](http://www.ync616.com/ICM_week6_newcat/)
 
