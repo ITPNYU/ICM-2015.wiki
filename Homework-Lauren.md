@@ -99,6 +99,8 @@ This week and next are mini-projects that you can consider trial runs for a fina
 * Anne Goodfriend - [sketch1](http://annekgoodfriend.com/icm/Color%20Mode%20with%20buttons%203/), [sketch2](http://annekgoodfriend.com/icm/RGB%20W%20LABELS%202/), [documentation] (http://annekgoodfriend.com/rgb-and-p5js-hue-saturation-color/)
 * Kritchaya Twitchsri - [sketch] (http://ppaperplane.com/ICM/pastelrainbow), [documentation] (http://www.ppaperplane.com/2015/10/15/pastel-rainbow-icm-play-with-dom/)
 * Ella Dagan - [unfinished sketch] (http://www.ella-dagan.com/week7hw/), [documentation] (coming up)
+* Xingjian An - [sketch] (http://xingjianan.com/projects/icm_week7_assignment/)
+
 ## Week 5
 
 * [Videos 6.1-6.5](https://vimeo.com/channels/learningp5js/141211396) cover more about objects, arrays, and the constructor function.
@@ -151,7 +153,7 @@ function draw() {
 * Jamie Charry - [sketch](http://www.itp.jcharry.com/webgl/)
 * Becca Ricks - [sketch](http://rebecca-ricks.com/blog/Lake%20Powell%20water%20elevation/) - [documentation](http://rebecca-ricks.com/2015/10/08/water-elevation-in-lake-powell/)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/homework05/), [documentation](http://www.itp.jasminesoltani.com/2015/10/08/my-friends-twitter-poetry-animated/)
-* Xingjian An - [sketch](http://xingjianan.com/projects/icm_week5/)
+* Xingjian An - [sketch](http://xingjianan.com/projects/icm_week5/),[Documentation] (http://www.xingjianan.com/2015/10/09/icm-week5-find-the-bubble/)
 * Jed Watson - [Documentation] (http://www.jeddwatson.com/2015/10/06/week-4-icm-stuff/) [Sketch] (http://jeddwatson.com/Projects%20ICM/Week%204/Cool%20stuff%20using%20functions%20part%202/10_7/)
 
 ## Week 4
