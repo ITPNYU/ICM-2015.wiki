@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Don - [Sketch](http://www.doyoki.com/2015/10/16/icm-week7/)
 * Yuchi -[courses](http://www.yuchima.com/projects/DOM1015/)
 * Nai-Chen -[Sketch](http://www.ync616.com/ICM_week6_newcat/)
-
+* Olivia - [Sketch](http://www.cuevainteractive.com/jamika_hair_slider/)
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
