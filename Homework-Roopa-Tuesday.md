@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/131242812018/criminal-justice-check-assignment-6), [sketch](http://jasmineclee.net/projects/icm/assignment6/)
 * Lisa Jamhoury -- [documentation](http://lmj.io/trumpong-all-domd-up/), [sketch](http://trumpong.com/)
-* Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/10/16/messi-riddle/), [sketch]()
+* Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/10/16/messi-riddle/), [sketch](http://computational.byethost18.com/riddle/)
 
 ## Week 5
 
