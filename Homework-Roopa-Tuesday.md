@@ -7,6 +7,26 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' shared Dropbox folder. 
 
+## Week 8
+* READ AND WATCH
+  - Videos to come!
+  - Getting Started with p5.js - chapter 12
+  - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+  - [Tutorial about data 2](http://shiffman.github.io/A2Z-F15/week4/notes.html) - this one comes from the A to Z class and has some materials out of scope of our class.
+  - Ideas and inspiration
+     - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
+     - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
+
+* DO **(You will present EITHER this assignment OR the video and sound assignment on October 27. You can, of course, combine the two into one if you'd like!)**
+  - Create a sketch that uses an external data source.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+    - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
+    - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
+    - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
+    - Gather data from a google spreadsheet and use in a sketch.
+
+#### Add Homework Here
+* Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
+
 ## Week 7
 
 * READ AND WATCH
