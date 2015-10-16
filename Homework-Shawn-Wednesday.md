@@ -256,6 +256,7 @@ Can you make Smoke? Fireworks? Rain? Snow? A starry sky?
 Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "media" (video/sound) assignment the following week. You should all complete both assignments. Feel free e-mail me if you would like to switch weeks.
 
 * Your Name [documentation](URL to Documentation), [sketch](URL to Sketch)
+* Shawn [examples from class](http://www.walking-productions.com/icm_2015/week8/)
 * **Christina Choi**
 * **Danielle Butler**
 * EunJee Kim
