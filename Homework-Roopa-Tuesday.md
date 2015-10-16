@@ -21,6 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * What's the difference between attribute and style? I wasn't able to use them interchangeably but I couldn't figure out the rules for them. Also, how do I clear the page and then put a new div on top? Lastly, how can I apply style to multiple things without having to copy and paste? (Jasmine)
 * What's the advantage of using the dom library over just writing the html directly in an html file? Also, how can you layer DOM elements without using the parent function? (Lisa) 
 * I'm still trying to figure out some things with constructor functions. I was trying to build a function (to drag objects with the offset of the mouse, etc) that would apply to an array of objects (different sized rectangles), and was able to make them disappear if you hover over them (which is something!) but what is the best way to do this instead of having one function per object? You should be able to do this with one constructor function and an array of objects, right? (Eric)
+* Can you have a link to an external website inside of a string? If not, how could I make each new variable link to its own 3rd party page? (Kasia)
 
 
 #### Add Homework Here
@@ -28,6 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/131242812018/criminal-justice-check-assignment-6), [sketch](http://jasmineclee.net/projects/icm/assignment6/)
 * Lisa Jamhoury -- [documentation](http://lmj.io/trumpong-all-domd-up/), [sketch](http://trumpong.com/)
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/10/16/messi-riddle/), [sketch](http://computational.byethost18.com/riddle/)
+* Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/10/16/itp-assignment-6/), [sketch](http://kasia.dreamhosters.com/homework/homework_6/fox_lies/)
 
 ## Week 5
 
