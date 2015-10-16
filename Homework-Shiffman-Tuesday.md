@@ -27,6 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chino - [The Greatest Show on Earth](http://itp.chino.kim/icm/06_freakshow/)  I love this! by Hao
 * Angela - [Gilda's Birthday Sketch] (http://angelaitp.com/PROJECTS/GildaSketchFINAL/)
 * Carrie - [Create A Ball](http://carrie.yuezhang.com/donut/)
+
 ## Week 5
 * Additional material that you can review about objects / arrays.
    * [Videos 6.1-6.5](https://vimeo.com/channels/learningp5js/141211396) cover more about objects, arrays, and the constructor function.
