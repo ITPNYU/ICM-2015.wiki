@@ -31,6 +31,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ying - [RainbowBox](http://heying.info/child_rainbow_box/)
 * Hao - [NyanCat](http://www.haodoyouturnthison.com/ICM/nyancat/), [doc](http://www.haodoyouturnthison.com/2015/10/icm_hw6-nyancat/)
 * Yun - [Triathlon](http://www.yunllii.com/ICM/week6/) 
+* Don - [Sketch in progress....](http://doyoki.com/project/icm/icm_week7/)
+
 
 ## Week 5
 * Additional material that you can review about objects / arrays.
