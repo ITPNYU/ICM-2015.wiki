@@ -33,6 +33,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andrew Telichan-Phillips [documentations] (http://telichan.com/icm-homework-week-7/), [sketch] (ftp://anon%40telichan.com:anon0@telichan.com/ATP_hw7f/)
 * Aaron Parsekian [documentation] (http://www.aaronparsekian.com/?p=203), [sketch] (http://www.aaronparsekian.com/projects/RGBW_LED_p5/)
 * Nicola Carpeggiani [documentation] (), [sketch] (http://www.nicolacarpeggiani.com/projects/ICM/WEEK7/)
+* Naoki Ishizuka [documentation] (), [sketch] (http://www.naokiishizuka.com/projects/icm/assignment6_v1/)
+
 
 
 ## Week 5
