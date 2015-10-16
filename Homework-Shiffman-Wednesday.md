@@ -25,6 +25,23 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Link Your Homework
 Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "media" (video/sound) assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+* Presenters
+  * Lindsey - 
+  * Mathura -
+  * Zoe -
+  * Paula - 
+  * KC -
+  * Cristina -
+  * Dana -
+  * Serena -
+* Uploaders
+  * Ruta - 
+  * Michelle - 
+  * Sabrina -
+  * Soyeon -
+  * Melanie - 
+  * Emmanuel - 
+  * Xiqiao - 
 
 ## Week 7
 
