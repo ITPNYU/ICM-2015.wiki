@@ -202,6 +202,7 @@ function sliderMoved(){
 * Aaron -- [documentation](http://www.aaronmontoyamoraga.com/?p=421), [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_07/)
 * Marcela -- [documentation] (http://itp.marcelanowak.com/blocks/), [sketch] (http://itp.marcelanowak.com/ICM-2015/week_6_blocks/)
 * Jordan -- [documentation] (http://jordanfrand.com/2015/10/14/playing-with-dom/), [sketch] (http://jordanfrand.com/play%20with%20your%20own%20hair%20%20no%20mirror/)
+* Eve http://itpblog.evejweinberg.com/Homework/p5_midterm04/
 
 ## Week 6 
 
