@@ -16,7 +16,9 @@ For **Tuesday, October 20th**, add your name and any links to data sources / API
 
 ------
 
-1. For **Tuesday October 27th**, create a sketch that uses an external data source.  
+For **Tuesday October 27th**
+
+1. create a sketch that uses an external data source.  
     - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
     - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
     - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
