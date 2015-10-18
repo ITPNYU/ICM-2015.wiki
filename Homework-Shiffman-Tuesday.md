@@ -32,7 +32,7 @@ For Tuesday, October 20th, add your name and any links to data sources / APIs yo
   - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
   - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
-#### APIs that might be interesting
+5. APIs that might be interesting
 * [ProgrammableWeb](http://www.programmableweb.com/)
 * http://en.wikipedia.org/wiki/List_of_open_APIs
 * https://gist.github.com/afeld/4952991
@@ -46,7 +46,6 @@ For Tuesday, October 20th, add your name and any links to data sources / APIs yo
 * [apievangelist.com/](http://apievangelist.com/)
 * [Museum APIs list](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
 * [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
-
 
 #### Add Homework Here
 - **(You will present EITHER this assignment OR the video and sound assignment on October 27. You can, of course, combine the two into one if you'd like!)**
