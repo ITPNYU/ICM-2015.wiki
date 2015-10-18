@@ -9,14 +9,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Week 8
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.
 
-For Tuesday, October 20th, add your name and any links to data sources / APIs you find online that you are interested in.  We'll look at some of these in class together.  You can also write questions below about data or DOM or anything!
+For **Tuesday, October 20th**, add your name and any links to data sources / APIs you find online that you are interested in.  We'll look at some of these in class together.  You can also write questions below about data or DOM or anything!
 
 #### Add links to data / APIs and questions
 * name -- [http://](your link) and any comments or questions here
 
 ------
 
-1. For Tuesday October 27th, create a sketch that uses an external data source.  
+1. For **Tuesday October 27th**, create a sketch that uses an external data source.  
     - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
     - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
     - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
