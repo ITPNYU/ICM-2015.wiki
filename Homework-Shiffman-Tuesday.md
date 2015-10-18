@@ -19,8 +19,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * DO: Part 1!
   - For Tuesday, October 20th, add your name and any links to data sources / APIs you find online that you are interested in.  We'll look at some of these in class together.  You can also write questions below about data or DOM or anything!
 
-### Add links to data / APIs and questions
+#### Add links to data / APIs and questions
 * name -- [http://](your link) and any comments or questions here
+
+--------
 
 * DO: Part 2! **(You will present EITHER this assignment OR the video and sound assignment on October 27. You can, of course, combine the two into one if you'd like!)**
   - Create a sketch that uses an external data source.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
