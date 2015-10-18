@@ -26,6 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Add Homework Here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
+* Jasmine Lee -- documentation, [sketch](http://jasmineclee.net/projects/icm/baby-names/)
 
 ## Week 7
 
