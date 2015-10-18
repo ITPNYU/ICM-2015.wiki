@@ -25,6 +25,21 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
   - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
+#### APIs that might be interesting
+* [ProgrammableWeb](http://www.programmableweb.com/)
+* http://en.wikipedia.org/wiki/List_of_open_APIs
+* https://gist.github.com/afeld/4952991
+* OpenWeatherMap - http://openweathermap.org/API
+* NYTimes - http://developer.nytimes.com/
+* The Guardian - http://www.theguardian.com/open-platform
+* flickr - https://www.flickr.com/services/api/
+* MTA - http://web.mta.info/developers/developer-data-terms.html#data
+* Foursquare - https://developer.foursquare.com/
+* Sunlight Foundation - http://sunlightfoundation.com/api/
+* [apievangelist.com/](http://apievangelist.com/)
+* [Museum APIs list](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
+* [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
+
 
 ### Add Link Your Homework
 Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
