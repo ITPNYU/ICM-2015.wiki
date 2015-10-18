@@ -25,8 +25,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 --------
 
-#### Part 2! **(You will present EITHER this assignment OR the video and sound assignment on October 27. You can, of course, combine the two into one if you'd like!)**
-  - Create a sketch that uses an external data source.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+#### Part 2!
+- **(You will present EITHER this assignment OR the video and sound assignment on October 27. You can, of course, combine the two into one if you'd like!)**
+- Create a sketch that uses an external data source.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
     - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
     - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
     - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
