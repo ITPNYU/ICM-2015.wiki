@@ -266,7 +266,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Kevin G Stirnweis
 * Leslie E Ruckman
 * **Ravyn L Whitley**
-* **Rebecca M Leopold**
+* Rebecca M Leopold
 * Reema Shah
 * Shir David
 * **Wangshu Sun**
