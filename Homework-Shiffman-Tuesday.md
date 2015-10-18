@@ -48,7 +48,7 @@ For Tuesday, October 20th, add your name and any links to data sources / APIs yo
   * [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
 
 #### Add Homework Here
-- **(You will present EITHER this assignment OR the video and sound assignment on October 27. You can, of course, combine the two into one if you'd like!)**
+- **You will present EITHER this assignment OR the video and sound assignment on October 27. You can, of course, combine the two into one if you'd like!**
 * name -- links
 
 
