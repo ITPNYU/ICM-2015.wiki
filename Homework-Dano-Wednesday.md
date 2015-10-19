@@ -166,7 +166,8 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
 
 #### Questions ([example questions](Example-Questions))
-* questions
+* Eve - can you load a youtube video, as a callback, using the 'embed video' code form YouTube?
+
 
 ### Add Link Your Homework
 * Person -- [documentation](http://...), [sketch](http://...)
