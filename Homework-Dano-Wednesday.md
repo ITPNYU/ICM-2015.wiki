@@ -150,6 +150,8 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
 #### APIs that might be interesting
+* [ITP LinkedIn](http://itp.nyu.edu/registration/alum/linkedInGetRawData.php)
+* [ITP Feeds](https://docs.google.com/spreadsheets/d/1zYh1qa58e0ice5_4vT1DolTPaJPbGjNMTkvY8lvLMMw/pubhtml)
 * [ProgrammableWeb](http://www.programmableweb.com/)
 * http://en.wikipedia.org/wiki/List_of_open_APIs
 * https://gist.github.com/afeld/4952991
