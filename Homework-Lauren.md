@@ -99,7 +99,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Anne Goodfriend - [sketch1](http://annekgoodfriend.com/icm/Color%20Mode%20with%20buttons%203/), [sketch2](http://annekgoodfriend.com/icm/RGB%20W%20LABELS%202/), [documentation] (http://annekgoodfriend.com/rgb-and-p5js-hue-saturation-color/)
 * Kritchaya Twitchsri - [sketch] (http://ppaperplane.com/ICM/pastelrainbow), [documentation] (http://www.ppaperplane.com/2015/10/15/pastel-rainbow-icm-play-with-dom/)
 * Ella Dagan - [unfinished sketch] (http://www.ella-dagan.com/week7hw/), [documentation] (coming up)
-* Xingjian An - [sketch1] (http://xingjianan.com/projects/midterm_test1/)[sketch1.5(http://xingjianan.com/projects/icm_week7_assignment/)
+* Xingjian An - [sketch1] (http://xingjianan.com/projects/midterm_test1/)[sketch1.5](http://xingjianan.com/projects/icm_week7_assignment/)
 ## Week 5
 
 * [Videos 6.1-6.5](https://vimeo.com/channels/learningp5js/141211396) cover more about objects, arrays, and the constructor function.
