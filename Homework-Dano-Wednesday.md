@@ -167,6 +167,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 
 #### Questions ([example questions](Example-Questions))
 * Eve - can you load a youtube video, as a callback, using the 'embed video' code form YouTube?
+* Eve - how can you hide the cursor and replace it with your own art. Should we do  this in draw (mouseX,mouseY) style or in DOM?
 
 
 ### Add Link Your Homework
