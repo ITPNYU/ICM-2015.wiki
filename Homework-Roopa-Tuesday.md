@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/131524123918/baby-names-r-us-assignment-7), [sketch](http://jasmineclee.net/projects/icm/baby-names/)
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/10/20/icm-assignment-7/), [sketch](http://kasia.dreamhosters.com/homework/homework_7/govt/)
 * Lisa Jamhoury -- [documentation](http://lmj.io/magic-8/), [sketch](http://lmj.io/projects/icm/magic-8-ball/)
-* Eric French -- [documentation](), [sketch](http://computational.byethost18.com/hw7/)
+* Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/10/20/building-buildings/), [sketch](http://computational.byethost18.com/hw7/)
 * Anqi Zhao -- [documentation](),[sketch](http://angelinazhao.com/chemical_game/chemical_game)
 
 ## Week 7
