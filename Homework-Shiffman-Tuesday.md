@@ -15,6 +15,7 @@ For **Tuesday, October 20th**, add your name and any links to data sources / API
 * Chelsea -- [Klout API](https://klout.com/s/developers/v2) This API gives you “social influence” scores for people based on their social media profiles, followers, and activity. 
 * Chino -- [Bike Index API](https://bikeindex.org/documentation/api_v2) -- Since I got my front bike wheel stolen outside of Tisch recently I thought it would be interesting to look at stolen bike data. Not sure what I want to do with it yet but all the photos of people's stolen bikes feel like missing pets.
 * Gal - [1](http://www.eol.org/api/)[2](http://www.programmableweb.com/api/mmpc) [3] (http://www.programmableweb.com/api/phylobox)
+* Skylar - [Genius API] (http://genius.com/developers)
 * Jen - 
 Question:
 it seems like lots of data isn't digitized or API'd or organized in csv files. what are some strategies for getting data from these kinds of sources—like archives, stuff that's in narrative form, etc.? Links: [u.n. photo archives] (http://www.unmultimedia.org/photo/) & SO MANY IDEAS for data projects in [ta-nehisi coates' "the case for reparations"] (http://www.theatlantic.com/magazine/archive/2014/06/the-case-for-reparations/361631/)
