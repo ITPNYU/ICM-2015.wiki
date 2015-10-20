@@ -36,7 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/10/20/icm-assignment-7/), [sketch](http://kasia.dreamhosters.com/homework/homework_7/govt/)
 * Lisa Jamhoury -- [documentation](http://lmj.io/magic-8/), [sketch](http://lmj.io/projects/icm/magic-8-ball/)
 * Eric French -- [documentation](), [sketch](http://computational.byethost18.com/hw7/)
-*Anqi Zhao -- [documentation](),[sketch](http://angelinazhao.com/chemical_game/)
+* Anqi Zhao -- [documentation](),[sketch](http://angelinazhao.com/chemical_game/)
 
 ## Week 7
 
