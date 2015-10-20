@@ -7,6 +7,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' shared Dropbox folder. 
 
+## Week 9
+* READ AND WATCH
+  - Chapter 7 in Getting Started with P5.js.
+  - Videos to come!
+
+* DO **(You will present EITHER this assignment OR the video and sound assignment next week. You can, of course, combine the two into one if you'd like!)**
+  - Develop a project that uses images and pixels. For this project you should document your work in a blog post in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox. Here are some ideas:
+    - Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
+    - Make a slideshow of images..
+    - Make a "VJ turntable" for video.
+    - Use [Clmtrackr](https://github.com/auduno/clmtrackr) face tracking and create a particle system that emanates from a person's mouth or eyes or. . . .?
+
+#### Add homework here
+* Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
+
 ## Week 8
 * READ AND WATCH
   - Videos to come!
