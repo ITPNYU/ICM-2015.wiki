@@ -12,7 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - Chapter 7 in Getting Started with P5.js.
   - Videos to come!
 
-* DO **(You will present EITHER this assignment OR the video and sound assignment next week. You can, of course, combine the two into one if you'd like!)**
+* DO **(You will present EITHER this assignment OR the data assignment next week. You can, of course, combine the two into one if you'd like!)**
   - Develop a project that uses images and pixels, sound, or both. For this project you should document your work in a blog post in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox. Here are some ideas:
     - Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
     - Make a slideshow of images..
