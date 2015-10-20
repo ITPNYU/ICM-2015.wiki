@@ -26,10 +26,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions
 * Are there more visual ways to incorporate data from Google spreadsheets? (Kasia)
+* How can I style the text of a dropdown menu? Is Firefox particularly bad at loading data? My sketch won't load in that browser in particular. (Jasmine)
 
 #### Add Homework Here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
-* Jasmine Lee -- documentation, [sketch](http://jasmineclee.net/projects/icm/baby-names/)
+* Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/131524123918/baby-names-r-us-assignment-7), [sketch](http://jasmineclee.net/projects/icm/baby-names/)
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/10/20/icm-assignment-7/), [sketch](http://kasia.dreamhosters.com/homework/homework_7/govt/)
 
 ## Week 7
