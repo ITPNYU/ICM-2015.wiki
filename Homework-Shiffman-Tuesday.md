@@ -16,7 +16,10 @@ For **Tuesday, October 20th**, add your name and any links to data sources / API
 * Gal - [1](http://www.eol.org/api/)[2](http://www.programmableweb.com/api/mmpc) [3] (http://www.programmableweb.com/api/phylobox)
 * Jen - 
 Question:
-it seems like lots of data isn't digitized or API'd or organized in csv files. what are some strategies for getting data from these kinds of sources—like archives, stuff that's in narrative form, etc.? Links: SO MANY IDEAS for data projects in [ta-nehisi-coates' "the case for reparations"] (http://www.theatlantic.com/magazine/archive/2014/06/the-case-for-reparations/361631/) & [u.n. photo archives] (http://www.unmultimedia.org/photo/)
+it seems like lots of data isn't digitized or API'd or organized in csv files. what are some strategies for getting data from these kinds of sources—like archives, stuff that's in narrative form, etc.? Links: SO MANY IDEAS for data projects in [ta-nehisi coates' "the case for reparations"] (http://www.theatlantic.com/magazine/archive/2014/06/the-case-for-reparations/361631/) & [u.n. photo archives] (http://www.unmultimedia.org/photo/)
+
+
+
 ------
 
 For **Tuesday October 27th**
