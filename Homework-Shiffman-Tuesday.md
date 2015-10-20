@@ -13,7 +13,7 @@ For **Tuesday, October 20th**, add your name and any links to data sources / API
 
 #### Add links to data / APIs and questions
 * Chino -- [Bike Index API](https://bikeindex.org/documentation/api_v2) -- Since I got my front bike wheel stolen outside of Tisch recently I thought it would be interesting to look at stolen bike data. Not sure what I want to do with it yet but all the photos of people's stolen bikes feel like missing pets.
-
+* Gal - [1](http://www.eol.org/api/)[2](http://www.programmableweb.com/api/mmpc) [3] http://www.programmableweb.com/api/phylobox
 ------
 
 For **Tuesday October 27th**
