@@ -12,6 +12,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 For **Tuesday, October 20th**, add your name and any links to data sources / APIs you find online that you are interested in.  We'll look at some of these in class together.  You can also write questions below about data or DOM or anything!
 
 #### Add links to data / APIs and questions
+* Chelsea -- [Klout API](https://klout.com/s/developers/v2) This API gives you “social influence” scores for people based on their social media profiles, followers, and activity. 
 * Chino -- [Bike Index API](https://bikeindex.org/documentation/api_v2) -- Since I got my front bike wheel stolen outside of Tisch recently I thought it would be interesting to look at stolen bike data. Not sure what I want to do with it yet but all the photos of people's stolen bikes feel like missing pets.
 * Gal - [1](http://www.eol.org/api/)[2](http://www.programmableweb.com/api/mmpc) [3] (http://www.programmableweb.com/api/phylobox)
 * Jen - 
