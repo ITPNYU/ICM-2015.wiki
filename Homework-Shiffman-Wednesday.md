@@ -56,7 +56,7 @@ Note that half of you will present this week, the other half next. You should co
   * Dana -
   * Serena -
 * Uploaders
-  * Ruta - 
+  * Ruta - [sketch](http://itpruta.com/ICM/w8_homework2_loadtable%20&%20google%20image/), [blog](http://www.itpruta.com/week9-data-homework/)
   * Michelle - 
   * Sabrina -
   * Soyeon -
