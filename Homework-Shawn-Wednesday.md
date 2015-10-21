@@ -259,7 +259,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Shawn [examples from class](http://www.walking-productions.com/icm_2015/week8/)
 * Christina Choi
 * **Danielle Butler**
-* EunJee Kim
+* EunJee Kim**[sketch](http://eunjee-kim.com/NationBranding/)
 * Francesca Rodriguez Sawaya [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w8/)
 * **Ian Gibson** [documentation](http://www.iancgibson.com/data-computer-internet-access/), [sketch](http://www.iancgibson.com/computer-internet-use/)
 * **Juan José Egúsquiza** [documentation](http://www.juanjoegusquiza.com/json/), [sketch](http://www.juanjoegusquiza.com/DATAexample/)
