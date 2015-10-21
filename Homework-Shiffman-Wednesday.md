@@ -55,7 +55,7 @@ Note that half of you will present this week, the other half next. You should co
   * KC - [sketch] (http://kclathrop.com/ICM/_lathrop_week8/)
   * Cristina - [sketch] (http://www.ccannella.com/petfinder1020/)
   * Dana - [sketch] (http://www.blondishmoment.com/icm/Dana_Does_Data%20HW/)
-  * Serena -
+  * Serena - [blog] (http://serenaparr.com/itp/2015/10/21/icm-week-8/)
 * Uploaders
   * Paula - 
   * Ruta - [sketch](http://itpruta.com/ICM/w8_homework2_loadtable%20&%20google%20image/), [blog](http://www.itpruta.com/week9-data-homework/)
