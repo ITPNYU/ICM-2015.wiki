@@ -51,12 +51,12 @@ Note that half of you will present this week, the other half next. You should co
   * Michelle - [sketch](http://www.techaboom.com/Foursquare_trending/), [blog post](http://www.techaboom.com/adding-external-data-apis-and-json/);
   * Mathura -
   * Zoe -
-  * Paula - 
   * KC - [sketch] (http://kclathrop.com/ICM/_lathrop_week8/)
   * Cristina - [sketch] (http://www.ccannella.com/petfinder1020/)
   * Dana - [sketch] (http://www.blondishmoment.com/icm/Dana_Does_Data%20HW/)
   * Serena -
 * Uploaders
+  * Paula - 
   * Ruta - [sketch](http://itpruta.com/ICM/w8_homework2_loadtable%20&%20google%20image/), [blog](http://www.itpruta.com/week9-data-homework/)
   * Lindsey - 
   * Sabrina -
