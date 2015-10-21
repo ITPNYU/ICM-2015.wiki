@@ -8,7 +8,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 5. (OPTIONAL FOR NOW) Place a **copy** of your p5.js project folder in our class' [shared google drive folder](https://drive.google.com/drive/folders/0B8tvs6qSwn3lfnJFdkpaU1FES2JVdERDY20wQUtUMkVSNWJmdl9DdlMtbmlTcWtudmlEVTA).
 
-LOOKING THROUGH VIDEO PIXELS
+STRAIGHT PIXELS
 ```
 var vid; // to hold video element
 var img;
@@ -60,7 +60,7 @@ function keyTyped() {
 }
 
 ```
-
+FINDING EDGES
 
 ```
 var vid; // to hold video element
@@ -126,6 +126,8 @@ function keyTyped() {
 
 
 ```
+
+TRACKING (CLICK ON A PIXEL)
 ```
 
 var vid; // to hold video element
@@ -1157,4 +1159,3 @@ Why does it not work if I say circle?
 * Osama Sehgol -- [Documentation] (http://www.osamasehgol.com/icm/), [Sketch](http://www.osamasehgol.com/moving-smile/)
 * Jesse H -- [Documentation] (http://11bsouth.com/?p=11), [Sketch](http://www.11bsouth.com/FirstCodeingICM/)
 * Yan --[Sketch](http://www.yanzpro.com/music_mixer/),[Documentation](http://www.yanzpro.com/?p=72)
-
