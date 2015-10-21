@@ -180,6 +180,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 *[documentation](http://itp.marcelanowak.com/planets/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_7_planets)
 * Ondina - [documentation](http://ondinafrate.com/wp-admin/post.php?post=612&action=edit), [sketch] (http://ondinafrate.com/icm/Homework_ICM_Week8/)
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=471), [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_08/)
+* Jesse D - [documentation], [sketch] (http://pancake.wtf/data/)
 
 
 ## Week 7
