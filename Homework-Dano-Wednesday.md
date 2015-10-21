@@ -167,8 +167,11 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 
 #### Questions ([example questions](Example-Questions))
 * Eve - can you load a youtube video, as a callback, using the 'embed video' code form YouTube?
+   -  You certainly can do this in html.  You can probably do this dynamically in p5 by creating a div and setting its html to the embed code from youtube.  For controlling it you might need special api from youtube? 
 * Eve - how can you hide the cursor and replace it with your own art. Should we do  this in draw (mouseX,mouseY) style or in DOM?
+    - check out the [cursor function in p5](http://p5js.org/reference/#/p5/cursor)
 * Eve - How would you have a png sequence hold on the first frame, until a dropdown is changed, then execute the rest of the frames, then hide forever? I'm using the play library.
+    - any sequence like that sounds like a job for a state machine with a variable to keep track of what state you are in, code stuck in callbacks and mouse events changing the state variable, an if statement the draw loop checking the state variable.
 
 ### Add Link Your Homework
 * Eve -- [documentation](http://itpblog.evejweinberg.com/2015/10/20/birds-the-word/), [sketch](http://itpblog.evejweinberg.com/Homework/CP4/)
