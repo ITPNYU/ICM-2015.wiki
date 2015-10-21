@@ -170,11 +170,10 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Eve - how can you hide the cursor and replace it with your own art. Should we do  this in draw (mouseX,mouseY) style or in DOM?
 * Eve - How would you have a png sequence hold on the first frame, until a dropdown is changed, then execute the rest of the frames, then hide forever? I'm using the play library.
 
-
 ### Add Link Your Homework
 * Eve -- [documentation](http://itpblog.evejweinberg.com/2015/10/20/birds-the-word/), [sketch](http://itpblog.evejweinberg.com/Homework/CP4/)
 * Osama -- [documentation](http://www.osamasehgol.com/json-weather-watcher/),[sketch](http://www.osamasehgol.com/weather-watching/)
-
+* Jason -- [documentation](http://www.jasonbeck.info/2015/10/21/json-hate-the-name-love-the-concept/), [sketch](http://www.jasonbeck.info/ICM_Projects/NYTimesAPIvOrg/)
  
 
 ## Week 7
