@@ -206,7 +206,79 @@ function keyTyped() {
 }
 ```
 
-FOR NEXT WEEK --COMBINES OBJECTS, DATA AND DOM
+
+
+
+
+## Week 8
+Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
+
+1. Create a sketch that uses an external data source.  You can present in class using your laptop or put your sketch online.  Here are some ideas:
+    - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
+    - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
+    - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
+    - Gather data from a google spreadsheet and use in a sketch.
+
+
+2. READ AND WATCH (optional):
+  - Videos to come!
+  - Getting Started with p5.js - chapter 12
+  - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+  - [Tutorial about data 2](http://shiffman.github.io/A2Z-F15/week4/notes.html) - this one comes from the A to Z class and has some materials out of scope of our class.
+  - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
+  - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
+
+#### APIs that might be interesting
+* [ITP LinkedIn](http://itp.nyu.edu/registration/alum/linkedInGetRawData.php)
+* [ProgrammableWeb](http://www.programmableweb.com/)
+* http://en.wikipedia.org/wiki/List_of_open_APIs
+* https://gist.github.com/afeld/4952991
+* OpenWeatherMap - http://openweathermap.org/API
+* NYTimes - http://developer.nytimes.com/
+* The Guardian - http://www.theguardian.com/open-platform
+* flickr - https://www.flickr.com/services/api/
+* MTA - http://web.mta.info/developers/developer-data-terms.html#data
+* Foursquare - https://developer.foursquare.com/
+* Sunlight Foundation - http://sunlightfoundation.com/api/
+* [apievangelist.com/](http://apievangelist.com/)
+* [Museum APIs list](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
+* [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
+
+#### Questions ([example questions](Example-Questions))
+* Eve - can you load a youtube video, as a callback, using the 'embed video' code form YouTube?
+   -  You certainly can do this in html.  You can probably do this dynamically in p5 by creating a div and setting its html to the embed code from youtube.  For controlling it you might need special api from youtube? 
+* Eve - how can you hide the cursor and replace it with your own art. Should we do  this in draw (mouseX,mouseY) style or in DOM?
+    - check out the [cursor function in p5](http://p5js.org/reference/#/p5/cursor)
+* Eve - How would you have a png sequence hold on the first frame, until a dropdown is changed, then execute the rest of the frames, then hide forever? I'm using the play library.
+    - any sequence like that sounds like a job for a state machine with a variable to keep track of what state you are in, code stuck in callbacks and mouse events changing the state variable, an if statement the draw loop checking the state variable.
+* Ondina - Are there more data files than json, xml and txt that we can play with in Java Script? Is there a way to recognize fast what type of file it is? I can recognize now these 3 but not sure if there are more out there :)
+    -  Those are the biggies. Within the txt format there are couple list TSV  (tab separated values), CSV (comma separated values).  There might be a way to test the format on the fly but most of the time it is so much trouble to find the data source that you well know the format before it comes to you.  The tough thing is knowing the field names or field order coming in.  You can find documentation but in practice yourself using the print or console.log command to deconstruct the formatting within XML, JSON, CSV that is particular to the content.
+* Is there a way to port api data from p5 into our arduino sketches? - Jesse D
+    - you bet.  maybe in the callback function for your data do a serial.print  Receiving stuff on the arduino is a little tougher than in p5 but very doable.
+* What are potential reasons why I keep getting an undefined value using API's? - Corbin
+* How can I get all my data into my sketch without overloading p5? - Jordan
+* How can i get data from some website such as yelp with authority and security limitations with P5 - Yan
+* Why can't I use: this.x = window.innerWidth in my own function? -Marcela
+
+
+### Add Link Your Homework
+* Eve -- [documentation](http://itpblog.evejweinberg.com/2015/10/20/birds-the-word/), [sketch](http://itpblog.evejweinberg.com/Homework/CP4/)
+* Osama -- [documentation](http://www.osamasehgol.com/json-weather-watcher/),[sketch](http://www.osamasehgol.com/weather-watching/)
+* Jason -- [documentation](http://www.jasonbeck.info/2015/10/21/json-hate-the-name-love-the-concept/), [sketch](http://www.jasonbeck.info/ICM_Projects/NYTimesAPIvOrg/)
+*[documentation](http://itp.marcelanowak.com/planets/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_7_planets)
+* Ondina - [documentation](http://ondinafrate.com/category/icm/), [sketch] (http://ondinafrate.com/icm/Homework_ICM_Week8/)
+* Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=471), [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_08/)
+* Jesse D - [documentation] (http://pancake.wtf/2015/10/21/data-visualization/), [sketch] (http://pancake.wtf/data/)
+* Jesse H - [documentation] (http://11bsouth.com/?p=168), [Sketch] (http://www.11bsouth.com/DataBounce/)
+* corbin -  [sketch] (http://stevejr.net/corbinordel/WindChimefinal/)
+* Jordan - [documentation] (http://jordanfrand.com/2015/10/21/plotting-blood-sugar-readings/), [sketch] (http://jordanfrand.com/glucose%20date%20plot/)
+* Yan -[documentation](http://www.yanzpro.com/?p=463), [sketch](http://yanzpro.com/weather%20api/)
+* Marcela -[documentation](http://itp.marcelanowak.com/planets/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_7_planets/)
+* gfunk - [just some code](http://www.bringyourownlasers.com/2015/10/21/week-7-weather-conditions/)
+
+
+## Week 7
+
 ```
 // http://developer.nytimes.com
 var newsItems = [];
@@ -327,76 +399,6 @@ function NewsItem(x, y, data) {
 
 }
 ```
-
-
-## Week 8
-Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
-
-1. Create a sketch that uses an external data source.  You can present in class using your laptop or put your sketch online.  Here are some ideas:
-    - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
-    - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
-    - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
-    - Gather data from a google spreadsheet and use in a sketch.
-
-
-2. READ AND WATCH (optional):
-  - Videos to come!
-  - Getting Started with p5.js - chapter 12
-  - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
-  - [Tutorial about data 2](http://shiffman.github.io/A2Z-F15/week4/notes.html) - this one comes from the A to Z class and has some materials out of scope of our class.
-  - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
-  - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
-
-#### APIs that might be interesting
-* [ITP LinkedIn](http://itp.nyu.edu/registration/alum/linkedInGetRawData.php)
-* [ProgrammableWeb](http://www.programmableweb.com/)
-* http://en.wikipedia.org/wiki/List_of_open_APIs
-* https://gist.github.com/afeld/4952991
-* OpenWeatherMap - http://openweathermap.org/API
-* NYTimes - http://developer.nytimes.com/
-* The Guardian - http://www.theguardian.com/open-platform
-* flickr - https://www.flickr.com/services/api/
-* MTA - http://web.mta.info/developers/developer-data-terms.html#data
-* Foursquare - https://developer.foursquare.com/
-* Sunlight Foundation - http://sunlightfoundation.com/api/
-* [apievangelist.com/](http://apievangelist.com/)
-* [Museum APIs list](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
-* [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
-
-#### Questions ([example questions](Example-Questions))
-* Eve - can you load a youtube video, as a callback, using the 'embed video' code form YouTube?
-   -  You certainly can do this in html.  You can probably do this dynamically in p5 by creating a div and setting its html to the embed code from youtube.  For controlling it you might need special api from youtube? 
-* Eve - how can you hide the cursor and replace it with your own art. Should we do  this in draw (mouseX,mouseY) style or in DOM?
-    - check out the [cursor function in p5](http://p5js.org/reference/#/p5/cursor)
-* Eve - How would you have a png sequence hold on the first frame, until a dropdown is changed, then execute the rest of the frames, then hide forever? I'm using the play library.
-    - any sequence like that sounds like a job for a state machine with a variable to keep track of what state you are in, code stuck in callbacks and mouse events changing the state variable, an if statement the draw loop checking the state variable.
-* Ondina - Are there more data files than json, xml and txt that we can play with in Java Script? Is there a way to recognize fast what type of file it is? I can recognize now these 3 but not sure if there are more out there :)
-    -  Those are the biggies. Within the txt format there are couple list TSV  (tab separated values), CSV (comma separated values).  There might be a way to test the format on the fly but most of the time it is so much trouble to find the data source that you well know the format before it comes to you.  The tough thing is knowing the field names or field order coming in.  You can find documentation but in practice yourself using the print or console.log command to deconstruct the formatting within XML, JSON, CSV that is particular to the content.
-* Is there a way to port api data from p5 into our arduino sketches? - Jesse D
-    - you bet.  maybe in the callback function for your data do a serial.print  Receiving stuff on the arduino is a little tougher than in p5 but very doable.
-* What are potential reasons why I keep getting an undefined value using API's? - Corbin
-* How can I get all my data into my sketch without overloading p5? - Jordan
-* How can i get data from some website such as yelp with authority and security limitations with P5 - Yan
-* Why can't I use: this.x = window.innerWidth in my own function? -Marcela
-
-
-### Add Link Your Homework
-* Eve -- [documentation](http://itpblog.evejweinberg.com/2015/10/20/birds-the-word/), [sketch](http://itpblog.evejweinberg.com/Homework/CP4/)
-* Osama -- [documentation](http://www.osamasehgol.com/json-weather-watcher/),[sketch](http://www.osamasehgol.com/weather-watching/)
-* Jason -- [documentation](http://www.jasonbeck.info/2015/10/21/json-hate-the-name-love-the-concept/), [sketch](http://www.jasonbeck.info/ICM_Projects/NYTimesAPIvOrg/)
-*[documentation](http://itp.marcelanowak.com/planets/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_7_planets)
-* Ondina - [documentation](http://ondinafrate.com/category/icm/), [sketch] (http://ondinafrate.com/icm/Homework_ICM_Week8/)
-* Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=471), [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_08/)
-* Jesse D - [documentation] (http://pancake.wtf/2015/10/21/data-visualization/), [sketch] (http://pancake.wtf/data/)
-* Jesse H - [documentation] (http://11bsouth.com/?p=168), [Sketch] (http://www.11bsouth.com/DataBounce/)
-* corbin -  [sketch] (http://stevejr.net/corbinordel/WindChimefinal/)
-* Jordan - [documentation] (http://jordanfrand.com/2015/10/21/plotting-blood-sugar-readings/), [sketch] (http://jordanfrand.com/glucose%20date%20plot/)
-* Yan -[documentation](http://www.yanzpro.com/?p=463), [sketch](http://yanzpro.com/weather%20api/)
-* Marcela -[documentation](http://itp.marcelanowak.com/planets/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_7_planets/)
-* gfunk - [just some code](http://www.bringyourownlasers.com/2015/10/21/week-7-weather-conditions/)
-
-
-## Week 7
 
 * READ AND WATCH
   - Chapter 13 in Getting Started with P5.js
