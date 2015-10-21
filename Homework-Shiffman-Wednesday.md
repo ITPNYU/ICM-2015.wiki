@@ -52,7 +52,7 @@ Note that half of you will present this week, the other half next. You should co
   * Zoe -
   * Paula - 
   * KC -
-  * Cristina -
+  * Cristina - [sketch] (http://www.ccannella.com/petfinder1020/)
   * Dana -
   * Serena -
 * Uploaders
