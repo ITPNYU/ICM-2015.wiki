@@ -14,6 +14,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - [All sound and video examples](https://github.com/ITPNYU/ICM-2015/raw/master/09_video_sound/09_video_sound.zip)
   - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
   - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
+  - See [Week 8](https://github.com/ITPNYU/ICM-2015/wiki/Homework-Shiffman-Tuesday#week-8) for links about data.
 
 These assignments are mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  There are two assignments, one using data and one using media.  You can combine the two if you like. Document your work below and pick one to show in class next week.  We'll follow this random order below:
 
