@@ -13,7 +13,7 @@ STRAIGHT PIXELS
 var vid; // to hold video element
 var img;
 
-var skipPixels = 2;
+var skipPixels = 1;
 var threshold = 25;
 
 
@@ -133,7 +133,7 @@ TRACKING (CLICK ON A PIXEL)
 var vid; // to hold video element
 var img;
 var targetColor = [255,0,0,0];
-var skipPixels = 1;
+var skipPixels = 2;
 var threshold = 25;
 
 
