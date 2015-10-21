@@ -174,7 +174,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Eve -- [documentation](http://itpblog.evejweinberg.com/2015/10/20/birds-the-word/), [sketch](http://itpblog.evejweinberg.com/Homework/CP4/)
 * Osama -- [documentation](http://www.osamasehgol.com/json-weather-watcher/),[sketch](http://www.osamasehgol.com/weather-watching/)
 * Jason -- [documentation](http://www.jasonbeck.info/2015/10/21/json-hate-the-name-love-the-concept/), [sketch](http://www.jasonbeck.info/ICM_Projects/NYTimesAPIvOrg/)
- 
+*[documentation](http://itp.marcelanowak.com/planets/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_7_planets)
 
 ## Week 7
 
