@@ -232,6 +232,7 @@ function sliderMoved(){
     - Maybe in draw put text.value(someValue);
 
 * Can I creative multiple canvas on one webpage? What is the advantage of using p5.dom since there are many other javascript libraries to do beautiful buttons, sliders, etc.
+* Why can't I use: this.x = window.innerWidth in my own function?
 
 #### Add Homework Here
 * Person -- [documentation](http://...), [sketch](http://...)
