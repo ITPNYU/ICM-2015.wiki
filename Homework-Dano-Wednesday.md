@@ -174,6 +174,8 @@ Start thinking about and doing some mini trial runs for a final project.  They c
     - any sequence like that sounds like a job for a state machine with a variable to keep track of what state you are in, code stuck in callbacks and mouse events changing the state variable, an if statement the draw loop checking the state variable.
 * Ondina - Are there more data files than json, xml and txt that we can play with in Java Script? Is there a way to recognize fast what type of file it is? I can recognize now these 3 but not sure if there are more out there :)
     -  Those are the biggies. Within the txt format there are couple list TSV  (tab separated values), CSV (comma separated values).  There might be a way to test the format on the fly but most of the time it is so much trouble to find the data source that you well know the format before it comes to you.  The tough thing is knowing the field names or field order coming in.  You can find documentation but in practice yourself using the print or console.log command to deconstruct the formatting within XML, JSON, CSV that is particular to the content.
+* Is there a way to port api data from p5 into our arduino sketches? - Jesse D
+
 
 ### Add Link Your Homework
 * Eve -- [documentation](http://itpblog.evejweinberg.com/2015/10/20/birds-the-word/), [sketch](http://itpblog.evejweinberg.com/Homework/CP4/)
