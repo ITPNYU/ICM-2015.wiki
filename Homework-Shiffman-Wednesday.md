@@ -59,7 +59,7 @@ Note that half of you will present this week, the other half next. You should co
   * Ruta - [sketch](http://itpruta.com/ICM/w8_homework2_loadtable%20&%20google%20image/), [blog](http://www.itpruta.com/week9-data-homework/)
   * Lindsey - 
   * Sabrina -
-  * Soyeon -
+  * Soyeon - [sketch-today's weather](http://soyeonchung.net/icm/icm_week08/)
   * Melanie - 
   * Emmanuel - 
   * Xiqiao - 
