@@ -45,7 +45,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Ruta -- Making words to appear as links: can I do it at the .js file or should do at the html? (and more questions on my blog)
 * Dana -- I was playing with .replace - Is there a smart way to circumvent replacing every fragment of a word with another word? For example, if I want to replace he with She, I don't want to end up with 'tShe'
 * Zoe -- Confused about how to organize and then call objects within objects in a json file, also how to make it dependent on input value. 
-*Lindsey - How do you know which link to put in with websites like mashape.com?
+* Lindsey -- How do you know which link to put in with websites like mashape.com?
 
 ### Add Link Your Homework
 Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
