@@ -240,7 +240,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Osama -- [documentation](http://www.osamasehgol.com/json-weather-watcher/),[sketch](http://www.osamasehgol.com/weather-watching/)
 * Jason -- [documentation](http://www.jasonbeck.info/2015/10/21/json-hate-the-name-love-the-concept/), [sketch](http://www.jasonbeck.info/ICM_Projects/NYTimesAPIvOrg/)
 *[documentation](http://itp.marcelanowak.com/planets/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_7_planets)
-* Ondina - [documentation](http://ondinafrate.com/wp-admin/post.php?post=612&action=edit), [sketch] (http://ondinafrate.com/icm/Homework_ICM_Week8/)
+* Ondina - [documentation](http://ondinafrate.com/category/icm/), [sketch] (http://ondinafrate.com/icm/Homework_ICM_Week8/)
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=471), [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_08/)
 * Jesse D - [documentation] (http://pancake.wtf/2015/10/21/data-visualization/), [sketch] (http://pancake.wtf/data/)
 * Jesse H - [documentation] (http://11bsouth.com/?p=168), [Sketch] (http://www.11bsouth.com/DataBounce/)
