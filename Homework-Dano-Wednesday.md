@@ -177,6 +177,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Is there a way to port api data from p5 into our arduino sketches? - Jesse D
     - you bet.  maybe in the callback function for your data do a serial.print  Receiving stuff on the arduino is a little tougher than in p5 but very doable.
 * What are potential reasons why I keep getting an undefined value using API's? - Corbin
+* How can I get all my data into my sketch without overloading p5? - Jordan
 
 
 ### Add Link Your Homework
@@ -189,6 +190,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Jesse D - [documentation] (http://pancake.wtf/2015/10/21/data-visualization/), [sketch] (http://pancake.wtf/data/)
 * Jesse H - [documentation] (http://11bsouth.com/?p=168), [Sketch (trouble uploading)] 
 *corbin -  [sketch] (http://stevejr.net/corbinordel/WindChimefinal/index.html)
+* Jordan - [documentation] (http://jordanfrand.com/2015/10/21/plotting-blood-sugar-readings/), [sketch] (http://jordanfrand.com/glucose%20date%20plot/)
 
 ## Week 7
 
