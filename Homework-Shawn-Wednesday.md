@@ -264,7 +264,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Ian Gibson** [documentation](http://www.iancgibson.com/data-computer-internet-access/), [sketch](http://www.iancgibson.com/computer-internet-use/)
 * **Juan José Egúsquiza**
 * Kevin G Stirnweis [documentation](http://www.itp.kevings.com/updated-2015-school-shootings-map/), [sketch](http://www.itp.kevings.com/2015schoolshootingsupdate/)
-* Leslie E Ruckman
+* Leslie E Ruckman [documentation](), [sketch](http://leslieruckman.com/projects/ruckman_week7/)
 * **Ravyn L Whitley**
 * Rebecca M Leopold
 * Reema Shah
