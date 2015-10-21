@@ -265,7 +265,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Juan José Egúsquiza** [documentation](http://www.juanjoegusquiza.com/json/), [sketch](http://www.juanjoegusquiza.com/DATAexample/)
 * Kevin G Stirnweis [documentation](http://www.itp.kevings.com/updated-2015-school-shootings-map/), [sketch](http://www.itp.kevings.com/2015schoolshootingsupdate/)
 * Leslie E Ruckman [documentation](), [sketch](http://leslieruckman.com/projects/ruckman_week7/)
-* **Ravyn L Whitley**
+* **Ravyn L Whitley** [documentation](http://www.ravynwhitley.com/data/), [sketch](http://www.ravynwhitley.com/week8/)
 * Rebecca M Leopold
 * Reema Shah
 * **Shir David**
