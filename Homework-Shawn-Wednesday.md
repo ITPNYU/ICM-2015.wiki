@@ -261,7 +261,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Danielle Butler**
 * EunJee Kim
 * Francesca Rodriguez Sawaya
-* **Ian Gibson**
+* **Ian Gibson** [documentation](http://www.iancgibson.com/data-computer-internet-access/), [sketch](http://www.iancgibson.com/computer-internet-use/)
 * **Juan José Egúsquiza**
 * Kevin G Stirnweis
 * Leslie E Ruckman
