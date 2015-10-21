@@ -65,7 +65,7 @@ Note that half of you will present this week, the other half next. You should co
   * Soyeon - [sketch-today's weather](http://soyeonchung.net/icm/icm_week08/)
   * Melanie - 
   * Emmanuel - [sketch-Crime Rates](http://emmanuelklein.com/classes/icm/crimerates/)
-  * Xiqiao - 
+  * Xiqiao - [Weather Forecast](http://zhouxiqiao.com/itp/icm/08/data/)
 
 ## Week 7
 
