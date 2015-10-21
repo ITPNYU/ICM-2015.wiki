@@ -244,6 +244,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Jesse H - [documentation] (http://11bsouth.com/?p=168), [Sketch] (http://www.11bsouth.com/DataBounce/)
 * corbin -  [sketch] (http://stevejr.net/corbinordel/WindChimefinal/index.html)
 * Jordan - [documentation] (http://jordanfrand.com/2015/10/21/plotting-blood-sugar-readings/), [sketch] (http://jordanfrand.com/glucose%20date%20plot/)
+* Yan -[documentation](http://www.yanzpro.com/?p=463), [sketch](http://yanzpro.com/weather%20api/)
 
 ## Week 7
 
