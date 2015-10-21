@@ -176,6 +176,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
     -  Those are the biggies. Within the txt format there are couple list TSV  (tab separated values), CSV (comma separated values).  There might be a way to test the format on the fly but most of the time it is so much trouble to find the data source that you well know the format before it comes to you.  The tough thing is knowing the field names or field order coming in.  You can find documentation but in practice yourself using the print or console.log command to deconstruct the formatting within XML, JSON, CSV that is particular to the content.
 * Is there a way to port api data from p5 into our arduino sketches? - Jesse D
     - you bet.  maybe in the callback function for your data do a serial.print  Receiving stuff on the arduino is a little tougher than in p5 but very doable.
+* What are potential reasons why I keep getting an undefined value using API's? - Corbin
 
 
 ### Add Link Your Homework
@@ -187,7 +188,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=471), [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_08/)
 * Jesse D - [documentation] (http://pancake.wtf/2015/10/21/data-visualization/), [sketch] (http://pancake.wtf/data/)
 * Jesse H - [documentation] (http://11bsouth.com/?p=168), [Sketch (trouble uploading)] 
-
+*corbin -  [sketch] (http://stevejr.net/corbinordel/WindChimefinal/index.html)
 
 ## Week 7
 
