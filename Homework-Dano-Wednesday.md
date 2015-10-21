@@ -173,6 +173,8 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 
 ### Add Link Your Homework
 * Eve -- [documentation](http://itpblog.evejweinberg.com/2015/10/20/birds-the-word/), [sketch](http://itpblog.evejweinberg.com/Homework/CP4/)
+* Osama -- [documentation](http://www.osamasehgol.com/json-weather-watcher/),[sketch](http://www.osamasehgol.com/weather-watching/)
+
  
 
 ## Week 7
