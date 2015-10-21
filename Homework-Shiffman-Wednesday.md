@@ -12,7 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     - Create a "photobooth" with augmented snapshots from a camera. 
     - Create a "painting" system that colors pixels according to camera input. 
 
-2. Create a blog post documenting your work. __Also include two links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.__
+2. Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
 3. READ AND WATCH (optional):
   - Chapter 7 in Getting Started with p5.js.
@@ -54,7 +54,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
     - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
     - Gather data from a google spreadsheet and use in a sketch.
 
-2. Create a blog post documenting your work. __Also include two links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.__
+2. Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
 3. READ AND WATCH (optional):
   - Videos to come!
