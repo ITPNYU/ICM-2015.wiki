@@ -182,6 +182,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Ondina - [documentation](http://ondinafrate.com/wp-admin/post.php?post=612&action=edit), [sketch] (http://ondinafrate.com/icm/Homework_ICM_Week8/)
 * Aaron - [documentation](http://www.aaronmontoyamoraga.com/?p=471), [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_08/)
 * Jesse D - [documentation] (http://pancake.wtf/2015/10/21/data-visualization/), [sketch] (http://pancake.wtf/data/)
+* Jesse H - [documentation] (http://11bsouth.com/?p=168), [Sketch (trouble uploading)] 
 
 
 ## Week 7
