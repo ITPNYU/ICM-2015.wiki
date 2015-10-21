@@ -54,7 +54,7 @@ Note that half of you will present this week, the other half next. You should co
   * Zoe - [blog post] (http://www.zoebachman.net/itp/?p=285)
   * KC - [sketch] (http://kclathrop.com/ICM/_lathrop_week8/)
   * Cristina - [sketch] (http://www.ccannella.com/petfinder1020/)
-  * Dana - [sketch] (http://www.blondishmoment.com/icm/Dana_Does_Data%20HW/)
+  * Dana - [sketch] (http://www.blondishmoment.com/icm/Dana_Does_Data%20HW/), [blog] (http://www.blondishmoment.com/category/icm/)
   * Serena - [blog] (http://serenaparr.com/itp/2015/10/21/icm-week-8/)
 * Uploaders
   * Paula - 
