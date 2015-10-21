@@ -13,7 +13,7 @@ LOOKING THROUGH VIDEO PIXELS
 var vid; // to hold video element
 var img;
 
-var skipPixels = 1;
+var skipPixels = 2;
 var threshold = 25;
 
 
