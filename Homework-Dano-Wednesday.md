@@ -248,6 +248,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Jordan - [documentation] (http://jordanfrand.com/2015/10/21/plotting-blood-sugar-readings/), [sketch] (http://jordanfrand.com/glucose%20date%20plot/)
 * Yan -[documentation](http://www.yanzpro.com/?p=463), [sketch](http://yanzpro.com/weather%20api/)
 * Marcela -[documentation](http://itp.marcelanowak.com/planets/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_7_planets/)
+* gfunk - [just some code](: http://www.bringyourownlasers.com/2015/10/21/week-7-weather-conditions/)
 
 
 ## Week 7
