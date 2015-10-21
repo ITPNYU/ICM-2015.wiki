@@ -47,7 +47,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 ### Add Link Your Homework
 Note that half of you will present this week, the other half next. You should complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 * Presenters
-  * Lindsey - 
+  * Michelle - 
   * Mathura -
   * Zoe -
   * Paula - 
@@ -57,7 +57,7 @@ Note that half of you will present this week, the other half next. You should co
   * Serena -
 * Uploaders
   * Ruta - [sketch](http://itpruta.com/ICM/w8_homework2_loadtable%20&%20google%20image/), [blog](http://www.itpruta.com/week9-data-homework/)
-  * Michelle - 
+  * Lindsey - 
   * Sabrina -
   * Soyeon -
   * Melanie - 
