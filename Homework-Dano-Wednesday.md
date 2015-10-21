@@ -232,6 +232,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * What are potential reasons why I keep getting an undefined value using API's? - Corbin
 * How can I get all my data into my sketch without overloading p5? - Jordan
 * How can i get data from some website such as yelp with authority and security limitations with P5 - Yan
+* Why can't I use: this.x = window.innerWidth in my own function? -Marcela
 
 
 ### Add Link Your Homework
@@ -246,6 +247,8 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * corbin -  [sketch] (http://stevejr.net/corbinordel/WindChimefinal/index.html)
 * Jordan - [documentation] (http://jordanfrand.com/2015/10/21/plotting-blood-sugar-readings/), [sketch] (http://jordanfrand.com/glucose%20date%20plot/)
 * Yan -[documentation](http://www.yanzpro.com/?p=463), [sketch](http://yanzpro.com/weather%20api/)
+* Marcela -[documentation](http://itp.marcelanowak.com/planets/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_7_planets/)
+
 
 ## Week 7
 
