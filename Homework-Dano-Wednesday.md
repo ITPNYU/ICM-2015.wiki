@@ -231,7 +231,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
     - you bet.  maybe in the callback function for your data do a serial.print  Receiving stuff on the arduino is a little tougher than in p5 but very doable.
 * What are potential reasons why I keep getting an undefined value using API's? - Corbin
 * How can I get all my data into my sketch without overloading p5? - Jordan
-* How can i get data from some website such as yelp with authority and security limitations with P5
+* How can i get data from some website such as yelp with authority and security limitations with P5 - Yan
 
 
 ### Add Link Your Homework
