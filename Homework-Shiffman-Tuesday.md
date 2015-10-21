@@ -6,6 +6,35 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 4. Post your sketch online.
 
+## Week 9
+
+* READ AND WATCH
+  - Chapter 7 in Getting Started with p5.js.
+  - Videos to come!
+  - [All sound and video examples](https://github.com/ITPNYU/ICM-2015/raw/master/09_video_sound/09_video_sound.zip)
+  - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
+  - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
+
+These assignments are mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  There are two assignments, one using data and one using media.  You can combine the two if you like. Document your work below and pick one to show in class next week.  We'll follow this random order below:
+
+1. Create a sketch that uses an external data source.  
+    - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
+    - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
+    - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
+    - Gather data from a google spreadsheet and use in a sketch.
+
+2. Create a sketch that uses external media (sound or video).  Some ideas are:
+    - Make something responsive to microphone input.
+    - Create a "photobooth" with augmented snapshots from a camera. 
+    - Create a "painting" system that colors pixels according to camera input. 
+
+3. Create a blog post documenting your work.  Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+#### Add Homework Here
+* name -- links
+
+
+
 ## Week 8
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.
 
@@ -20,21 +49,7 @@ For **Tuesday, October 20th**, add your name and any links to data sources / API
 Question:
 it seems like lots of data isn't digitized or API'd or organized in csv files. what are some strategies for getting data from these kinds of sources—like archives, stuff that's in narrative form, etc.? Links: [u.n. photo archives] (http://www.unmultimedia.org/photo/) & SO MANY IDEAS for data projects in [ta-nehisi coates' "the case for reparations"] (http://www.theatlantic.com/magazine/archive/2014/06/the-case-for-reparations/361631/)
 
-
-
-------
-
-For **Tuesday October 27th**
-
-1. Create a sketch that uses an external data source.  
-    - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
-    - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
-    - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
-    - Gather data from a google spreadsheet and use in a sketch.
-
-3. Create a blog post documenting your work. __Also include two links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.__
-
-4. READ AND WATCH (optional):
+- READ AND WATCH (optional):
   - Videos to come!
   - Getting Started with p5.js - chapter 12
   - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
@@ -42,7 +57,7 @@ For **Tuesday October 27th**
   - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
   - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
-5. APIs that might be interesting
+- APIs that might be interesting
   * [ProgrammableWeb](http://www.programmableweb.com/)
   * http://en.wikipedia.org/wiki/List_of_open_APIs
   * https://gist.github.com/afeld/4952991
@@ -57,9 +72,7 @@ For **Tuesday October 27th**
   * [Museum APIs list](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
   * [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
 
-#### Add Homework Here
-- **You will present EITHER this assignment OR the video and sound assignment on October 27. You can, of course, combine the two into one if you'd like!**
-* name -- links
+
 
 
 
