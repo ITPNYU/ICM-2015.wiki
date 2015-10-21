@@ -6,6 +6,45 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 4. Post your sketch online.
 
+## Week 9
+1. Create a sketch that uses external media (sound or video).  Some ideas are:
+    - Make something responsive to microphone input.
+    - Create a "photobooth" with augmented snapshots from a camera. 
+    - Create a "painting" system that colors pixels according to camera input. 
+
+2. Create a blog post documenting your work. __Also include two links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.__
+
+3. READ AND WATCH (optional):
+  - Chapter 7 in Getting Started with p5.js.
+  - Videos to come!
+  - [All sound and video examples](https://github.com/ITPNYU/ICM-2015/raw/master/09_video_sound/09_video_sound.zip)
+  - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
+  - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
+  - See [Week 8](https://github.com/ITPNYU/ICM-2015/wiki/Homework-Shiffman-Tuesday#week-8) for links about data.
+
+#### Questions ([example questions](Example-Questions))
+* questions
+
+### Add Link Your Homework
+Note that the other half of you will present this week, but you should all complete both assignments, however.  Of course you can also present this week if you have a question or something you really want to get feedback on.
+* Presenters
+  * Paula - 
+  * Ruta -
+  * Lindsey -
+  * Xiqiao - 
+  * Sabrina -
+  * Soyeon - 
+  * Melanie - 
+  * Emmanuel -
+* Uploaders
+  * Michelle 
+  * Mathura -
+  * Zoe -
+  * KC - 
+  * Cristina -
+  * Dana - 
+  * Serena -
+
 ## Week 8
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
 
