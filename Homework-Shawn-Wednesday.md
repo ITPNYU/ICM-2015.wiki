@@ -257,7 +257,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 
 * Your Name [documentation](URL to Documentation), [sketch](URL to Sketch)
 * Shawn [examples from class](http://www.walking-productions.com/icm_2015/week8/)
-* **Christina Choi**
+* Christina Choi
 * **Danielle Butler**
 * EunJee Kim
 * Francesca Rodriguez Sawaya
@@ -268,7 +268,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Ravyn L Whitley**
 * Rebecca M Leopold
 * Reema Shah
-* Shir David
+* **Shir David**
 * **Wangshu Sun**
 * **Xiwei Huang** [sketch] http://xiweihuang.com/icm/hw/week7data/
 * Zach Coble
