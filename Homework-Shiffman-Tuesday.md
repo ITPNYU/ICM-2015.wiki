@@ -36,6 +36,8 @@ These assignments are mini trial runs for a final project.  They can be small sk
 eg. "data": ["2015-10-21",133.07]
 I only want to play with 133.07 but not "2015-10-21."
 How do I split between','comma? 
+
+
 #### Add Homework Here
 * name -- links
 
