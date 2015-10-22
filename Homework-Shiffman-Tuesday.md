@@ -30,6 +30,11 @@ These assignments are mini trial runs for a final project.  They can be small sk
     - Create a "painting" system that colors pixels according to camera input. 
 
 3. Create a blog post documenting your work.  Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+#### Questions
+* Don - How do I split the multiple values and take the only first or second value?
+eg. "data": ["2015-10-21",133.07]
+I only want to play with 133.07 but not "2015-10-21."
+How do I split between','comma? 
 
 #### Add Homework Here
 * name -- links
@@ -48,10 +53,7 @@ For **Tuesday, October 20th**, add your name and any links to data sources / API
 * Skylar - [Genius API] (http://genius.com/developers) -- Using annotations of lyrics from Genius I want to play with making an interactive map of New York that maps rap lyrics to the locations they are referencing. 
 * Jen -  Question: it seems like lots of data isn't digitized or API'd or organized in csv files. what are some strategies for getting data from these kinds of sources—like archives, stuff that's in narrative form, etc.? Links: [u.n. photo archives] (http://www.unmultimedia.org/photo/) & SO MANY IDEAS for data projects in [ta-nehisi coates' "the case for reparations"] (http://www.theatlantic.com/magazine/archive/2014/06/the-case-for-reparations/361631/)
 
-* DON - How do I split the multiple values and take the only first or second value?
-eg. "data": ["2015-10-21",133.07]
-I only want to play with 133.07 but not "2015-10-21."
-How do I split between','comma? 
+* DON - https://www.quandl.com/api/v3/datasets/CBOE/SKEW.json
 
 
  
