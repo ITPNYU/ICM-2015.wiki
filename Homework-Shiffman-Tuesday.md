@@ -35,8 +35,8 @@ These assignments are mini trial runs for a final project.  They can be small sk
 * Don - How do I split the multiple values and take the only first or second value?
 eg. "data": ["2015-10-21",133.07]
 I only want to play with 133.07 but not "2015-10-21."
-How do I split between','comma? 
-
+How do I split between','comma?  -  I used "subset()." Question solved. 
+ 
 
 #### Add Homework Here
 * name -- links
