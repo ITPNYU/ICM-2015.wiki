@@ -266,7 +266,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Kevin G Stirnweis [documentation](http://www.itp.kevings.com/updated-2015-school-shootings-map/), [sketch](http://www.itp.kevings.com/2015schoolshootingsupdate/)
 * Leslie E Ruckman [documentation](), [sketch](http://leslieruckman.com/projects/ruckman_week7/)
 * **Ravyn L Whitley** [documentation](http://www.ravynwhitley.com/data/), [sketch](http://www.ravynwhitley.com/week8/)
-* Rebecca M Leopold [documentation](http://oldobjectsnewideas.com/data/), [sketch] (http://oldobjectsnewideas.com/_icm/10232015_weather/), (http://oldobjectsnewideas.com/_icm/10202015_redwingblack/)
+* Rebecca M Leopold [documentation](http://oldobjectsnewideas.com/data/), [sketch1] (http://oldobjectsnewideas.com/_icm/10232015_weather/), [sketch2](http://oldobjectsnewideas.com/_icm/10202015_redwingblack/)
 * Reema Shah
 * **Shir David**
 * **Wangshu Sun** [documentation](http://www.sunwangshu.com/2015/10/21/week-08-the-curiosity-rover/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week08/) -- the Curiosity Rover
