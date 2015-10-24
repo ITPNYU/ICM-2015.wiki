@@ -81,6 +81,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nicola Carpeggiani [documentation] (), [sketch] (http://www.nicolacarpeggiani.com/projects/ICM/WEEK7/)
 * Naoki Ishizuka [documentation] (), [sketch] (http://www.naokiishizuka.com/projects/icm/assignment6_v1/)
 * Yao [documentation] (), [sketch] (http://wangxinyao-design.com/icm/assignment6/)
+* Nikita [documentation] (http://www.nikitahuggins.com/2015/10/16/freestyle-fridays/), [sketch] (http://nikitahuggins.com/Projects/ICM/hw7_nikita/)
 
 
 ## Week 5
