@@ -108,7 +108,7 @@ For **Tuesday, October 20th**, add your name and any links to data sources / API
 * Chino - [The Greatest Show on Earth](http://itp.chino.kim/icm/06_freakshow/)  
 * Angela - [Gilda's Birthday Sketch] (http://angelaitp.com/PROJECTS/GildaSketchFINAL/)
 * Carrie - [Create A Ball](http://carrie-yuezhang.com/donut/) [documentation](http://www.carrie-yuezhang.com/2015/10/16/create-a-ball/)
-* Gal - [sketch](http://gal-nissim.com/ICM/Cat/)
+* Gal - [sketch](http://gal-nissim.com/ICM/Cat/)[documentation] (http://www.gal-nissim.com/2015/10/16/cat-bland/)
 * Ying - [RainbowBox](http://heying.info/child_rainbow_box/)
 * Hao - [NyanCat](http://www.haodoyouturnthison.com/ICM/nyancat/), [doc](http://www.haodoyouturnthison.com/2015/10/icm_hw6-nyancat/)
 * Yun - [Triathlon](http://www.yunllii.com/ICM/week6/) 
