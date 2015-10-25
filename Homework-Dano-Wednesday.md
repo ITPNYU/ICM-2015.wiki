@@ -15,7 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 Create a project making use of video or sound input or output.
 
 ### Questions ([example questions](Example-Questions))
-* 
+* How do you mirror a video capture image? -- jason
 
 ### Add Link Your Homework
 * Person -- [documentation](http://....), [sketch](http://....)
