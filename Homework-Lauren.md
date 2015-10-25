@@ -84,6 +84,8 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 *Isabel Donlon - [Documentation](http://www.isabel-donlon.com/blob/2015/10/15/dom-days/)
 * Xuhui Xu - [Sketch](http://www.alexxu1992.com/icm/assignments/6.The%20scene/)
 * Esther Hersh - [Sketch](http://estherhershitp.com/guitar/)
+* Regina Vetka - [Sketch](http://www.blog.reginavetka.com/projects/Week%208/)
+
 
 **Section 4 (3:20pm to 5:50pm)**
 * Jamie Charry - [sketch1](http://itp.jcharry.com/albers) , [sketch2](http://itp.jcharry.com/cardMatch) , [documentation](http://itp.jcharry.com/playing-with-the-dom/)
