@@ -44,7 +44,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 
 
 #### Questions ([example questions](Example-Questions))
-* Post your question here
+* If I'm working with hashtags, is there a way to combine the results of multiple hashtags? For example the default result would have the hashtage "bikes" and the user could search for "3speed" within those results. - Isabel
 
 #### Add Homework Here
 **Section 2 (12:10pm to 2:40pm)**
