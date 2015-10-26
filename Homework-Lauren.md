@@ -75,6 +75,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * If I'm working with hashtags, is there a way to combine the results of multiple hashtags? For example the default result would have the hashtage "bikes" and the user could search for "3speed" within those results. - Isabel
 * How can I make a button open a link? - Nicole
 * How to manipulate the string data in JSON, for example on the openweathermap the city's weather.main. - Xuhui
+* How can I use data from one API to call another API? It seems JSON loading takes long time and the second JSON begin loading before the first one is done. - Yiting Liu
 
 #### Add Homework Here
 **Section 2 (12:10pm to 2:40pm)**
