@@ -6,7 +6,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post your sketch online.
 4. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
 
-## Week 9
+## Week 9 (due 11/5)
 
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
 
