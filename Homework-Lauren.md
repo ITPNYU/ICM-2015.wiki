@@ -92,6 +92,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Peiyu Luo- [sketch](http://www.peiyu-luo.com/Projects/week8/)
 * Jae Woo HA - [sketch & documentation] (http://www.jaewooha.com/category/icm/)
 * Esther Hersh  - [sketch] (http://estherhershitp.com/obama_approval_rating/)
+* Jamal Combs - [sketch] (https://jamalcombs.wordpress.com)
 
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
