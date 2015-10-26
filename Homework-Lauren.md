@@ -60,6 +60,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Fengyi Zhu - [sketch](http://\/www.fengyizhu.com/project/Wind/)
 * Katie Temrowski - [sketch 1](http://www.katietworks.com/ALPHABET%20PROJECT) [sketch 2](http://www.katietworks.com/Data) [documentation](http://www.katietworks.com/icm-data/)
 * Yuli Cai - [sketch](http://caiyuli.com/projects/icm/w7Data_windSimulation/) - [documentation](http://caiyuli.com/wind-simulation-icm-w7/)
+* Peiyu Luo- [sketch](http://www.peiyu-luo.com/Projects/week8/)
 
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
