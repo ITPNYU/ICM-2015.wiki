@@ -105,6 +105,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/10/26/first-fail-attempt-for-icm/) - [sketch - still work in progress] (http://www.neon-sense.com/projects/maps/)
 * Jenn Tis - [sketch] (http://www.jennifertis.com/ICM_BeyonceWeather/)
 * Jamie - [sketch] (http://jamieruddyitp.com/projects/ICM/Bermuda%20Triangle/)
+* Annie Goodfriend - [sketch1] (http://annekgoodfriend.com/icm/weather%20api%20simple%20app/), [sketch2] (http://annekgoodfriend.com/icm/nytimes%20api%20top%205%20Hits/),[sketch3] (http://annekgoodfriend.com/icm/nytimes%20api%20weekly%20graph/),[sketch4] (http://annekgoodfriend.com/icm/nytimes%20api%20weekly%20comparison/), [documentation] (http://annekgoodfriend.com/1137-2/)
 
 ## Week 7
 
