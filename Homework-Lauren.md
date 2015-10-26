@@ -50,6 +50,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 **Section 2 (12:10pm to 2:40pm)**
 * name - [sketch](http://) - [blog post](http://)
 * Quest Kennelly - [sketch and blog post](http://www.questkennelly.com/index.php/icm-2/)
+* Regina Vetka - [sketch](http://www.blog.reginavetka.com/projects/winddata/) - [blog post](http://www.blog.reginavetka.com/2015/10/26/wind-data/)
 
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
