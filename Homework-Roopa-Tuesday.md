@@ -25,6 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Add homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
 * Kasia -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://kasia.dreamhosters.com/homework/pro_emilky/)
+* Jasmine -- documentation, [sketch](http://jasmineclee.net/projects/icm/favorite-sounds/)
 
 ## Week 8
 * READ AND WATCH
