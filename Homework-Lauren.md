@@ -6,6 +6,26 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post your sketch online.
 4. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
 
+## Week 9
+
+Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
+
+1. Create a sketch that uses external media (sound or video).  Some ideas are:
+    - Make something responsive to microphone input.
+    - Create a "photobooth" with augmented snapshots from a camera. 
+    - Create a "painting" system that colors pixels according to camera input. 
+
+2. Create a blog post documenting your work. __Also include two links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.__
+
+3. READ AND WATCH (optional):
+  - Chapter 7 in Getting Started with p5.js.
+  - Videos to come!
+  - [All sound and video examples](https://github.com/ITPNYU/ICM-2015/raw/master/09_video_sound/09_video_sound.zip)
+  - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
+  - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
+  - See [Week 8](https://github.com/ITPNYU/ICM-2015/wiki/Homework-Shiffman-Tuesday#week-8) for links about data.
+
+
 ## Week 8
 
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
