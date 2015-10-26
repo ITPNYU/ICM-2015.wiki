@@ -63,7 +63,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Jamie Charry - [sketch](http://itp.jcharry.com/artistComparator/) - [documentation](http://itp.jcharry.com/working-with-data-icm-week-8/)
 * David Lockard - [sketch](http://www.davidlockard.net/projects/data1/) - [documentation](http://www.davidlockard.net/computationalmedia/itp-geography-quiz-working-with-data/#more-159)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/DroneStrikes_prelim/) - [documentation](http://www.itp.jasminesoltani.com/2015/10/26/drone-strike-deaths/)
-* Kritchaya Twitchsri - [sketch](working in progress) - [documentation](http://www.ppaperplane.com/2015/10/26/json-aurora-borelis-forecast/)
+* Kritchaya Twitchsri - [sketch(work in progress)](http://ppaperplane.com/ICM/sunset/) - [documentation](http://www.ppaperplane.com/2015/10/26/json-aurora-borelis-forecast/)
 
 ## Week 7
 
