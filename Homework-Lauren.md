@@ -82,7 +82,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Quest Kennelly - [Sketch and Documentation](http://www.questkennelly.com/index.php/icm-2/)
 * Katie Temrowski - [Sketch](http://www.katietworks.com/ICM_NightSky/), [Documentation] (http://www.katietworks.com/icm-learning-dom/)
 * Yue(Melody) Hu - [Sketch](http://anyemelody.com/ICM/sixthwork/)
-* Yuli Cai - [Sketch](http://caiyuli.com/projects/icm_w6/)
+* Yuli Cai - [Sketch](http://caiyuli.com/caiyuli.com/projects/icm/w6)
 * Kylin Che - [Sketch](http://kylinsays.com/projects/1/)
 *Isabel Donlon - [Documentation](http://www.isabel-donlon.com/blob/2015/10/15/dom-days/)
 * Xuhui Xu - [Sketch](http://www.alexxu1992.com/icm/assignments/6.The%20scene/)
@@ -145,7 +145,7 @@ function draw() {
 * Yue(Melody) Hu - [link](http://anyemelody.com/ICM/fifthwork/)
 * Yiting Liu - [sketch](http://yitingliu.com/icm/week5_rhythm/)
 * Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/ICMweek5/)
-* Yuli Cai - [sketch](http://caiyuli.com/projects/force_ball_music/)
+* Yuli Cai - [sketch](http://caiyuli.com/caiyuli.com/projects/icm/w5_force_ball_music)
 * Xuhui Xu - [sketch](http://www.alexxu1992.com/icm/assignments/The%20control%20of%20the%20spacecraft/)
 * Quest Kennelly - [sketch] (http://www.questkennelly.com/index.php/icm-2/)
 
@@ -191,7 +191,7 @@ function draw() {
 * Quest Kennelly - [sketch and documentation](http://www.questkennelly.com/index.php/icm-2/)
 * Nicole He - [sketch](http://nicole.pizza/itp/icm/week4-allergic-to-love-v2.3/) - [documentation](http://nicole.pizza/itp/2015/10/01/icm-week-4-allergic-to-love-v2-3/)
 * Jamal Combs - [documentation](https://jamalcombs.wordpress.com/2015/10/01/using-objects-and-the-draw-function-in-p5-js/)
-* Yuli Cai - [sketch](http://caiyuli.com/projects/darkIsComing/) - [documentation](http://caiyuli.com/dark-is-coming-icm-w4/)
+* Yuli Cai - [sketch](http://caiyuli.com/caiyuli.com/projects/icm/w4_darkIsComing) - [documentation](http://caiyuli.com/dark-is-coming-icm-w4/)
 * Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/Week4Homework/) - [documentation](http://www.peiyu-luo.com/2015/09/30/icm04/)
 * Melody - [documentation](http://anyemelody.com/2015/10/01/icm-week-4/)
 * Katie Temrowski [documentation](http://www.katietworks.com/icm-clean-up-your-code-operation-color-overload/)
@@ -243,7 +243,7 @@ function draw() {
 * Fengyi, Perry [Sketch](http://fengyizhu.com/project/ICM_A3_CODE/) Press Your Mouse
 * Isabel,  Melody [Sketch:](http://www.isabel-donlon.com/p5jsprojects/p3final/)
 * Kennelly, Quest [Sketch and Documentation:](http://www.questkennelly.com/index.php/icm-2/)
-* Yuli, Kylin [Sketch:](http://caiyuli.com/projects/ICM_let_the_ball_go/) Bad red eye! Click it!
+* Yuli, Kylin [Sketch:](http://caiyuli.com/caiyuli.com/projects/icm/w3_let_the_ball_go) Bad red eye! Click it!
 * Jamal, Alex [Sketch:](http://www.alexxu1992.com/icm/assignments/The%20Spacecraft/)
 * Regina, Yiting [Sketch:](http://www.blog.reginavetka.com/projects/ICM%20Yiting%20&%20Regina/) Scroll down to see all the sketches
 * [Katie's Sketch](http://katietworks.com/ICM_Week3_PaperAirplane/) [Katie's Documentation](http://www.katietworks.com/icm-week-3-paper-plane/) ,[Jae Woo's sketch] (http://www.jaewooha.com/week3_ICM/), [Jae Woo's documentation] (http://www.jaewooha.com/category/icm/)
@@ -300,7 +300,7 @@ function draw() {
 * Nicole He - [documentation](http://nicole.pizza/itp/2015/09/13/icm-week-2-the-beach/), [sketch](http://nicole.pizza/itp/icm/week2-beach/)
 * Yiting Liu - [documentation](http://www.yitingliu.com/icm/icm-week2-homework/), [sketch](http://www.yitingliu.com/icm/week2_homework)
 * Regina Vetka - [documentation](http://www.blog.reginavetka.com/2015/09/14/animation-i/), [sketch](http://www.blog.reginavetka.com/projects/animation/) 
-* Yuli Cai - [documentation](http://caiyuli.com/2015/09/14/icm-2nd-week-living/), [sketch](http://caiyuli.com/projects/week2Assignments/) 
+* Yuli Cai - [documentation](http://caiyuli.com/2015/09/14/icm-2nd-week-living/), [sketch](http://caiyuli.com/caiyuli.com/projects/icm/w2_Living) 
 * Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/16/icm-week2/), [sketch](http://www.peiyu-luo.com/Projects/week2HomeWork/ 
 * Fengyi Franklin Zhu - [documentation](http://www.fengyizhu.com/archives/277), [sketch](http://fengyizhu.com/project/ICM_A2_G/)
 * Katie Temrowski - [documentation](http://www.katietworks.com/icm-sketch-2-color-overload/), [sketch: Project Color Overload](http://www.katietworks.com/ICM_Color_Overload/) - lots of colors! beware haha!
@@ -391,7 +391,7 @@ function draw() {
 * JAE WOO HA - [documentation](http://www.jaewooha.com/2015/09/07/icm-assignment-1/), [sketch](http://jaewooha.com/week1_ICM/)
 * William Kennelly - [documentation](http://www.questkennelly.com/index.php/icm-2/), [sketch](http://questkennelly.com/sketch01/)
 * Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/09/icm01/), [sketch](http://www.peiyu-luo.com/Projects/Week1HomeWork/)
-* Yuli Cai - [documentation](http://caiyuli.com/2015/09/09/icm-1st-week-drawing-a-portrait-with-p5/), [sketch](http://caiyuli.com/projects/drawPortrait_p5/)
+* Yuli Cai - [documentation](http://caiyuli.com/2015/09/09/icm-1st-week-drawing-a-portrait-with-p5/), [sketch](http://caiyuli.com/caiyuli.com/projects/icm/w1_drawPortrait_p5)
 * Xuhui Xu - [documentation](http://www.alexxu1992.com/2015/09/09/the-portrait-of-my-neighbor-yiting/), [sketch]
 (http://www.alexxu1992.com/icm/assignments/2.%20The%20portrait%20of%20the%20neighbor/The%20Portrait/)
 * Jamal Combs - [documentation] (https://jamalcombs.wordpress.com/2015/09/09/classmate-portrait/), [sketch] (https://jamalcombs.wordpress.com/2015/09/09/classmate-portrait/)
