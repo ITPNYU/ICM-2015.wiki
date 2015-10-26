@@ -23,7 +23,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - [All sound and video examples](https://github.com/ITPNYU/ICM-2015/raw/master/09_video_sound/09_video_sound.zip)
   - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
   - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
-  - See [Week 8](https://github.com/ITPNYU/ICM-2015/wiki/Homework-Shiffman-Tuesday#week-8) for links about data.
+  - See [Week 8](https://github.com/ITPNYU/ICM-2015/wiki/Homework-Lauren#week-8) for links about data.
 
 
 #### Add Homework Here
