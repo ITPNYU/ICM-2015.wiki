@@ -55,6 +55,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * name - [sketch](http://) - [blog post](http://)
 * Jamie Charry - [sketch](http://itp.jcharry.com/artistComparator/) - [documentation](http://itp.jcharry.com/working-with-data-icm-week-8/)
 * David Lockard - [sketch](http://www.davidlockard.net/projects/data1/) - [documentation](http://www.davidlockard.net/computationalmedia/itp-geography-quiz-working-with-data/#more-159)
+* Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/DroneStrikes_prelim/) - [documentation](http://www.itp.jasminesoltani.com/2015/10/26/drone-strike-deaths/)
 
 ## Week 7
 
