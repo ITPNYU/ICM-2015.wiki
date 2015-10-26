@@ -57,7 +57,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Yiting Liu - [sketch](http://yitingliu.com/icm/week8_dandelion/index.html) - [blog post](http://www.yitingliu.com/icm/dandelion/)
 * Isabel Donlon - [sketch](http://www.isabel-donlon.com/p5jsprojects/hotlinething/) - [documentation](http://www.isabel-donlon.com/blob/2015/10/26/drakedata/)
 * Xuhui Xu - [sketch](http://www.alexxu1992.com/icm/assignments/8.%20Connect%20to%20the%20API/Connect%20the%20Data%20online/)
-* Fengyi Zhu - [sketch](http://http://www.fengyizhu.com/project/Wind/)
+* Fengyi Zhu - [sketch](http://\/www.fengyizhu.com/project/Wind/)
 
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
