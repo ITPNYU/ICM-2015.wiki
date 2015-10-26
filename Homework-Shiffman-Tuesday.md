@@ -36,7 +36,7 @@ These assignments are mini trial runs for a final project.  They can be small sk
 eg. "data": ["2015-10-21",133.07]
 I only want to play with 133.07 but not "2015-10-21."
 How do I split between','comma?  -  I used "subset()." Question solved. 
-* Angela - Even after talking with two people about code, and such, I find myself even farther back behind square one. There seems to be no winning against the API. And the P5 book does not take into account APIs that come from a link, like NYTimes and petFinder :( I don't know how I circled back to square one...but my question is simply, why is this never working/such a nightmare?
+* Angela - Even after talking with two people about code, and such, I find myself even farther back behind square one. There seems to be no winning against the API. And the P5 book does not take into account APIs that come from a link, like NYTimes and petFinder. I don't know how I circled back to square one...My question is...why is this such a daunting, wild task that seems to have a minimal success rate?
  
 
 #### Add Homework Here
