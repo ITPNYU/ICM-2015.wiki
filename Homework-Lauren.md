@@ -67,6 +67,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Kritchaya Twitchsri - [sketch(work in progress)](http://ppaperplane.com/ICM/sunset/) - [documentation](http://www.ppaperplane.com/2015/10/26/json-aurora-borelis-forecast/)
 * Jared Friedman - [sketch] (http://www.gemuse.org/GhostGame) <- currently the victim of some sort of Gremlin, runs fine in the p5 editor and my browser, just not on the actual internet...
 * Jed Watson - [documentation] (http://www.jeddwatson.com/2015/10/26/school-data/) - [sketch] (http://jeddwatson.com/Projects%20ICM/Week%207/Json%20Office%20hours)
+* Xingjian An - [sketch](http://xingjianan.com/projects/week8_assignment/)
 
 ## Week 7
 
