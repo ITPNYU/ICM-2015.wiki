@@ -64,6 +64,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * David Lockard - [sketch](http://www.davidlockard.net/projects/data1/) - [documentation](http://www.davidlockard.net/computationalmedia/itp-geography-quiz-working-with-data/#more-159)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/DroneStrikes_prelim/) - [documentation](http://www.itp.jasminesoltani.com/2015/10/26/drone-strike-deaths/)
 * Kritchaya Twitchsri - [sketch(work in progress)](http://ppaperplane.com/ICM/sunset/) - [documentation](http://www.ppaperplane.com/2015/10/26/json-aurora-borelis-forecast/)
+* Jared Friedman - [sketch] (http://www.gemuse.org/GhostGame) <- currently the victim of some sort of Gremlin, runs fine in the p5 editor and my browser, just not on the actual internet...
 
 ## Week 7
 
