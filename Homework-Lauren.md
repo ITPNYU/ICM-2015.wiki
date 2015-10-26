@@ -103,6 +103,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Jed Watson - [documentation] (http://www.jeddwatson.com/2015/10/26/school-data/) - [sketch] (http://jeddwatson.com/Projects%20ICM/Week%207/Json%20Office%20hours)
 * Xingjian An - [sketch](http://xingjianan.com/projects/week8_assignment/)
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/10/26/first-fail-attempt-for-icm/) - [sketch - still work in progress] (http://www.neon-sense.com/projects/maps/)
+*Jenn Tis - [sketch] (http://www.jennifertis.com/ICM_BeyonceWeather/)
 
 ## Week 7
 
