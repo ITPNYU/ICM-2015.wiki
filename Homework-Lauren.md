@@ -54,6 +54,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Regina Vetka - [sketch](http://www.blog.reginavetka.com/projects/winddata/) - [blog post](http://www.blog.reginavetka.com/2015/10/26/wind-data/)
 * Nicole He - [Soulmate Machine](http://nicole.pizza/itp/icm/week8-soulmatemachine/) - [documentation](http://nicole.pizza/itp/2015/10/26/icm-week-8-soulmate-machine-data-apis/)
 * Yiting Liu - [sketch](http://yitingliu.com/icm/week8_dandelion/index.html) - [blog post](http://www.yitingliu.com/icm/dandelion/)
+* Isabel Donlon - [sketch](http://www.isabel-donlon.com/p5jsprojects/hotlinething/) - [documentation](http://www.isabel-donlon.com/blob/2015/10/26/drakedata/)
 
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
@@ -87,7 +88,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Yue(Melody) Hu - [Sketch](http://anyemelody.com/ICM/sixthwork/)
 * Yuli Cai - [Sketch](http://caiyuli.com/caiyuli.com/projects/icm/w6)
 * Kylin Che - [Sketch](http://kylinsays.com/projects/1/)
-*Isabel Donlon - [Documentation](http://www.isabel-donlon.com/blob/2015/10/15/dom-days/)
+* Isabel Donlon - [Documentation](http://www.isabel-donlon.com/blob/2015/10/15/dom-days/) [Another post](http://www.isabel-donlon.com/blob/2015/10/26/mac-memories/)
 * Xuhui Xu - [Sketch](http://www.alexxu1992.com/icm/assignments/6.The%20scene/)
 * Esther Hersh - [Sketch](http://estherhershitp.com/guitar/)
 * Regina Vetka - [Sketch](http://www.blog.reginavetka.com/projects/Week%208/)
