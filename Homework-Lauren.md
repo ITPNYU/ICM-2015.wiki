@@ -45,12 +45,14 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 
 #### Questions ([example questions](Example-Questions))
 * If I'm working with hashtags, is there a way to combine the results of multiple hashtags? For example the default result would have the hashtage "bikes" and the user could search for "3speed" within those results. - Isabel
+* How can I make a button open a link? - Nicole
 
 #### Add Homework Here
 **Section 2 (12:10pm to 2:40pm)**
 * name - [sketch](http://) - [blog post](http://)
 * Quest Kennelly - [sketch and blog post](http://www.questkennelly.com/index.php/icm-2/)
 * Regina Vetka - [sketch](http://www.blog.reginavetka.com/projects/winddata/) - [blog post](http://www.blog.reginavetka.com/2015/10/26/wind-data/)
+* Nicole He - [Soulmate Machine](http://nicole.pizza/itp/icm/week8-soulmatemachine/) - [documentation](http://nicole.pizza/itp/2015/10/26/icm-week-8-soulmate-machine-data-apis/)
 
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
