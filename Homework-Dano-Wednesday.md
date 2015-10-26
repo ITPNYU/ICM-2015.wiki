@@ -19,7 +19,7 @@ Create a project making use of video or sound input or output.
 
 ### Add Link Your Homework
 * Person -- [documentation](http://....), [sketch](http://....)
-
+* jason -- [documentation](http://www.jasonbeck.info/2015/10/26/spinning-line-portraits/), [sketch](http://jasonbeck.info/ICM_Projects/VidSoundManLinesV2/)
 
 STRAIGHT PIXELS
 ```
