@@ -19,8 +19,12 @@ A big part of learning at ITP is learning from each other. So share your work an
     - Make a "VJ turntable" for video.
     - Use [Clmtrackr](https://github.com/auduno/clmtrackr) face tracking and create a particle system that emanates from a person's mouth or eyes or. . . .?
 
+#### Questions
+* In the pointilism example in the dropbox, is it possible to make the ellipses appear more quickly? (Kasia)  
+
 #### Add homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
+* Kasia -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://kasia.dreamhosters.com/homework/pro_emilky/)
 
 ## Week 8
 * READ AND WATCH
