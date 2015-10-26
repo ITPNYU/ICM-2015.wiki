@@ -59,7 +59,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Xuhui Xu - [sketch](http://www.alexxu1992.com/icm/assignments/8.%20Connect%20to%20the%20API/Connect%20the%20Data%20online/)
 * Fengyi Zhu - [sketch](http://\/www.fengyizhu.com/project/Wind/)
 * Katie Temrowski - [sketch 1](http://www.katietworks.com/ALPHABET%20PROJECT) [sketch 2](http://www.katietworks.com/Data) [documenation]
-
+* Yuli Cai - [sketch](http://caiyuli.com/projects/icm/w7Data_windSimulation/) - [documentation](http://caiyuli.com/wind-simulation-icm-w7/)
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
 * Jamie Charry - [sketch](http://itp.jcharry.com/artistComparator/) - [documentation](http://itp.jcharry.com/working-with-data-icm-week-8/)
