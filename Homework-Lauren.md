@@ -53,7 +53,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Quest Kennelly - [sketch and blog post](http://www.questkennelly.com/index.php/icm-2/)
 * Regina Vetka - [sketch](http://www.blog.reginavetka.com/projects/winddata/) - [blog post](http://www.blog.reginavetka.com/2015/10/26/wind-data/)
 * Nicole He - [Soulmate Machine](http://nicole.pizza/itp/icm/week8-soulmatemachine/) - [documentation](http://nicole.pizza/itp/2015/10/26/icm-week-8-soulmate-machine-data-apis/)
-
+* Yiting Liu - [sketch](http://yitingliu.com/icm/week8_dandelion/index.html) - [blog post](http://www.yitingliu.com/icm/dandelion/)
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
 * Jamie Charry - [sketch](http://itp.jcharry.com/artistComparator/) - [documentation](http://itp.jcharry.com/working-with-data-icm-week-8/)
