@@ -58,7 +58,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Isabel Donlon - [sketch](http://www.isabel-donlon.com/p5jsprojects/hotlinething/) - [documentation](http://www.isabel-donlon.com/blob/2015/10/26/drakedata/)
 * Xuhui Xu - [sketch](http://www.alexxu1992.com/icm/assignments/8.%20Connect%20to%20the%20API/Connect%20the%20Data%20online/)
 * Fengyi Zhu - [sketch](http://\/www.fengyizhu.com/project/Wind/)
-* Katie Temrowski - [sketch 1](http://www.katietworks.com/ALPHABET20%PROJECT) [sketch 2](http://www.katietworks.com/Data) [documenation]
+* Katie Temrowski - [sketch 1](http://www.katietworks.com/ALPHABET%20PROJECT) [sketch 2](http://www.katietworks.com/Data) [documenation]
 
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
