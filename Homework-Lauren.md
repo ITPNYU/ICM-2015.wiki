@@ -26,6 +26,14 @@ Start thinking about and doing some mini trial runs for a final project.  They c
   - See [Week 8](https://github.com/ITPNYU/ICM-2015/wiki/Homework-Shiffman-Tuesday#week-8) for links about data.
 
 
+#### Add Homework Here
+**Section 2 (12:10pm to 2:40pm)**
+* Name - [link](http://) - [documentation](http://)
+
+**Section 4 (3:20pm to 5:50pm)**
+* Name - [link](http://) - [documentation](http://)
+
+
 ## Week 8
 
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
