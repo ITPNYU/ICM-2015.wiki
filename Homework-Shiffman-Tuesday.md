@@ -48,7 +48,7 @@ eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-
 * CARRIE : [city humidity] (http://carrie-yuezhang.com/weather/)
 * chino : [slideshow] (http://itp.chino.kim/icm/ppt_gen/)
 * Ying : [document] (http://www.heying.info/data_sound_icm_week89/) , [sketch](http://heying.info/Dream_001/)
-* Hao : [Your Movie Personality?] (http://www.haodoyouturnthison.com/ICM/moviefortune/) (not working...)
+* Hao : [Your Movie Personality?] (http://www.haodoyouturnthison.com/ICM/moviefortune/) [Gist] (https://gist.github.com/arocter/9fcd9123402fbcd606c5)
 * Yuchi : [Yellow Taxi Trips 2014 in NYC] (http://www.yuchima.com/projects/NYCtaxi2014/)  [documentation](http://www.yuchima.com/2015/10/27/data-visual/)
 * Jen: ['israel' & 'palestine' in the u.n. photo archive](http://jkitppit.com/icm/151015_israelpalestine/), [brooklyn museum api](http://www.jkitppit.com/2015/10/27/icm-brooklyn-museum-api/)
 * Angela - [Petfinder API] (http://www.angelaitp.com/PROJECTS/PetFinder4/), [Sound via VisLang] (http://www.angelaitp.com/PROJECTS/Flashing%20Brightness%20with%20Button%20With%20Music), [blog] (http://www.angelaitp.com/2015/10/27/apim-hitting-my-head-against-the-wall/)
