@@ -23,6 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * In the pointilism example in the dropbox, is it possible to make the ellipses appear more quickly? (Kasia)
 * Is there a way to append to an array sound files that were recorded on the local server, to later call them up to play at random? (Eric)
 * How do we make links on the canvas again? (Lisa) 
+* How can you manipulate or change the speed of a video on P5? -- (Adi)
 
 #### Add homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
