@@ -47,7 +47,7 @@ eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-
 * GAL : [DATA+SOUND] (http://gal-nissim.com/ICM/bird_data_obj/),[DOC](http://www.gal-nissim.com/2015/10/27/data-sound-birds/)
 * CARRIE : [city humidity] (http://carrie-yuezhang.com/weather/)
 * chino : [slideshow] (http://itp.chino.kim/icm/ppt_gen/)
-* Ying : [document] (http://www.heying.info/data_sound_icm_week89/) [sketch](http://heying.info/Dream_001/)
+* Ying : [document] (http://www.heying.info/data_sound_icm_week89/) , [sketch](http://heying.info/Dream_001/)
 
 ## Week 8
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.
