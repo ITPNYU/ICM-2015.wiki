@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
 * Kasia -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://kasia.dreamhosters.com/homework/pro_emilky/)
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/131979327928/just-like-music-assignment-8), [sketch](http://jasmineclee.net/projects/icm/good-taste/)
-* Andrew Telichan-Phillips -- [documentation] (http://telichan.com/icm-homework-10/)
+* Andrew Telichan-Phillips -- [documentation] (http://telichan.com/icm-homework-10/), [sketch] (ftp://anon%40telichan.com:anon0@telichan.com/ATP_hw8-9c/)
 * Eric -- [documentation](), [sketch](http://computational.byethost18.com/NYCviews/)
 
 ## Week 8
@@ -60,7 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lisa Jamhoury -- [documentation](http://lmj.io/magic-8/), [sketch](http://lmj.io/projects/icm/magic-8-ball/)
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/10/20/building-buildings/), [sketch](http://computational.byethost18.com/hw7/)
 * Anqi Zhao -- [documentation](),[sketch](http://angelinazhao.com/chemical_game/chemical_game)
-* Andrew Telichan-Phillips -- [documentation](http://telichan.com/icm-homework-8-9/)
+* Andrew Telichan-Phillips -- [documentation](http://telichan.com/icm-homework-8-9/), [sketch] (ftp://anon%40telichan.com:anon0@telichan.com/ATP_hw8-9b%202/)
 
 ## Week 7
 
