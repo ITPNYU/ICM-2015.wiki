@@ -50,6 +50,7 @@ eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-
 * Ying : [document] (http://www.heying.info/data_sound_icm_week89/) , [sketch](http://heying.info/Dream_001/)
 * Hao : [Your Movie Personality?] (http://www.haodoyouturnthison.com/ICM/moviefortune/)
 * Yuchi : [Yellow Taxi Trips 2014 in NYC] (http://www.yuchima.com/projects/NYCtaxi2014/) 
+
 ## Week 8
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.
 
