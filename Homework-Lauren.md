@@ -93,6 +93,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Jae Woo HA - [sketch & documentation] (http://www.jaewooha.com/category/icm/)
 * Esther Hersh  - [sketch] (http://estherhershitp.com/obama_approval_rating/)
 * Jamal Combs - [documentation] (https://jamalcombs.wordpress.com)
+* Melody Hu - [sketch](http://anyemelody.com/ICM/eighthwork/)
 
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
