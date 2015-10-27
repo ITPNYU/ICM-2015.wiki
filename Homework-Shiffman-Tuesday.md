@@ -44,6 +44,7 @@ eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-
 * CHELSEA : [DATA ATTEMPT](http://www.chelseapfohl.nyc/moonphase), [DOCUMENTATION](http://www.chelseapfohl.nyc/2015/10/27/api-data/)
 * OLIVIA : [DATA] (http://cuevainteractive.com/JSON_blk_population/), [SOUND -- this one is taking way long to load now that I've put it on the server...why?] (http://cuevainteractive.com/dj_slider/) [DOCUMENTATION] (http://www.cuevainteractive.com/?p=291)
 * GAL : [DATA+SOUND] (http://gal-nissim.com/ICM/bird_data_obj/)
+* CARRIE : [city humidity] (http://carrie-yuezhang.com/weather/)
 
 
 ## Week 8
