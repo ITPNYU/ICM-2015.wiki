@@ -35,6 +35,7 @@ These assignments are mini trial runs for a final project.  They can be small sk
 * Don - How do I split the multiple values and take the only first or second value?
 eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-10-21." How do I split between','comma?  -  I used "subset()." Question solved. 
 * Angela - Here is something I am struggling with. It seems strange or like cheating to be able to use other people's code, or code from the examples, class or books or wherever, hack/edit them, and make it our own. Somehow it seems like cheating. How is one essentially learning from this code hack? And how can we feel like this is not some sort of cheat sheet? I feel like we should be knowing this off hand on our own without looking. Am I wrong/right/confused?
+* Chino - How do you get a button to react when you either click on it with your mouse or hit the spacebar when it's highlighted?
  
 #### Add Homework Here
 * name -- links
