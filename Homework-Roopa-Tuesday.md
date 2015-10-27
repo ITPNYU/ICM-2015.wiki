@@ -20,13 +20,15 @@ A big part of learning at ITP is learning from each other. So share your work an
     - Use [Clmtrackr](https://github.com/auduno/clmtrackr) face tracking and create a particle system that emanates from a person's mouth or eyes or. . . .?
 
 #### Questions
-* In the pointilism example in the dropbox, is it possible to make the ellipses appear more quickly? (Kasia)  
+* In the pointilism example in the dropbox, is it possible to make the ellipses appear more quickly? (Kasia)
+* Is there a way to append to an array sound files that were recorded on the local server, to later call them up to play at random? (Eric)
 
 #### Add homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
 * Kasia -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://kasia.dreamhosters.com/homework/pro_emilky/)
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/131979327928/just-like-music-assignment-8), [sketch](http://jasmineclee.net/projects/icm/good-taste/)
 * Andrew Telichan-Phillips -- [documentation] (http://telichan.com/icm-homework-10/)
+* Eric -- [documentation](), [sketch](http://computational.byethost18.com/NYCviews/)
 
 ## Week 8
 * READ AND WATCH
