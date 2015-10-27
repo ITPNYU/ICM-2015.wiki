@@ -51,6 +51,12 @@ eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-
 * Hao : [Your Movie Personality?] (http://www.haodoyouturnthison.com/ICM/moviefortune/) (not working...)
 * Yuchi : [Yellow Taxi Trips 2014 in NYC] (http://www.yuchima.com/projects/NYCtaxi2014/) 
 * Jen: ['israel' & 'palestine' in the u.n. photo archive](http://jkitppit.com/icm/151015_israelpalestine/), [brooklyn museum api](http://www.jkitppit.com/2015/10/27/icm-brooklyn-museum-api/)
+* Angela - 
+* Viniyata - 
+* Yun - 
+* Leon -
+* Nai-Chen - 
+* Skylar -
 
 ## Week 8
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.
