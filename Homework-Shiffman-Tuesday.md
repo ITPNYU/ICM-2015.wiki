@@ -57,7 +57,7 @@ eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-
 * Leon -
 * Nai-Chen - [wind speed in two cities] (http://www.ync616.com/weatherassignment/) , [colorful camara] (http://www.ync616.com/rainbowcamara/) 
 
-* Skylar -
+* Skylar - [Playing with sound and pulling my hair out] (http://www.skylarjessenitp.com/intro-to-computational-media/)
 
 ## Week 8
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.
