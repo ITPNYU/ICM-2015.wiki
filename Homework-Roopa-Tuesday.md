@@ -31,6 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andrew Telichan-Phillips -- [documentation] (http://telichan.com/icm-homework-10/), [sketch] (ftp://anon%40telichan.com:anon0@telichan.com/ATP_hw8-9c/)
 * Eric -- [documentation](), [sketch](http://computational.byethost18.com/NYCviews/)
 * Lisa -- [documentation](http://lmj.io/hello-world/), [sketch](http://lmj.io/projects/icm/hello_world/)
+* naoki -- [documentation](http://www.naokiishizuka.com/?p=177), [sketch]http://www.naokiishizuka.com/projects/icm/twitterAPI_soundTrigger/)
 
 ## Week 8
 * READ AND WATCH
