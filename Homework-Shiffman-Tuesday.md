@@ -53,7 +53,7 @@ eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-
 * Jen: ['israel' & 'palestine' in the u.n. photo archive](http://jkitppit.com/icm/151015_israelpalestine/), [brooklyn museum api](http://www.jkitppit.com/2015/10/27/icm-brooklyn-museum-api/)
 * Angela - [Petfinder API] (http://www.angelaitp.com/PROJECTS/PetFinder4/), [Sound via VisLang] (http://www.angelaitp.com/PROJECTS/Flashing%20Brightness%20with%20Button%20With%20Music), [blog] (http://www.angelaitp.com/2015/10/27/apim-hitting-my-head-against-the-wall/)
 * Viniyata - 
-* Yun - 
+* Yun - [Leading Death Causes in NYC](http://www.yunllii.com/ICM/DATA/)
 * Leon -
 * Nai-Chen - [wind speed in two cities] (http://www.ync616.com/weatherassignment/) , [colorful camara] (http://www.ync616.com/rainbowcamara/) 
 
