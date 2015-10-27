@@ -48,7 +48,7 @@ eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-
 * CARRIE : [city humidity] (http://carrie-yuezhang.com/weather/)
 * chino : [slideshow] (http://itp.chino.kim/icm/ppt_gen/)
 * Ying : [document] (http://www.heying.info/data_sound_icm_week89/) , [sketch](http://heying.info/Dream_001/)
-* Hao : [Your Movie Personality?] (http://www.haodoyouturnthison.com/ICM/moviefortune/)
+* Hao : [Your Movie Personality?] (http://www.haodoyouturnthison.com/ICM/moviefortune/) (not working...)
 * Yuchi : [Yellow Taxi Trips 2014 in NYC] (http://www.yuchima.com/projects/NYCtaxi2014/) 
 
 ## Week 8
