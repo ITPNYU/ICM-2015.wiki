@@ -55,7 +55,8 @@ eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-
 * Viniyata - 
 * Yun - 
 * Leon -
-* Nai-Chen - 
+* Nai-Chen - [wind speed in two cities] (http://www.ync616.com/weatherassignment/) , [colorful camara] (http://www.ync616.com/rainbowcamara/) 
+
 * Skylar -
 
 ## Week 8
