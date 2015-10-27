@@ -108,7 +108,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Jenn Tis - [sketch] (http://www.jennifertis.com/ICM_BeyonceWeather/), [documentation] (http://www.jennifertis.com/2015/10/26/icm-week-8-data-beyonce/)
 * Jamie - [sketch] (http://jamieruddyitp.com/projects/ICM/Bermuda%20Triangle/) - [documentation] (http://jamieruddyitp.com/?p=294)
 * Annie Goodfriend - [sketch1] (http://annekgoodfriend.com/icm/weather%20api%20simple%20app/), [sketch2] (http://annekgoodfriend.com/icm/nytimes%20api%20top%205%20Hits/),[sketch3] (http://annekgoodfriend.com/icm/nytimes%20api%20weekly%20graph/),[sketch4] (http://annekgoodfriend.com/icm/nytimes%20api%20weekly%20comparison/), [documentation] (http://annekgoodfriend.com/1137-2/)
-* Becca Ricks - [sketch - still in progress!](http://rebecca-ricks.com/blog/NYT%20best%20sellers%20API/)
+* Becca Ricks - [sketch](http://rebecca-ricks.com/blog/NYT%20best%20sellers%20API/) - [documentation](http://rebecca-ricks.com/2015/10/27/first-p5-js-sketch-using-the-nyt-api/)
 
 ## Week 7
 
