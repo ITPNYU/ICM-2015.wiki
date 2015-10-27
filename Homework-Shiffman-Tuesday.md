@@ -48,6 +48,7 @@ eg. "data": ["2015-10-21",133.07] I only want to play with 133.07 but not "2015-
 * CARRIE : [city humidity] (http://carrie-yuezhang.com/weather/)
 * chino : [slideshow] (http://itp.chino.kim/icm/ppt_gen/)
 * Ying : [document] (http://www.heying.info/data_sound_icm_week89/) , [sketch](http://heying.info/Dream_001/)
+* Hao : [Your Movie Personality?] (http://www.haodoyouturnthison.com/ICM/moviefortune/)
 
 ## Week 8
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.
@@ -62,6 +63,7 @@ For **Tuesday, October 20th**, add your name and any links to data sources / API
 * Jen -  Question: it seems like lots of data isn't digitized or API'd or organized in csv files. what are some strategies for getting data from these kinds of sources—like archives, stuff that's in narrative form, etc.? Links: [u.n. photo archives] (http://www.unmultimedia.org/photo/) & SO MANY IDEAS for data projects in [ta-nehisi coates' "the case for reparations"] (http://www.theatlantic.com/magazine/archive/2014/06/the-case-for-reparations/361631/)
 
 * DON - https://www.quandl.com/api/v3/datasets/CBOE/SKEW.json
+* Hao - omdb, a database which stole data from imdb?? http://omdbapi.com/
 
 
  
