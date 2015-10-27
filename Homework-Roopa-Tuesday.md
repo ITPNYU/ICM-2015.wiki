@@ -22,6 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions
 * In the pointilism example in the dropbox, is it possible to make the ellipses appear more quickly? (Kasia)
 * Is there a way to append to an array sound files that were recorded on the local server, to later call them up to play at random? (Eric)
+* How do we make links on the canvas again? (Lisa) 
 
 #### Add homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
@@ -29,6 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/131979327928/just-like-music-assignment-8), [sketch](http://jasmineclee.net/projects/icm/good-taste/)
 * Andrew Telichan-Phillips -- [documentation] (http://telichan.com/icm-homework-10/), [sketch] (ftp://anon%40telichan.com:anon0@telichan.com/ATP_hw8-9c/)
 * Eric -- [documentation](), [sketch](http://computational.byethost18.com/NYCviews/)
+* Lisa -- [documentation](http://lmj.io/hello-world/), [sketch](http://lmj.io/projects/icm/hello_world/)
 
 ## Week 8
 * READ AND WATCH
