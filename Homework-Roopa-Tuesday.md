@@ -24,6 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a way to append to an array sound files that were recorded on the local server, to later call them up to play at random? (Eric)
 * How do we make links on the canvas again? (Lisa) 
 * How can you manipulate or change the speed of a video on P5? -- (Adi)
+* Had difficultly separating sound from a looping feature when both are turned on by the same conditional statement -- (Madeline)
 
 #### Add homework here
 * Roopa Vasudevan -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](link here)
@@ -34,7 +35,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lisa -- [documentation](http://lmj.io/hello-world/), [sketch](http://lmj.io/projects/icm/hello_world/)
 * naoki -- [documentation](http://www.naokiishizuka.com/?p=177), [sketch](http://www.naokiishizuka.com/projects/icm/twitterAPI_soundTrigger/)
 * Adi -- [documentation] (http://www.adiwiedersheim.com/2015/10/27/a-walk-in-the-woods/), [sketch] (http://www.adiwiedersheim.com/2015/10/27/a-walk-in-the-woods/) 
-* Aaron -- [documentation] (http://www.aaronparsekian.com/?p=213), [sketch] (http://www.aaronparsekian.com/projects/oscilloscope) 
+* Aaron -- [documentation] (http://www.aaronparsekian.com/?p=213), [sketch] (http://www.aaronparsekian.com/projects/oscilloscope)
+* Madeline -- [documentation], [sketch] (http://www.madelinewelsh.com/projects/isitsweaterweather/) 
 
 ## Week 8
 * READ AND WATCH
