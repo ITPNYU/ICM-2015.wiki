@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Eric -- [documentation](), [sketch](http://computational.byethost18.com/NYCviews/)
 * Lisa -- [documentation](http://lmj.io/hello-world/), [sketch](http://lmj.io/projects/icm/hello_world/)
 * naoki -- [documentation](http://www.naokiishizuka.com/?p=177), [sketch](http://www.naokiishizuka.com/projects/icm/twitterAPI_soundTrigger/)
+* Adi -- [documentation] (http://www.adiwiedersheim.com/2015/10/27/a-walk-in-the-woods/), [sketch] (http://www.adiwiedersheim.com/2015/10/27/a-walk-in-the-woods/) 
 
 ## Week 8
 * READ AND WATCH
