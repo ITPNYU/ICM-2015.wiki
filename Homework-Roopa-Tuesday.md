@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kasia -- [documentation](http://itp.nyu.edu/~rv670/blog/?p=15), [sketch](http://kasia.dreamhosters.com/homework/pro_emilky/)
 * Jasmine -- [documentation](http://icm-with-jasmine.tumblr.com/post/131979327928/just-like-music-assignment-8), [sketch](http://jasmineclee.net/projects/icm/good-taste/)
 * Andrew Telichan-Phillips -- [documentation] (http://telichan.com/icm-homework-10/), [sketch] (ftp://anon%40telichan.com:anon0@telichan.com/ATP_hw8-9c/)
-* Eric -- [documentation](), [sketch](http://computational.byethost18.com/NYCviews/)
+* Eric -- [documentation](https://ericfrenchmonge.wordpress.com/2015/10/27/adding-views-to-nyc/), [sketch](http://computational.byethost18.com/NYCviews/)
 * Lisa -- [documentation](http://lmj.io/hello-world/), [sketch](http://lmj.io/projects/icm/hello_world/)
 * naoki -- [documentation](http://www.naokiishizuka.com/?p=177), [sketch](http://www.naokiishizuka.com/projects/icm/twitterAPI_soundTrigger/)
 * Adi -- [documentation] (http://www.adiwiedersheim.com/2015/10/27/a-walk-in-the-woods/), [sketch] (http://www.adiwiedersheim.com/2015/10/27/a-walk-in-the-woods/) 
