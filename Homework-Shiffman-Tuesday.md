@@ -73,6 +73,7 @@ For **Tuesday, October 20th**, add your name and any links to data sources / API
 
 * DON - https://www.quandl.com/api/v3/datasets/CBOE/SKEW.json
 * Hao - omdb, a database which stole data from imdb?? http://omdbapi.com/
+* Angela - Petfinder API https://www.petfinder.com/developers/api-docs
 
 
  
