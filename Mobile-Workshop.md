@@ -15,4 +15,4 @@
 * a tour
 * ??
 
-###Show and Tell (20 minutes)
+###Show and tell (20 minutes)
