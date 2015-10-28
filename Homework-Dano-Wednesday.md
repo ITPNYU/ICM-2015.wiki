@@ -26,6 +26,7 @@ Create a project making use of video or sound input or output.
 * Yan --[documentation](http://www.yanzpro.com/?p=482), [sound sketch](http://yanzpro.com/HSB_Color/) [video sketch](http://yanzpro.com/video/)
 * Marcela --[documentation](http://itp.marcelanowak.com/video-capture/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_8_video/)
 * Eve -- [documentation] (http://itpblog.evejweinberg.com/category/icm/), [sketch] (http://itpblog.evejweinberg.com/Homework/SubwayStories/)
+* Osama -- [sketch](http://www.osamasehgol.com/pixel-photobooth/)
 
 STRAIGHT PIXELS
 ```
