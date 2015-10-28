@@ -43,7 +43,7 @@ Note that the other half of you will present this week, but you should all compl
   * Mathura - [blog](http://mathuramg.com/itp/icm/2015/10/26/icm-9.html), [sketch1](http://mathuramg.com/ICMWork/Class9/Assignment/index.html),[sketch2](http://mathuramg.com/ICMWork/Class9/ImageMusic/index.html)
   * Zoe - [sketch] (http://www.zoebachman.net/itp/ICM/Bachman_week8/), [blog post] (http://www.zoebachman.net/itp/?p=296)
   * KC - [sketch] (http://kclathrop.com/ICM/lathrop_week9/)
-  * Cristina -
+  * Cristina - [sketch] (http://www.ccannella.com/pixels2 ) [blog] (http://www.ccannella.com/2015/10/27/icm-video-sound-elements/)
   * Dana - [sketch] (http://www.blondishmoment.com/icm/Dana%20V&S_2/), [blog post] (http://www.blondishmoment.com/category/icm/) 
   * Serena - [sketch](http://serenaparr.com/projects/tabloid_booth/)
 
