@@ -292,3 +292,4 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 #### Add Homework Here
 * Your Name [documentation](URL to Documentation), [sketch](URL to Sketch)
 * Kevin Stirnweis [documentation](http://www.itp.kevings.com/a-better-photobooth/), [sketch](http://www.itp.kevings.com/actfast2/)
+* EunJee Kim [sketch](http://eunjee-kim.com/mp3Input/)
