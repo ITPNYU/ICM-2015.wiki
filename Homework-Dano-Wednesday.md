@@ -22,6 +22,8 @@ Create a project making use of video or sound input or output.
 * I planned to use the cimtrackr library to create an happiness detection project but cannot figure out how to let something happen only when the happiness value is the highest.  -Yan
    -  I think happiness is the 4th thing that comes in with that, try this in the repeat loop to be sure
 * can you explain a 'Closure' in this class please :) - corbin
+* How can I get the average RGB values of the webcam image, without p5 crashing? =( - aaron
+
 ```
   if (i ==3){
       print( nfc(er[i].value, 2));
