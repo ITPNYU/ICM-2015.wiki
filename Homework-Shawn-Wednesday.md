@@ -257,7 +257,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 
 * Your Name [documentation](URL to Documentation), [sketch](URL to Sketch)
 * Shawn [examples from class](http://www.walking-productions.com/icm_2015/week8/)
-* Christina Choi
+* Christina Choi [documentation] (http://itp.christinabc.com), [sketch] (http://itp.christinabc.com/projects/rainbows/)
 * **Danielle Butler**
 * EunJee Kim**[sketch](http://eunjee-kim.com/NationBranding/)
 * Francesca Rodriguez Sawaya [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w8/)
