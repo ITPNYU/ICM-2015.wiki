@@ -24,6 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * questions
+* * Michelle: Is is possible to apply the p5 "filters" to only a limited area of the canvas? Also, how to make an array of loaded sound? Also, is it possible to record microphone sound?
 
 ### Add Link Your Homework
 Note that the other half of you will present this week, but you should all complete both assignments, however.  Of course you can also present this week if you have a question or something you really want to get feedback on.
@@ -37,7 +38,7 @@ Note that the other half of you will present this week, but you should all compl
   * Melanie - 
   * Emmanuel -
 * Uploaders
-  * Michelle 
+  * Michelle - [sketch](http://www.techaboom.com/NamJunePaik_versus_p5/), [blog post](http://www.techaboom.com/video-sound-in-p5/);
   * Mathura -
   * Zoe - [sketch] (http://www.zoebachman.net/itp/ICM/Bachman_week8/)
   * KC - 
