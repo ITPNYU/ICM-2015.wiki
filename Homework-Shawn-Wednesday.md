@@ -271,4 +271,4 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Shir David** [documentation](http://www.shirdaviditp.com/icm-week-7-working-with-data/?preview=true&preview_id=251&preview_nonce=865d0e4acb&post_format=standard), [sketch] (http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_07/Cities/)
 * **Wangshu Sun** [documentation](http://www.sunwangshu.com/2015/10/21/week-08-the-curiosity-rover/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week08/) -- the Curiosity Rover
 * **Xiwei Huang** [sketch] http://xiweihuang.com/icm/hw/week7data/
-* Zach Coble [documentation](http://zachcoble.com/itp/icm-week8-documentation/), [sketch](http://zachcoble.com/itp/icm-week8-sketch/)
+* Zach Coble [documentation](http://zachcoble.com/itp/icm-week9-documentation/), [sketch](http://zachcoble.com/itp/icm-week9-sketch/)
