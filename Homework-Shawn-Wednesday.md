@@ -301,6 +301,6 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Rebecca M Leopold**
 * **Reema Shah**
 * Shir David 
-* Wangshu Sun [documentation]http://www.sunwangshu.com/2015/10/27/week09-icm-capture-mirror/, [sketch]http://sunwangshu.com/projects/fall-2015/icm/week09/ -- Capture Mirror
+* Wangshu Sun [documentation](http://www.sunwangshu.com/2015/10/27/week09-icm-capture-mirror/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week09/) -- Capture Mirror
 * Xiwei Huang
 * **Zach Coble**
