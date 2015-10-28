@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 Note that the other half of you will present this week, but you should all complete both assignments, however.  Of course you can also present this week if you have a question or something you really want to get feedback on.
 * Presenters
   * Paula - 
-  * Ruta -
+  * Ruta - [sketch](http://itpruta.com/ICM/homework_part1_final/)
   * Lindsey -
   * Xiqiao - 
   * Sabrina -[sketch](http://sabrinaaa.com/ICM_sound/), [blog post] (http://sabrinaaa.com/2015/10/28/icm_week_8_play_with_sound/);
