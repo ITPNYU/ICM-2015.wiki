@@ -290,7 +290,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 #### Add Homework Here
 * Shawn [examples from class](http://www.walking-productions.com/icm_2015/week9/)
 * **Christina Choi**  [documentation] (http://www.itp.christinabc.com), [sketch] (http://itp.christinabc.com/projects/rainbows/)
-* Danielle Butler
+* Danielle Butler [documentation] (http://www.danielleisadora.com/2015/10/28/icm-audio-and-video-a-peak-inside/) [sketch] (http://www.danielleisadora.com/window/)
 * **EunJee Kim** [documentation] (http://eunjee-kim.com/2015/10/28/p5-audioinput/), [sketch](http://eunjee-kim.com/mp3Input/)
 * **Francesca Rodriguez Sawaya** [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w9/)
 * Ian Gibson [documentation](http://www.iancgibson.com/music-visualization/), [sketch](http://www.iancgibson.com/audio2/) takes a minute to load
