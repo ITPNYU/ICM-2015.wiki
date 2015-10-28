@@ -289,7 +289,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 
 #### Add Homework Here
 * Shawn [examples from class](http://www.walking-productions.com/icm_2015/week9/)
-* **Christina Choi** 
+* **Christina Choi**  [documentation] (http://www.itp.christinabc.com), sketch] (http://itp.christinabc.com/projects/rainbows/)
 * Danielle Butler
 * **EunJee Kim** [sketch](http://eunjee-kim.com/mp3Input/)
 * **Francesca Rodriguez Sawaya** [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w8/)
