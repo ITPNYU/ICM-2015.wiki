@@ -16,8 +16,16 @@ Create a project making use of video or sound input or output.
 
 ### Questions ([example questions](Example-Questions))
 * How do you mirror a video capture image? -- jason
+   - a couple of options try x = width -x if you are doing all the pixels yourself.
 * What does it look like to work with JavaScript as a professional? If a business hires me, I'm probably not pasting their code into p5 to run tests on it... - Jordan
+   -  we will talk about other more fully featured (enemy of beginners) environments (text editors) like sublime next week.
 * I planned to use the cimtrackr library to create an happiness detection project but cannot figure out how to let something happen only when the happiness value is the highest.  -Yan
+   -  I think happiness is the 4th thing that comes in with that, try this in the repeat loop to be sure
+```
+  if (i ==3){
+      print( nfc(er[i].value, 2));
+    }
+```
 
 ### Add Link Your Homework
 * Person -- [documentation](http://....), [sketch](http://....)
