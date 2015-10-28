@@ -33,7 +33,7 @@ Note that the other half of you will present this week, but you should all compl
   * Ruta -
   * Lindsey -
   * Xiqiao - 
-  * Sabrina -
+  * Sabrina -[sketch](http://sabrinaaa.com/ICM_sound/), [blog post] (http://sabrinaaa.com/2015/10/28/icm_week_8_play_with_sound/);
   * Soyeon - 
   * Melanie - 
   * Emmanuel -
