@@ -28,7 +28,7 @@ Create a project making use of video or sound input or output.
 * Eve -- [documentation] (http://itpblog.evejweinberg.com/category/icm/), [sketch] (http://itpblog.evejweinberg.com/Homework/SubwayStories/)
 * Osama -- [sketch](http://www.osamasehgol.com/pixel-photobooth/)
 * Corbin [sketch] http://stevejr.net/corbinordel/happyhalloween1015/index.html
-STRAIGHT PIXELS
+
 ```
 var vid; // to hold video element
 var img;
