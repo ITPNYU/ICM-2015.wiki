@@ -45,7 +45,7 @@ Note that the other half of you will present this week, but you should all compl
   * KC - [sketch] (http://kclathrop.com/ICM/lathrop_week9/)
   * Cristina -
   * Dana - [sketch] (http://www.blondishmoment.com/icm/Dana%20V&S_2/), [blog post] (http://www.blondishmoment.com/category/icm/) 
-  * Serena -
+  * Serena - [sketch](http://serenaparr.com/projects/tabloid_booth/)
 
 ## Week 8
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
