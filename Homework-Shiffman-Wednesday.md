@@ -23,8 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - See [Week 8](https://github.com/ITPNYU/ICM-2015/wiki/Homework-Shiffman-Tuesday#week-8) for links about data.
 
 #### Questions ([example questions](Example-Questions))
-* questions
-* * Michelle: Is is possible to apply the p5 "filters" to only a limited area of the canvas? Also, how to make an array of loaded sound? Also, is it possible to record microphone sound?
+* Michelle: Is is possible to apply the p5 "filters" to only a limited area of the canvas? Also, how to make an array of loaded sound? Also, is it possible to record microphone sound?
 
 ### Add Link Your Homework
 Note that the other half of you will present this week, but you should all complete both assignments, however.  Of course you can also present this week if you have a question or something you really want to get feedback on.
