@@ -36,7 +36,7 @@ Create a project making use of video or sound input or output.
 * Marcela --[documentation](http://itp.marcelanowak.com/video-capture/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_8_video/)
 * Eve -- [documentation] (http://itpblog.evejweinberg.com/category/icm/), [sketch] (http://itpblog.evejweinberg.com/Homework/SubwayStories/)
 * Osama -- [Documentation](http://www.osamasehgol.com/video-sound-pixels/), [sketch](http://www.osamasehgol.com/pixel-photobooth/)
-* Corbin [sketch] http://stevejr.net/corbinordel/happyhalloween1015/index.html
+* Corbin [documentation] (https://corbinordelforever.wordpress.com/2015/10/28/icm-week-9-video-sound) [sketch] (http://stevejr.net/corbinordel/happyhalloween1028/index.html)
 * gfunkasa -- [Watch the videos!](http://www.bringyourownlasers.com/2015/10/23/countervailingcolor/)
 * Ian -- [sketch](http://www.innermountains.com/compmedia/granular/), [code](https://github.com/821760408-sp/ICM-2015/tree/master/week%209)
 * Ondina -- [documentation](http://ondinafrate.com/category/icm/), [sketch1](http://ondinafrate.com/icm/Homework_ICM_Week9/), [sketch2] (http://ondinafrate.com/icm/Homework_ICM_Week9_3/), [sketch3] (http://ondinafrate.com/icm/Homework_ICM_Week9_2/) [sketch4] (http://ondinafrate.com/icm/ICM_Homework_Week9_Sound/)
