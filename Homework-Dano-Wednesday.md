@@ -30,6 +30,7 @@ Create a project making use of video or sound input or output.
 * Corbin [sketch] http://stevejr.net/corbinordel/happyhalloween1015/index.html
 * gfunkasa -- [Watch the videos!](http://www.bringyourownlasers.com/2015/10/23/countervailingcolor/)
 * Ian -- [sketch](http://www.innermountains.com/compmedia/granular/), [code](https://github.com/821760408-sp/ICM-2015/tree/master/week%209)
+* Ondina -- [documentation](http://ondinafrate.com/category/icm/), [sketch1](http://ondinafrate.com/icm/Homework_ICM_Week9/), [sketch2] (http://ondinafrate.com/icm/Homework_ICM_Week9_3/), [sketch3] (http://ondinafrate.com/icm/Homework_ICM_Week9_2/)
 
 ```
 var vid; // to hold video element
