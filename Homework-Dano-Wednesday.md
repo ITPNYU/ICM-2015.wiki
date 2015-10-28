@@ -24,6 +24,7 @@ Create a project making use of video or sound input or output.
 * jason -- [documentation](http://www.jasonbeck.info/2015/10/26/spinning-line-portraits/), [sketch](http://jasonbeck.info/ICM_Projects/VidSoundManLinesV2/)
 * Jordan -- [documentation] (http://jordanfrand.com/2015/10/28/beat-mariah/), [sketch] (http://jordanfrand.com/mariah%20final/), [rigged sketch (it's easier)] (http://jordanfrand.com/mariah%20rigged/)
 * Yan --[documentation](http://www.yanzpro.com/?p=482), [sound sketch](http://yanzpro.com/HSB_Color/) [video sketch](http://yanzpro.com/video/)
+* Marcela --[documentation](http://itp.marcelanowak.com/video-capture/), [sketch](http://itp.marcelanowak.com/ICM-2015/week_8_video/)
 
 STRAIGHT PIXELS
 ```
