@@ -29,7 +29,7 @@ Create a project making use of video or sound input or output.
 * Osama -- [Documentation](http://www.osamasehgol.com/video-sound-pixels/), [sketch](http://www.osamasehgol.com/pixel-photobooth/)
 * Corbin [sketch] http://stevejr.net/corbinordel/happyhalloween1015/index.html
 * gfunkasa -- [Watch the videos!](http://www.bringyourownlasers.com/2015/10/23/countervailingcolor/)
-* Ian -- [code](https://github.com/821760408-sp/ICM-2015/tree/master/week%209)
+* Ian -- [sketch](http://www.innermountains.com/compmedia/granular/), [code](https://github.com/821760408-sp/ICM-2015/tree/master/week%209)
 
 ```
 var vid; // to hold video element
