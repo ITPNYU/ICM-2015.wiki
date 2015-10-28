@@ -13,6 +13,6 @@
 * a multimedia experience
 * a useful app (clock, weather, ?)
 * a tour
-??
+* ??
 
 ###Show and Tell (20 minutes)
