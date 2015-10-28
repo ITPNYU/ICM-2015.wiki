@@ -43,7 +43,7 @@ Create a project making use of video or sound input or output.
 * Renata -- [documentation] (http://www.gauirenata.com/2015/10/28/icm-week08-sound-video/), [sketch](http://www.gauirenata.com/projects/renata_week08/)
 * Jesse D -- [sketch] (http://pancake.wtf/radio/), [documentation] (http://pancake.wtf/2015/10/28/icm-sound-and-video/)
 * Jesse H -- [sketch] (http://www.11bsouth.com/ColorBlindClothesHelper/)
-
+* Jess  -- [sketch] (http://itp.jscottdutcher.com/sound_board2/)
 ```
 var vid; // to hold video element
 var img;
