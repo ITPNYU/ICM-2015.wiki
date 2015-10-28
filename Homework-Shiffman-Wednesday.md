@@ -40,7 +40,7 @@ Note that the other half of you will present this week, but you should all compl
 * Uploaders
   * Michelle - [sketch](http://www.techaboom.com/NamJunePaik_versus_p5/), [blog post](http://www.techaboom.com/video-sound-in-p5/);
   * Mathura -
-  * Zoe - [sketch] (http://www.zoebachman.net/itp/ICM/Bachman_week8/)
+  * Zoe - [sketch] (http://www.zoebachman.net/itp/ICM/Bachman_week8/), [blog post] (http://www.zoebachman.net/itp/?p=296)
   * KC - 
   * Cristina -
   * Dana - 
