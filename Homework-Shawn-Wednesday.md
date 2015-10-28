@@ -296,7 +296,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Ian Gibson [documentation](http://www.iancgibson.com/music-visualization/), [sketch](http://www.iancgibson.com/audio2/) takes a minute to load
 * Juan José Egúsquiza [documentation](http://www.juanjoegusquiza.com/video-and-sound/), [sketch](http://juanjoegusquiza.com/videosound4/)
 * **Kevin Stirnweis** [documentation](http://www.itp.kevings.com/a-better-photobooth/), [sketch](http://www.itp.kevings.com/actfast2/)
-* **Leslie E Ruckman**
+* **Leslie E Ruckman** [sketch] (http://leslieruckman.com/projects/ruckman_week8/)
 * **Ravyn Whitley** [documentation]http://www.ravynwhitley.com/week-9-video-and-sound/, [sketch]http://www.ravynwhitley.com/week9hw/
 * **Rebecca M Leopold**
 * **Reema Shah**
