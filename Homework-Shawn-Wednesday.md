@@ -293,3 +293,4 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Your Name [documentation](URL to Documentation), [sketch](URL to Sketch)
 * Kevin Stirnweis [documentation](http://www.itp.kevings.com/a-better-photobooth/), [sketch](http://www.itp.kevings.com/actfast2/)
 * EunJee Kim [sketch](http://eunjee-kim.com/mp3Input/)
+* Ian Gibson [documentation](http://www.iancgibson.com/music-visualization/), [sketch](http://www.iancgibson.com/audio2/) takes a minute to load
