@@ -34,7 +34,7 @@ Note that the other half of you will present this week, but you should all compl
   * Ruta - [sketch](http://itpruta.com/ICM/homework_part1_final/)
   * Lindsey - [sketch](http://itp.lindseyfrances.com/Week%209/vocal_etch_a_sketch1)
   * Xiqiao - [mosaic](http://zhouxiqiao.com/itp/icm/09/mosaic/)
-  * Sabrina -[sketch](http://sabrinaaa.com/ICM_sound/), [blog post] (http://sabrinaaa.com/2015/10/28/icm_week_8_play_with_sound/);
+  * Sabrina -[sketch](http://sabrinaaa.com/ICM_sound2/), [blog post] (http://sabrinaaa.com/2015/10/28/icm_week_8_play_with_sound/);
   * Soyeon - [sketch 1](http://soyeonchung.net/icm/icm_week09_a/), [sketch 2](http://soyeonchung.net/icm/icm_week09_b/), [blog](http://www.soyeonchung.net/2015/10/28/icm_week-09-videosound/)
   * Melanie - [First Screen Names](http://www.artdelicorp.com/Homework/FIRST-SCREEN-NAMES-07/)
   * Emmanuel: [sketch] (http://emmanuelklein.com/classes/icm/videodraw/)
