@@ -9,9 +9,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Final Project Proposals
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  Also think about making a final project for a small audience, even one single person like a family member or friend.  This can be a good way to focus your idea.
 
-Final projects can be collaborations with anyone in any class. 
-
-Final projects can be one part of a larger project integrated with Physical Computing or another class.
+Note the following:
+  * Final projects can be collaborations with anyone in any class. 
+  * Final projects can be one part of a larger project integrated with Physical Computing or another class.
 
 1. Create a blog post documenting your idea for a final project and be prepared to present the idea in class.  Your proposal should include the following (though feel free to use this as loose guidelines, you can document your idea however you see fit.)
   * Title
