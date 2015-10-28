@@ -44,6 +44,7 @@ Create a project making use of video or sound input or output.
 * Jesse D -- [sketch] (http://pancake.wtf/radio/), [documentation] (http://pancake.wtf/2015/10/28/icm-sound-and-video/)
 * Jesse H -- [sketch] (http://www.11bsouth.com/ColorBlindClothesHelper/)
 * Jess  -- [sketch] (http://itp.jscottdutcher.com/sound_board2/)
+* Aaron - [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_09/), [documentation] (http://www.aaronmontoyamoraga.com/?p=550)
 ```
 var vid; // to hold video element
 var img;
