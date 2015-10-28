@@ -39,7 +39,7 @@ Note that the other half of you will present this week, but you should all compl
 * Uploaders
   * Michelle 
   * Mathura -
-  * Zoe -
+  * Zoe - [sketch] (http://www.zoebachman.net/itp/ICM/Bachman_week8/)
   * KC - 
   * Cristina -
   * Dana - 
