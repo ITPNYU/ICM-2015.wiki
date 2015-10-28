@@ -27,9 +27,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Links to in progress sketches that demonstrates any part of the idea.
   * Questions for the class (conceptual or technical)
 2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
-
-### Sample Final Project Proposals
-  * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2015/wiki/Final-project-samples).
+3. [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2015/wiki/Final-project-samples).
 
 #### Add Proposals Here
 **Section 2 (12:10pm to 2:40pm)**
