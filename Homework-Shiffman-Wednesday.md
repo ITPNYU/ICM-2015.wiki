@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Link Your Homework
 Note that the other half of you will present this week, but you should all complete both assignments, however.  Of course you can also present this week if you have a question or something you really want to get feedback on.
 * Presenters
-  * Paula - [Halloween](http://www.itp.paulaceballos.com/ICM/8_ICM_Week%208/halloween3/)
+  * Paula - [Halloween](http://www.itp.paulaceballos.com/ICM/8_ICM_Week%208/halloween3/), [blog] (http://www.itp.paulaceballos.com/i-see-dead-people/)
   * Ruta - [sketch](http://itpruta.com/ICM/homework_part1_final/)
   * Lindsey -
   * Xiqiao - [mosaic](http://zhouxiqiao.com/itp/icm/09/mosaic/)
