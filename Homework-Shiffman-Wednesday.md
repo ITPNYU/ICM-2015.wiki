@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 Note that the other half of you will present this week, but you should all complete both assignments, however.  Of course you can also present this week if you have a question or something you really want to get feedback on.
 * Presenters
   * Paula - [Halloween](http://www.itp.paulaceballos.com/ICM/8_ICM_Week%208/halloween3/), [blog] (http://www.itp.paulaceballos.com/i-see-dead-people/)
-  * Ruta - [sketch](http://itpruta.com/ICM/homework_part1_final/)
+  * Ruta - [sketch](http://itpruta.com/ICM/homework_part1_final/), [blog](http://www.itpruta.com/week9-video-and-sound-homework/)
   * Lindsey - [sketch](http://itp.lindseyfrances.com/Week%209/vocal_etch_a_sketch1)
   * Xiqiao - [mosaic](http://zhouxiqiao.com/itp/icm/09/mosaic/)
   * Sabrina -[sketch](http://sabrinaaa.com/ICM_sound2/), [blog post] (http://sabrinaaa.com/2015/10/28/icm_week_8_play_with_sound/);
