@@ -21,6 +21,7 @@ Create a project making use of video or sound input or output.
    -  we will talk about other more fully featured (enemy of beginners) environments (text editors) like sublime next week.
 * I planned to use the cimtrackr library to create an happiness detection project but cannot figure out how to let something happen only when the happiness value is the highest.  -Yan
    -  I think happiness is the 4th thing that comes in with that, try this in the repeat loop to be sure
+* can you explain a 'Closure' in this class please :) - corbin
 ```
   if (i ==3){
       print( nfc(er[i].value, 2));
