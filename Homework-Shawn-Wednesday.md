@@ -277,11 +277,9 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 
 * READ AND WATCH
   - Chapter 7 in Getting Started with p5.js.
-  - Videos to come!
   - [All sound and video examples](https://github.com/ITPNYU/ICM-2015/raw/master/09_video_sound/09_video_sound.zip)
   - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
   - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
-  - See [Week 8](https://github.com/ITPNYU/ICM-2015/wiki/Homework-Shiffman-Tuesday#week-8) for links about data.
 
 *DO
  - Create a sketch that uses external media (sound or video).  Some ideas are:
@@ -290,8 +288,19 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
     - Create a "painting" system that colors pixels according to camera input. 
 
 #### Add Homework Here
-* Your Name [documentation](URL to Documentation), [sketch](URL to Sketch)
-* Kevin Stirnweis [documentation](http://www.itp.kevings.com/a-better-photobooth/), [sketch](http://www.itp.kevings.com/actfast2/)
-* EunJee Kim [sketch](http://eunjee-kim.com/mp3Input/)
+* Shawn [examples from class](http://www.walking-productions.com/icm_2015/week9/)
+* **Christina Choi** 
+* Danielle Butler
+* **EunJee Kim** [sketch](http://eunjee-kim.com/mp3Input/)
+* **Francesca Rodriguez Sawaya** [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w8/)
 * Ian Gibson [documentation](http://www.iancgibson.com/music-visualization/), [sketch](http://www.iancgibson.com/audio2/) takes a minute to load
-* Ravyn Whitley [documentation]http://www.ravynwhitley.com/week-9-video-and-sound/, [sketch]http://www.ravynwhitley.com/week9hw/
+* Juan José Egúsquiza
+* **Kevin Stirnweis** [documentation](http://www.itp.kevings.com/a-better-photobooth/), [sketch](http://www.itp.kevings.com/actfast2/)
+* **Leslie E Ruckman**
+* **Ravyn Whitley** [documentation]http://www.ravynwhitley.com/week-9-video-and-sound/, [sketch]http://www.ravynwhitley.com/week9hw/
+* **Rebecca M Leopold**
+* **Reema Shah**
+* Shir David 
+* Wangshu Sun
+* Xiwei Huang
+* **Zach Coble**
