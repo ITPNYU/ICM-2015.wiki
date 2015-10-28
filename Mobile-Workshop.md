@@ -1,5 +1,6 @@
 ###Useful links
-- Class examples: https://github.com/ITPNYU/ICM-2015/tree/master/10_mobile - [download all](https://github.com/ITPNYU/ICM-2015/raw/master/10_mobile/10_mobile.zip)
+- Class examples: https://github.com/ITPNYU/ICM-2015/tree/master/10_mobile
+- [download all examples](https://github.com/ITPNYU/ICM-2015/raw/master/10_mobile/10_mobile.zip)
 - [p5 mobile workflows by Jia](https://github.com/OhJia/p5Mobile/wiki/Workflows)
 - [Using the viewport meta tag to control layout on mobile browsers](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
 - [Hammer.js](http://hammerjs.github.io/)
