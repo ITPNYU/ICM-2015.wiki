@@ -272,3 +272,23 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Wangshu Sun** [documentation](http://www.sunwangshu.com/2015/10/21/week-08-the-curiosity-rover/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week08/) -- the Curiosity Rover
 * **Xiwei Huang** [sketch] http://xiweihuang.com/icm/hw/week7data/
 * Zach Coble [documentation](http://zachcoble.com/itp/icm-week9-documentation/), [sketch](http://zachcoble.com/itp/icm-week9-sketch/)
+
+## Week 9
+
+* READ AND WATCH
+  - Chapter 7 in Getting Started with p5.js.
+  - Videos to come!
+  - [All sound and video examples](https://github.com/ITPNYU/ICM-2015/raw/master/09_video_sound/09_video_sound.zip)
+  - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
+  - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
+  - See [Week 8](https://github.com/ITPNYU/ICM-2015/wiki/Homework-Shiffman-Tuesday#week-8) for links about data.
+
+*DO
+ - Create a sketch that uses external media (sound or video).  Some ideas are:
+    - Make something responsive to microphone input.
+    - Create a "photobooth" with augmented snapshots from a camera. 
+    - Create a "painting" system that colors pixels according to camera input. 
+
+#### Add Homework Here
+* Your Name [documentation](URL to Documentation), [sketch](URL to Sketch)
+* Kevin Stirnweis [documentation](http://www.itp.kevings.com/a-better-photobooth/), [sketch](http://www.itp.kevings.com/actfast2/)
