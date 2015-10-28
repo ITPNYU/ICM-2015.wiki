@@ -43,7 +43,7 @@ Note that the other half of you will present this week, but you should all compl
   * Zoe - [sketch] (http://www.zoebachman.net/itp/ICM/Bachman_week8/), [blog post] (http://www.zoebachman.net/itp/?p=296)
   * KC - [sketch] (http://kclathrop.com/ICM/lathrop_week9/)
   * Cristina -
-  * Dana - 
+  * Dana - [sketch] (http://www.blondishmoment.com/icm/Dana%20V&S_2/), [blog post] (http://www.blondishmoment.com/category/icm/) 
   * Serena -
 
 ## Week 8
