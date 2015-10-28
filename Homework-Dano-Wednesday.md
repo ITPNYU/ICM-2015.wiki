@@ -42,6 +42,7 @@ Create a project making use of video or sound input or output.
 * Ondina -- [documentation](http://ondinafrate.com/category/icm/), [sketch1](http://ondinafrate.com/icm/Homework_ICM_Week9/), [sketch2] (http://ondinafrate.com/icm/Homework_ICM_Week9_3/), [sketch3] (http://ondinafrate.com/icm/Homework_ICM_Week9_2/) [sketch4] (http://ondinafrate.com/icm/ICM_Homework_Week9_Sound/)
 * Renata -- [documentation] (http://www.gauirenata.com/2015/10/28/icm-week08-sound-video/), [sketch](http://www.gauirenata.com/projects/renata_week08/)
 * Jesse D -- [sketch] (http://pancake.wtf/radio/)
+* Jesse H -- [sketch] (http://www.11bsouth.com/ColorBlindClothesHelper/)
 
 ```
 var vid; // to hold video element
