@@ -271,7 +271,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Shir David** [documentation](http://www.shirdaviditp.com/icm-week-7-working-with-data/?preview=true&preview_id=251&preview_nonce=865d0e4acb&post_format=standard), [sketch] (http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_07/Cities/)
 * **Wangshu Sun** [documentation](http://www.sunwangshu.com/2015/10/21/week-08-the-curiosity-rover/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week08/) -- the Curiosity Rover
 * **Xiwei Huang** [sketch] http://xiweihuang.com/icm/hw/week7data/
-* Zach Coble [documentation](http://zachcoble.com/itp/icm-week9-documentation/), [sketch](http://zachcoble.com/itp/icm-week9-sketch/)
+* Zach Coble [documentation](http://zachcoble.com/itp/icm-week8-documentation/), [sketch](http://zachcoble.com/itp/icm-week8-sketch/)
 
 ## Week 9
 
@@ -303,7 +303,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Shir David 
 * Wangshu Sun [documentation](http://www.sunwangshu.com/2015/10/27/week09-icm-capture-mirror/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week09/) -- Capture Mirror
 * Xiwei Huang [sketch1](http://xiweihuang.com/icm/hw/week8soundcubes/),[sketch2](http://xiweihuang.com/icm/hw/week8soundcubes version2/)
-* **Zach Coble**
+* **Zach Coble** [documentation](http://zachcoble.com/itp/icm-week9-documentation/), [sketch](http://zachcoble.com/itp/icm-week9-sketch/)
 
 ## Final Project Proposals
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
