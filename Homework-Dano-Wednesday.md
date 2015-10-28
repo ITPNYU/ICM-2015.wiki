@@ -47,6 +47,7 @@ Create a project making use of video or sound input or output.
 * Jesse H -- [sketch] (http://www.11bsouth.com/ColorBlindClothesHelper/)
 * Jess  -- [sketch] (http://itp.jscottdutcher.com/sound_board2/)
 * Aaron - [sketch] (http://www.aaronmontoyamoraga.com/01_fall_2015/icm/icm_week_09/), [documentation] (http://www.aaronmontoyamoraga.com/?p=550)
+* Satbir - [sketch in progress](http://www.ssmultani.com/ICM/catbug_button/) 
 ```
 var vid; // to hold video element
 var img;
