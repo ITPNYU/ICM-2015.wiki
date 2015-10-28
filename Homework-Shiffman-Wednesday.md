@@ -35,7 +35,7 @@ Note that the other half of you will present this week, but you should all compl
   * Xiqiao - 
   * Sabrina -[sketch](http://sabrinaaa.com/ICM_sound/), [blog post] (http://sabrinaaa.com/2015/10/28/icm_week_8_play_with_sound/);
   * Soyeon - [sketch 1](http://soyeonchung.net/icm/icm_week09_a/), [sketch 2](http://soyeonchung.net/icm/icm_week09_b/), [blog](http://www.soyeonchung.net/2015/10/28/icm_week-09-videosound/)
-  * Melanie - 
+  * Melanie - [sketch](http://www.artdelicorp.com/Homework/FIRST-SCREEN-NAMES-06/)
   * Emmanuel -
 * Uploaders
   * Michelle - [sketch](http://www.techaboom.com/NamJunePaik_versus_p5/), [blog post](http://www.techaboom.com/video-sound-in-p5/);
