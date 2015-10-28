@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * Michelle: Is is possible to apply the p5 "filters" to only a limited area of the canvas? Also, how to make an array of loaded sound? Also, is it possible to record microphone sound?
-* soy : my uploaded sketches are working fine on my desktop but not my laptop. what's wrong? you guys see it properly? they are supposed to be black! also I'd like to have multiple canvas in one browser. for example I want to have two sketch1 and in the middle of them sketch2. 
+* soy : my uploaded sketches are working fine on my desktop but not with my laptop. what's wrong? you guys see them properly? they are supposed to be in black when you open. also I'd like to have multiple canvases in one browser. for example I want to have two sketch1s and in the middle of them sketch2. 
 
 ### Add Link Your Homework
 Note that the other half of you will present this week, but you should all complete both assignments, however.  Of course you can also present this week if you have a question or something you really want to get feedback on.
