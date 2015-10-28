@@ -292,7 +292,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Christina Choi**  [documentation] (http://www.itp.christinabc.com), [sketch] (http://itp.christinabc.com/projects/rainbows/)
 * Danielle Butler
 * **EunJee Kim** [sketch](http://eunjee-kim.com/mp3Input/)
-* **Francesca Rodriguez Sawaya** [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w8/)
+* **Francesca Rodriguez Sawaya** [sketch] (http://www.franrodriguezsawaya.com/ICM/Fran_w9/)
 * Ian Gibson [documentation](http://www.iancgibson.com/music-visualization/), [sketch](http://www.iancgibson.com/audio2/) takes a minute to load
 * Juan José Egúsquiza [documentation](http://www.juanjoegusquiza.com/video-and-sound/), [sketch](http://juanjoegusquiza.com/videosound4/)
 * **Kevin Stirnweis** [documentation](http://www.itp.kevings.com/a-better-photobooth/), [sketch](http://www.itp.kevings.com/actfast2/)
