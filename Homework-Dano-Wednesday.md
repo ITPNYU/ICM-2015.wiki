@@ -16,10 +16,12 @@ Create a project making use of video or sound input or output.
 
 ### Questions ([example questions](Example-Questions))
 * How do you mirror a video capture image? -- jason
+* What does it look like to work with JavaScript as a professional? If a business hires me, I'm probably not pasting their code into p5 to run tests on it... - Jordan
 
 ### Add Link Your Homework
 * Person -- [documentation](http://....), [sketch](http://....)
 * jason -- [documentation](http://www.jasonbeck.info/2015/10/26/spinning-line-portraits/), [sketch](http://jasonbeck.info/ICM_Projects/VidSoundManLinesV2/)
+* Jordan -- [documentation] (http://jordanfrand.com/2015/10/28/beat-mariah/), [sketch] (http://jordanfrand.com/mariah%20final/), [rigged sketch (it's easier)] (http://jordanfrand.com/mariah%20rigged/)
 
 STRAIGHT PIXELS
 ```
