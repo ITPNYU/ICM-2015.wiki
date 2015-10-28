@@ -17,6 +17,7 @@ Create a project making use of video or sound input or output.
 ### Questions ([example questions](Example-Questions))
 * How do you mirror a video capture image? -- jason
 * What does it look like to work with JavaScript as a professional? If a business hires me, I'm probably not pasting their code into p5 to run tests on it... - Jordan
+* I planned to use the cimtrackr library to create an happiness detection project but cannot figure out how to let something happen only when the happiness value is the highest.  -Yan
 
 ### Add Link Your Homework
 * Person -- [documentation](http://....), [sketch](http://....)
