@@ -131,7 +131,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * David Lockard - [sketch](http://www.davidlockard.net/projects/data1/) - [documentation](http://www.davidlockard.net/computationalmedia/itp-geography-quiz-working-with-data/#more-159)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/DroneStrikes_prelim/) - [documentation](http://www.itp.jasminesoltani.com/2015/10/26/drone-strike-deaths/)
 * Kritchaya Twitchsri - [sketch(work in progress)](http://ppaperplane.com/ICM/sunset/) - [documentation](http://www.ppaperplane.com/2015/10/26/json-aurora-borelis-forecast/)
-* Jared Friedman - [sketch] (http://www.gemuse.org/GhostGame) <- currently the victim of some sort of Gremlin, runs fine in the p5 editor and my browser, just not on the actual internet...
+* Jared Friedman - [sketch] (http://www.gemuse.org/GhostGame2) - [documentation] (http://www.gemuse.org/2015/10/29/if-you-have-ghosts-you-have-everything/)
 * Jed Watson - [documentation] (http://www.jeddwatson.com/2015/10/26/school-data/) - [sketch] (http://jeddwatson.com/Projects%20ICM/Week%207/Json%20Office%20hours)
 * Xingjian An - [sketch](http://xingjianan.com/projects/week8_assignment/)
 * Wipawe Sirikolkarn - [documentation] (http://www.neon-sense.com/2015/10/26/first-fail-attempt-for-icm/) - [sketch - still work in progress] (http://www.neon-sense.com/projects/maps/)
