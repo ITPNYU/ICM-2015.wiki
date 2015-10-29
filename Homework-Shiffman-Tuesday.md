@@ -1,11 +1,3 @@
-### Guidelines
-A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
-
-1. Do your assignment.
-2. Contribute a question.
-3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
-4. Post your sketch online.
-
 ## Final Project Proposals
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
   1. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
@@ -387,3 +379,11 @@ function draw() {
 * Yun Li --documentation yet to come,[sketch](http://www.yunllii.com/Portrait/);
 * Viniyata - [Goal](http://itp.viniyatapany.com/icm/week1/)
 * Chelsea - [documentation](http://www.chelseapfohl.nyc/2015/09/13/icm-animated-sketch/)
+
+### Guidelines
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
+1. Do your assignment.
+2. Contribute a question.
+3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+4. Post your sketch online.
