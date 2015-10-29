@@ -7,6 +7,44 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' shared Dropbox folder. 
 
+## Week 10
+
+###Final Project Proposals
+
+Please link your name below to your final project proposal. It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
+
+   - Title
+   - One sentence "What is it"?
+   - How did you become interested in it?
+   - Who is the audience?
+   - Something visual for us to look at in class: drawings, images, video, etc.
+   - A sample p5.js sketch that demonstrates a first step
+   - References: links to related projects, code samples, etc.
+   - Questions for the class (conceptual or technical)
+   - Plan to present your idea in ~6-7 minutes, leaving about 3-4 minutes for discussion.
+   - If you are collaborating with anyone (inside or outside of class), please let me know!
+   - [Here are some sample final project proposals.](https://github.com/ITPNYU/ICM-2015/wiki/Final-project-samples)
+
+### Get laptop and phone use out of your system before class. This is a strict lids down session.
+
+#### Post Proposal Here:
+   - Aaron:
+   - Adi:
+   - Andrew:
+   - Anqi:
+   - Eric:
+   - Jasmine:
+   - Kasia:
+   - Lisa:
+   - Madeline:
+   - Naoki:
+   - Nicola:
+   - Nikita:
+   - Nilomee:
+   - Serena:
+   - Sicong:
+   - Xinyao:
+
 ## Week 9
 * READ AND WATCH
   - Chapter 7 in Getting Started with P5.js.
