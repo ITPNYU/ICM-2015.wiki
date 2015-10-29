@@ -1,10 +1,46 @@
-### Guidelines
-A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+## Final Project Proposals
+Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
+  1. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
+  2. Also think about making a final project for a small audience, even one single person like a family member or friend. . . or yourself.  This can be a good way to focus your idea and design process.  "Generalizing" the idea can come later (or maybe not at all.)
+  3. Final projects can be collaborations with anyone in any class. 
+  4. Final projects can be one part of a larger project integrated with Physical Computing or another class.
 
-1. Do your assignment.
-2. Contribute a question.
-3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
-4. Post your sketch online.
+### What you need to do now:
+1. Create a blog post documenting your idea for a final project and be prepared to present the idea in class.  Your proposal should include the following (though feel free to use this as loose guidelines, you can document your idea however you see fit.)
+  * Title
+  * One sentence answering: "What is it?"
+  * Written description of the idea.
+    * How did you become interested in this idea?
+    * What is the audience?
+    * What questions do you have for the class (conceptual or technical)?
+  * Visual material (images, videos, hand-drawn sketches etc.) that demonstrate your idea. 
+  * Links to any projects or references that inspired you.
+  * Links to in progress sketches that demonstrates any part of the idea.
+  * Questions for the class (conceptual or technical)
+2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
+
+### Final Project Proposals
+  * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2015/wiki/Final-project-samples).
+
+#### Presenting Tuesday, Nov 3
+* Olivia -
+* Don -
+* Carrie -
+* Angela -
+* Chelsea -
+* Yuchi - 
+* Yun - 
+* Nai-Chen -
+
+#### Presenting Tuesday, Nov 10
+* Chino -
+* Ying -
+* Gal -
+* Hao -
+* Viniyata - 
+* Jen -
+* Leon -
+
 
 ## Week 9
 1. Create a sketch that uses external media (sound or video).  Some ideas are:
@@ -380,3 +416,11 @@ vs  var d = new Dot(mouseX, mouseY, 10);
 * Emmanuel Klein -- [emmanuelklein.com, ](http://www.emmanuelklein.com/?cat=6/)[Boo](http://emmanuelklein.com/Classes/ICM/HW1/)
 * Lindsey Johnson -- [Lindsey ITP](http://www.itp.lindseyfrances.com/2015/09/09/icm-first-impressions/), [Space](http://www.itp.lindseyfrances.com/ICM/Week1/)
 * Serena Parr -- [blog post,](http://serenaparr.com/itp/2015/09/08/icm-week-1/) [snowman](http://serenaparr.com/projects/itp/icm/serena_week1/)
+
+### Guidelines
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
+1. Do your assignment.
+2. Contribute a question.
+3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+4. Post your sketch online.
