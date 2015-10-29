@@ -31,12 +31,23 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2015/wiki/Final-project-samples).
 
 #### Presenting Tuesday, Nov 3
-* name
-* name
+* Olivia -
+* Don -
+* Carrie -
+* Angela -
+* Chelsea -
+* Yuchi - 
+* Yun - 
+* Nai-Chen -
 
 #### Presenting Tuesday, Nov 10
-* name
-* name
+* Chino -
+* Ying -
+* Gal -
+* Hao -
+* Viniyata - 
+* Jen -
+* Leon -
 
 
 ## Week 9
