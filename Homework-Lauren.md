@@ -119,7 +119,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Fengyi Zhu - [sketch](http://\/www.fengyizhu.com/project/Wind/)
 * Katie Temrowski - [sketch 1](http://www.katietworks.com/ALPHABET%20PROJECT) [sketch 2](http://www.katietworks.com/Data) [documentation](http://www.katietworks.com/icm-data/)
 * Yuli Cai - [sketch](http://caiyuli.com/projects/icm/w7Data_windSimulation/) - [documentation](http://caiyuli.com/wind-simulation-icm-w7/)
-* Peiyu Luo- [sketch](http://www.peiyu-luo.com/Projects/week8/)
+* Peiyu Luo- [sketch](http://www.peiyu-luo.com/Projects/week8-3/)
 * Jae Woo HA - [sketch & documentation] (http://www.jaewooha.com/category/icm/)
 * Esther Hersh  - [sketch] (http://estherhershitp.com/obama_approval_rating/)
 * Jamal Combs - [documentation] (https://jamalcombs.wordpress.com)
