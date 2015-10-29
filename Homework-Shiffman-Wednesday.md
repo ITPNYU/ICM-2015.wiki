@@ -22,25 +22,24 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 ### Final Project Proposals
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2015/wiki/Final-project-samples).
 
-#### Presenting Tuesday, Nov 3
-* Olivia -
-* Don -
-* Carrie -
-* Angela -
-* Chelsea -
-* Yuchi - 
-* Yun - 
-* Nai-Chen -
+#### Presenting Wednesday, Nov 4
+  * Ruta - 
+  * Zoe - 
+  * Soyeon -
+  * Emmanuel- 
+  * KC - 
+  * Paula - 
+  * Mathura - 
+  * Xiqiao -
 
-#### Presenting Tuesday, Nov 10
-* Chino -
-* Ying -
-* Gal -
-* Hao -
-* Viniyata - 
-* Jen -
-* Leon -
-
+#### Presenting Wednesday, Nov 11
+  * Cristina - 
+  * Dana - 
+  * Lindsey - 
+  * Melanie -
+  * Sabrina -
+  * Serena - 
+  * Michelle -
 
 ## Week 9
 1. Create a sketch that uses external media (sound or video).  Some ideas are:
