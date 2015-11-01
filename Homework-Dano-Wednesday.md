@@ -36,7 +36,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * 
 
 #### Presenting Wednesday, Nov 11
-  * 
+  * Satbir 
 
 ## WEEK 9  VIDEO AND SOUND
 
