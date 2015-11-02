@@ -42,6 +42,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Jess
   * Yan
 *Corbin
+* Jordan
 
 ## WEEK 9  VIDEO AND SOUND
 
