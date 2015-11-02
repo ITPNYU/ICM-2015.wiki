@@ -35,6 +35,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Presenting Wednesday, Nov 4
   * Renata
   * Ondina
+  * Jason
 
 #### Presenting Wednesday, Nov 11
   * Satbir 
