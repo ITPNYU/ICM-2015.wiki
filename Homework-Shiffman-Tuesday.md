@@ -30,6 +30,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Yuchi - 
 * Yun - 
 * Nai-Chen -
+* Skylar -
 
 #### Presenting Tuesday, Nov 10
 * Olivia -
