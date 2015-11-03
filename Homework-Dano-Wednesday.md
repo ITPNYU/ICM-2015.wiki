@@ -36,15 +36,18 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Renata
   * Ondina
   * Jason
+  * Aaron
+
+
 
 #### Presenting Wednesday, Nov 11
   * Satbir 
   * Eve
   * Jess
   * Yan
-*Corbin
-* Jordan
-* gfunk
+  * Corbin
+  * Jordan
+  * gfunk
 
 ## WEEK 9  VIDEO AND SOUND
 
