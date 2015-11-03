@@ -27,7 +27,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Carrie -
 * Angela -
 * Chelsea -
-* Yuchi - 
+* Yuchi - [proposal] (http://www.yuchima.com/2015/11/03/visualization-of-boxing-punches-final-proposal/)
 * Yun - 
 * Nai-Chen -
 * Skylar -
