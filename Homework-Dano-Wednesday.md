@@ -36,7 +36,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Renata
   * Ondina
   * Jason
-  * Aaron / Jesse D
+  * Aaron / Jesse D (http://pancake.wtf/2015/11/03/icm-final-video-theremin/)
   * Ian
   * Osama
   * JD
