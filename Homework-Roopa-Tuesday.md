@@ -43,7 +43,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Nilomee: [Proposal ](http://www.nilomeejesrani.com/itp/final-project-proposal-interactive-storytelling/)
    - Serena:
    - Sicong:
-   - Xinyao:
+   - Xinyao:[Proposal ](http://www.wangxinyao-design.com/?p=317)
 
 ## Week 9
 * READ AND WATCH
