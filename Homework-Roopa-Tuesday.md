@@ -38,7 +38,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Lisa: [http://lmj.io/pcomp-and-icm-final-humanizing-performance/](http://lmj.io/pcomp-and-icm-final-humanizing-performance/)
    - Madeline:
    - Naoki:[http://www.naokiishizuka.com/?p=192](http://www.naokiishizuka.com/?p=192)
-   - Nicola:
+   - Nicola: http://www.madelinewelsh.com/2015/11/03/icm-final-project-proposal/
    - Nikita: [Proposal](http://www.nikitahuggins.com/2015/11/02/icm-final-project-proposal/)
    - Nilomee:
    - Serena:
