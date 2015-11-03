@@ -31,7 +31,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Aaron:
    - Adi:
    - Andrew: [Proposal](http://telichan.com/icm-week-10-final-project-proposal/)
-   - Anqi:
+   - Anqi:[Proposal](http://angelinazhao.com/computational_media/)
    - Eric:
    - Jasmine: [http://icm-with-jasmine.tumblr.com/post/132441313448/the-most-sampled-final-project-proposal](http://icm-with-jasmine.tumblr.com/post/132441313448/the-most-sampled-final-project-proposal)
    - Kasia:
