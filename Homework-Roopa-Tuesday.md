@@ -36,9 +36,9 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Jasmine: [http://icm-with-jasmine.tumblr.com/post/132441313448/the-most-sampled-final-project-proposal](http://icm-with-jasmine.tumblr.com/post/132441313448/the-most-sampled-final-project-proposal)
    - Kasia:
    - Lisa: [http://lmj.io/pcomp-and-icm-final-humanizing-performance/](http://lmj.io/pcomp-and-icm-final-humanizing-performance/)
-   - Madeline:
+   - Madeline:http://www.madelinewelsh.com/2015/11/03/icm-final-project-proposal/
    - Naoki:[http://www.naokiishizuka.com/?p=192](http://www.naokiishizuka.com/?p=192)
-   - Nicola: http://www.madelinewelsh.com/2015/11/03/icm-final-project-proposal/
+   - Nicola: [http://www.nicolacarpeggiani.com/?p=270]
    - Nikita: [Proposal](http://www.nikitahuggins.com/2015/11/02/icm-final-project-proposal/)
    - Nilomee:
    - Serena:
