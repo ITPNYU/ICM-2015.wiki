@@ -28,7 +28,7 @@ Please link your name below to your final project proposal. It's up to you to fi
 ### Get laptop and phone use out of your system before class. This is a strict lids down session.
 
 #### Post Proposal Here:
-   - Aaron:
+   - Aaron:(http://www.aaronparsekian.com/?p=230)
    - Adi:
    - Andrew: [Proposal](http://telichan.com/icm-week-10-final-project-proposal/)
    - Anqi:[Proposal](http://angelinazhao.com/computational_media/)
