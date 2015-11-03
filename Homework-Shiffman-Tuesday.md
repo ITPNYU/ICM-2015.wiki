@@ -26,7 +26,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Don -[THOUGHT](http://doyoki.com/project/icm/final/)
 * Carrie -
 * Angela -
-* Chelsea -
+* Chelsea - [proposal] (http://www.chelseapfohl.nyc/2015/10/29/phys-comp-final-project-proposalbrainstorm/)
 * Yuchi - [proposal] (http://www.yuchima.com/2015/11/03/visualization-of-boxing-punches-final-proposal/)
 * Yun - 
 * Nai-Chen -
