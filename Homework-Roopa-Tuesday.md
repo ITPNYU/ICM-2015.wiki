@@ -75,7 +75,7 @@ Please link your name below to your final project proposal. It's up to you to fi
 * Adi -- [documentation] (http://www.adiwiedersheim.com/2015/10/27/a-walk-in-the-woods/), [sketch] (http://www.adiwiedersheim.com/2015/10/27/a-walk-in-the-woods/) 
 * Aaron -- [documentation] (http://www.aaronparsekian.com/?p=213), [sketch] (http://www.aaronparsekian.com/projects/oscilloscope)
 * Madeline -- [documentation], [sketch] (http://www.madelinewelsh.com/projects/isitsweaterweather/) 
-
+* Anqi Zhao -- [documentation](http://angelinazhao.com/computational_media/game.html),[sketch](http://angelinazhao.com/languagelearning/)
 ## Week 8
 * READ AND WATCH
   - Videos to come!
