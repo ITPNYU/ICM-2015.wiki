@@ -41,7 +41,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Nicola: [http://www.nicolacarpeggiani.com/?p=270]
    - Nikita: [Proposal](http://www.nikitahuggins.com/2015/11/02/icm-final-project-proposal/)
    - Nilomee: [Proposal ](http://www.nilomeejesrani.com/itp/final-project-proposal-interactive-storytelling/)
-   - Serena:
+   - Serena: [Proposal] (http://www.bucketlistxdesign.com/2015/11/03/icm-final-project-proposal/)
    - Sicong:
    - Xinyao:[Proposal ](http://www.wangxinyao-design.com/?p=317)
 
