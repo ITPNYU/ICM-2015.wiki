@@ -32,7 +32,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Adi:
    - Andrew: [Proposal](http://telichan.com/icm-week-10-final-project-proposal/)
    - Anqi:[Proposal](http://angelinazhao.com/computational_media/)
-   - Eric:[Proposal](https://ericfrenchmonge.wordpress.com/2015/11/03/navigating-crowd-powered-projects/)
+   - Eric: [Proposal](https://ericfrenchmonge.wordpress.com/2015/11/03/navigating-crowd-powered-projects/)
    - Jasmine: [http://icm-with-jasmine.tumblr.com/post/132441313448/the-most-sampled-final-project-proposal](http://icm-with-jasmine.tumblr.com/post/132441313448/the-most-sampled-final-project-proposal)
    - Kasia: [Proposal](https://kasiacodes.wordpress.com/2015/11/02/itp-final-project-proposal/)
    - Lisa: [http://lmj.io/pcomp-and-icm-final-humanizing-performance/](http://lmj.io/pcomp-and-icm-final-humanizing-performance/)
