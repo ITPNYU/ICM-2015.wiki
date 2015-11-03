@@ -39,7 +39,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Madeline:
    - Naoki:[http://www.naokiishizuka.com/?p=192](http://www.naokiishizuka.com/?p=192)
    - Nicola:
-   - Nikita:
+   - Nikita: Proposal[http://www.nikitahuggins.com/2015/11/02/icm-final-project-proposal/]
    - Nilomee:
    - Serena:
    - Sicong:
