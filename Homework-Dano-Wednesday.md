@@ -37,6 +37,11 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Ondina
   * Jason
   * Aaron
+  * Ian
+  * Osama
+  * Corbin
+  * JD
+  * Marcela
 
 
 
