@@ -330,5 +330,5 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2015/wiki/Final-project-samples).
 
 #### Link to Proposals
-* name
+* [Kevin](http://www.itp.kevings.com/icm-proposal/)
 * name
