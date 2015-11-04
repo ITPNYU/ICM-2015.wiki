@@ -335,4 +335,5 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [EunJee](http://eunjee-kim.com/2015/11/04/icm-final-idea/)
 * [Zach](http://zachcoble.com/itp/icm-week10-documentation/)
 * [Ravyn](http://www.ravynwhitley.com/icm-final-project-proposal/)
-* [Shir+Xiwei](http://www.shirdaviditp.com/?p=267)
+* [Shir+Xiwei](http://www.shirdaviditp.com/?p=267) 
+* [Xiwei+Shir](http://xiweihuang.com/?p=343) 
