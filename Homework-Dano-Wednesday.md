@@ -36,7 +36,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Renata
   * Ondina
   * Jason -- [proposal] (http://www.jasonbeck.info/2015/11/03/foot-notes-wireless-musical-walkway-and-online-interface/); [mobile sketch] (http://www.jasonbeck.info/ICM_Projects/Football/) 
-  * Aaron / [Jesse D] (http://pancake.wtf/2015/11/03/icm-final-video-theremin/)
+  * [Aaron] (http://www.aaronmontoyamoraga.com/?p=593) / [Jesse D] (http://pancake.wtf/2015/11/03/icm-final-video-theremin/)
   * Ian
   * Osama
   * JD
