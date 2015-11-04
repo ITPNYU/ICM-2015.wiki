@@ -24,7 +24,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenting Wednesday, Nov 4
   * Ruta - [Project proposal] (http://www.itpruta.com/icm-final-project-proposal/)
-  * Soyeon -
+  * Soyeon - [Project Proposal] (http://www.soyeonchung.net/2015/11/04/icm-final-project-proposal/)
   * Emmanuel- 
   * KC - [Project proposal] (http://kclathrop.com/final-proposal-welcome-all-superheroes/)
   * Paula - 
