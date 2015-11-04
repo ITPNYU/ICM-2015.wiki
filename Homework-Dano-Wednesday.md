@@ -39,7 +39,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Aaron] (http://www.aaronmontoyamoraga.com/?p=593) / [Jesse D] (http://pancake.wtf/2015/11/03/icm-final-video-theremin/)
   * [Ian](http://www.innermountains.com/?p=209)
   * Osama
-  * Marcela
+  * Marcela [Proposal] (http://itp.marcelanowak.com/sound-visualization-final-project-idea/)
   * Jesse H [Proposal] (http://11bsouth.com/?p=211)
 
 
