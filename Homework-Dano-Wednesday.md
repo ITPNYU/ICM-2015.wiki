@@ -34,7 +34,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenting Wednesday, Nov 4
   * Renata
-  * Ondina - [proposal] (http://ondinafrate.com/2015/11/04/your-galaxy-your-imagination/), [work-in-progress Data] (http://ondinafrate.com/icm/Comets_Project/), [work-in-progress Galaxy] (http://ondinafrate.com/icm/Galaxy/), [mobile] (wwww.ondinafrate.com/icm/mobile/) 
+  * Ondina - [proposal] (http://ondinafrate.com/2015/11/04/your-galaxy-your-imagination/), [work-in-progress Data] (http://ondinafrate.com/icm/Comets_Project/), [work-in-progress Galaxy] (http://ondinafrate.com/icm/Galaxy/), [mobile] (http://www.ondinafrate.com/icm/mobile/) 
   * Jason -- [proposal] (http://www.jasonbeck.info/2015/11/03/foot-notes-wireless-musical-walkway-and-online-interface/); [mobile sketch] (http://www.jasonbeck.info/ICM_Projects/Football/) 
   * [Aaron] (http://www.aaronmontoyamoraga.com/?p=593) / [Jesse D] (http://pancake.wtf/2015/11/03/icm-final-video-theremin/)
   * Ian
