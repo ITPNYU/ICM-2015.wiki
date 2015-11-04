@@ -26,7 +26,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Ruta - [Project proposal] (http://www.itpruta.com/icm-final-project-proposal/)
   * Soyeon -
   * Emmanuel- 
-  * KC - 
+  * KC - [Project proposal] (http://kclathrop.com/final-proposal-welcome-all-superheroes/)
   * Paula - 
   * Mathura - [Project proposal](http://mathuramg.com/itp/icm/2015/11/03/icm-10.html)
   * Michelle - [Project proposal](http://www.techaboom.com/final-project-proposal-icm/)
