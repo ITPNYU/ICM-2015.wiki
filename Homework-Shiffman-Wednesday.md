@@ -28,7 +28,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Emmanuel- 
   * KC - 
   * Paula - 
-  * Mathura - 
+  * Mathura - [Project proposal](http://mathuramg.com/itp/icm/2015/11/03/icm-10.html)
   * Michelle - [Project proposal](http://www.techaboom.com/final-project-proposal-icm/)
 
 #### Presenting Wednesday, Nov 11
