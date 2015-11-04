@@ -39,7 +39,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Melanie -
   * Sabrina -
   * Serena - 
-  * Michelle -
+  * Michelle - [Project proposal](http://www.techaboom.com/final-project-proposal-icm/)
 
 ## Week 9
 1. Create a sketch that uses external media (sound or video).  Some ideas are:
