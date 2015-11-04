@@ -39,7 +39,6 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Aaron] (http://www.aaronmontoyamoraga.com/?p=593) / [Jesse D] (http://pancake.wtf/2015/11/03/icm-final-video-theremin/)
   * Ian
   * Osama
-  * JD
   * Marcela
   * Jesse H
 
