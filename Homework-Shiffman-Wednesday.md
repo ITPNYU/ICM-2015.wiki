@@ -25,7 +25,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Presenting Wednesday, Nov 4
   * Ruta - [Project proposal] (http://www.itpruta.com/icm-final-project-proposal/)
   * Soyeon - [Project Proposal] (http://www.soyeonchung.net/2015/11/04/icm-final-project-proposal/)
-  * Emmanuel- 
+  * Emmanuel- [Project Proposal] (http://www.emmanuelklein.com/?p=220)[Implement 1] (http://emmanuelklein.com/classes/icm/paintsplater/)
   * KC - [Project proposal] (http://kclathrop.com/final-proposal-welcome-all-superheroes/)
   * Paula - [Project proposal] (http://www.itp.paulaceballos.com/final-project-proposal-interactive-doodle-telephone-game/)
   * Mathura - [Project proposal](http://mathuramg.com/itp/icm/2015/11/03/icm-10.html)
