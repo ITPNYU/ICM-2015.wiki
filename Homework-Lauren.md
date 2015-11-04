@@ -7,7 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Check out the [resources page](https://github.com/ITPNYU/ICM-2015/wiki/Resources) for more help, and utilize the ICM mailing list for questions and discussion.
 
 
-## Final Project Proposals
+## Final Project Proposals (due 11/12)
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
   1. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
   2. Also think about making a final project for a small audience, even one single person like a family member or friend. . . or yourself.  This can be a good way to focus your idea and design process.  "Generalizing" the idea can come later (or maybe not at all.)
