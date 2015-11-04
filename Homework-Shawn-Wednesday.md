@@ -332,3 +332,4 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Link to Proposals
 * [Kevin](http://www.itp.kevings.com/icm-proposal/)
 * [Ian](http://www.iancgibson.com/weight-a-pcompicm-combined-final/)
+* [EunJee](http://eunjee-kim.com/2015/11/04/icm-final-idea/)
