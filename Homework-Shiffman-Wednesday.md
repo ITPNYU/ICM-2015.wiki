@@ -23,7 +23,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2015/wiki/Final-project-samples).
 
 #### Presenting Wednesday, Nov 4
-  * Ruta - 
+  * Ruta - [Project proposal] (http://www.itpruta.com/icm-final-project-proposal/)
   * Soyeon -
   * Emmanuel- 
   * KC - 
