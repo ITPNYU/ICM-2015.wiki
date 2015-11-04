@@ -24,15 +24,15 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenting Wednesday, Nov 4
   * Ruta - 
-  * Zoe - 
   * Soyeon -
   * Emmanuel- 
   * KC - 
   * Paula - 
   * Mathura - 
-  * Xiqiao -
 
 #### Presenting Wednesday, Nov 11
+  * Zoe - 
+  * Xiqiao -
   * Cristina - 
   * Dana - 
   * Lindsey - 
