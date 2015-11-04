@@ -33,7 +33,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2015/wiki/Final-project-samples).
 
 #### Presenting Wednesday, Nov 4
-  * Renata
+  * Renata - [proposal] (http://www.gauirenata.com/2015/11/04/icm-p-comp-final-penelope/), [mobile sketch] (http://www.gauirenata.com/projects/renatagaui_week09/)
   * Ondina - [proposal] (http://ondinafrate.com/2015/11/04/your-galaxy-your-imagination/), [work-in-progress Data] (http://ondinafrate.com/icm/Comets_Project/), [work-in-progress Galaxy] (http://ondinafrate.com/icm/Galaxy/), [mobile] (http://www.ondinafrate.com/icm/mobile/) 
   * Jason -- [proposal] (http://www.jasonbeck.info/2015/11/03/foot-notes-wireless-musical-walkway-and-online-interface/); [mobile sketch] (http://www.jasonbeck.info/ICM_Projects/Football/) 
   * [Aaron] (http://www.aaronmontoyamoraga.com/?p=593) / [Jesse D] (http://pancake.wtf/2015/11/03/icm-final-video-theremin/)
