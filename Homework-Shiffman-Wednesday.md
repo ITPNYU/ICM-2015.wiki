@@ -30,6 +30,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Paula - 
   * Mathura - [Project proposal](http://mathuramg.com/itp/icm/2015/11/03/icm-10.html)
   * Michelle - [Project proposal](http://www.techaboom.com/final-project-proposal-icm/)
+  * Sabrina -[Project proposal](http://sabrinaaa.com/2015/11/03/icm_final_proposal/)
 
 #### Presenting Wednesday, Nov 11
   * Zoe - 
@@ -38,7 +39,6 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Dana - 
   * Lindsey - 
   * Melanie -
-  * Sabrina -
   * Serena - 
   
 
