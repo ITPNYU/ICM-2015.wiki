@@ -40,7 +40,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Ian
   * Osama
   * Marcela
-  * Jesse H
+  * Jesse H [Proposal] (http://11bsouth.com/?p=211)
 
 
 
