@@ -63,7 +63,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Yiting Liu - [sketch-frequency](http://yitingliu.com/icm/week9_soundVisualization/frequency/index.html) - [sketch-waveform](http://yitingliu.com/icm/week9_soundVisualization/waveform/index.html) - [documentation](http://www.yitingliu.com/icm/sound-visualization/)
 * Quest Kennelly - [sketch and blog post](http://www.questkennelly.com/index.php/icm-2/)
 * Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/week9-homework/)
-* Fengyi Zhu - [sketch](http://http://www.fengyizhu.com/clmtrackr-experimenting/)
+* Fengyi Zhu - [sketch](http://www.fengyizhu.com/clmtrackr-experimenting/)
 * Katie Temrowski - [sketch](http://katietworks.com/seaoflove/) - [documentation] (http://www.katietworks.com/icm-sea-of-love)
 * Yuli Cai - [/flashing brush/](http://caiyuli.com/projects/icm/flashing_brush/)-[/smoke/](http://caiyuli.com/projects/icm/sweepSmoke/)-[/blow smoke ring/](http://caiyuli.com/projects/icm/blowTrack/)- [documentation] (http://caiyuli.com/blow-smoke-ring-icm-w9/)
 * Yue(Melody) Hu - [sketch](http://anyemelody.com/ICM/ninethwork/)
