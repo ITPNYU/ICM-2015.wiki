@@ -63,7 +63,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 **Section 4 (3:20pm to 5:50pm)**
 * Name - [link](http://) - [documentation](http://)
 * Jamie Charry - [sketch 1](http://itp.jcharry.com/superSaiyan), [sketch 2](http://itp.jcharry.com/imageRandomizer) , [documentation](http://itp.jcharry.com/super-saiyan-photobooth/)
-
+* Anne Goodfriend - [sketch 1](http://annekgoodfriend.com/icm/4%20video%20capture/), [sketch 2](http://annekgoodfriend.com/icm/circle%20game%20with%20audio/)
 
 ## Week 8
 
