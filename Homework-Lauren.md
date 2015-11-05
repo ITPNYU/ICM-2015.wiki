@@ -84,7 +84,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Jamie Ruddy - [sketch](http://jamieruddyitp.com/projects/ICM/Film%20Strip), [documentation] (http://jamieruddyitp.com/?p=332)
 * Wipawe Sirikolkarn - [sketch](http://www.neon-sense.com/projects/FKJvisualizer/)
 * Becca Ricks - [sketch](http://rebecca-ricks.com/blog/Internet-trolls/)
-* Jenn Tis - [sketch(work in progress)](http://jennifertis.com/ICM_Week9/), [documentation](http://www.jennifertis.com/2015/11/05/icm-week-9-wip-photobooth/)
+* Jenn Tis - [sketch](http://jennifertis.com/ICM_HatBooth/), [documentation](http://www.jennifertis.com/2015/11/05/icm-week-9-wip-photobooth/)
 * Jed Watson - [sketch](http://jeddwatson.com/Projects%20ICM/Week%209/Sound%20with%20spectral%20analyser)
 
 ## Week 8
