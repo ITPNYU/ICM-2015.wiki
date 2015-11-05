@@ -341,3 +341,4 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Juan Jose](http://www.juanjoegusquiza.com/icm-final-project/)
 * [Danielle Butler] (http://www.danielleisadora.com/2015/11/04/icm-final-project-proposal/)
 * [Christina Choi] (http://itp.christinabc.com/final-proposal/)
+* [Leslie Ruckman] (http://www.leslieruckman.com/building-the-anternet-final-project-proposal/)
