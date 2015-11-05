@@ -82,6 +82,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Kritchaya Twitchsri - [sketch] (http://ppaperplane.com/ICM/cheerup/)
 * Jamie Ruddy - [sketch](http://jamieruddyitp.com/projects/ICM/Film%20Strip), [documentation] (http://jamieruddyitp.com/?p=332)
 * Wipawe Sirikolkarn - [sketch](http://www.neon-sense.com/projects/FKJvisualizer/)
+* Becca Ricks - [sketch](http://rebecca-ricks.com/blog/Internet-trolls/)
 
 ## Week 8
 
