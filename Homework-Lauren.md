@@ -84,6 +84,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Wipawe Sirikolkarn - [sketch](http://www.neon-sense.com/projects/FKJvisualizer/)
 * Becca Ricks - [sketch](http://rebecca-ricks.com/blog/Internet-trolls/)
 * Jenn Tis - [sketch(work in progress)](http://jennifertis.com/ICM_Week9/), [documentation](http://www.jennifertis.com/2015/11/05/icm-week-9-wip-photobooth/)
+* Jed Watson - [sketch](http://jeddwatson.com/Projects%20ICM/Week%209/Sound%20with%20spectral%20analyser/sketch.js)
 
 ## Week 8
 
