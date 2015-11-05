@@ -70,7 +70,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Anne Goodfriend - [sketch 1](http://annekgoodfriend.com/icm/4%20video%20capture/), [sketch 2](http://annekgoodfriend.com/icm/circle%20game%20with%20audio/)
 * Ella Dagan - [sketch](http://www.ella-dagan.com/HONY_MIX/), [documentation](http://www.ella-dagan.com/wp-admin/post.php?post=631&action=edit)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/AmplifyOface/), [documentation](http://www.itp.jasminesoltani.com/2015/11/05/amplify-face/)
-* Jared Friedman - [sketch for phone] (http://gemuse.org/BreakLooseW6/) [sketch for computer - slightly less fancy] (http://gemuse.org/BreakLooseW5/)
+* Jared Friedman - [sketch for phone] (http://gemuse.org/BreakLooseW6/), [sketch for computer - slightly less fancy] (http://gemuse.org/BreakLooseW5/)
 
 ## Week 8
 
