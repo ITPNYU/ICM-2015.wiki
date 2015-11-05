@@ -59,6 +59,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 #### Add Homework Here
 **Section 2 (12:10pm to 2:40pm)**
 * Nicole He - [sketch](http://nicole.pizza/itp/icm/week9-swipe/) - [documentation](http://nicole.pizza/itp/2015/11/04/icm-week-9-swipe-capture-clm-tracker/)
+* Xuhui Xu - [sketch](http://www.alexxu1992.com/icm/assignments/7.%20Golden%20an%20Blue/sound%20for%20the%20pixel/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * Name - [link](http://) - [documentation](http://)
