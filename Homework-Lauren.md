@@ -65,7 +65,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/week9-homework/)
 * Fengyi Zhu - [sketch](http://fengyizhu.com/project/Face/)
 * Katie Temrowski - [sketch](http://katietworks.com/seaoflove/) - [documentation] (http://www.katietworks.com/icm-sea-of-love)
-* Yuli Cai - [flashing brush](http://caiyuli.com/projects/icm/flashing_brush/) [smoke](http://caiyuli.com/projects/icm/sweepSmoke/)[blow smoke ring](http://caiyuli.com/projects/icm/blowTrack/)- [documentation] (http://caiyuli.com/blow-smoke-ring-icm-w9/)
+* Yuli Cai - [[flashing brush]](http://caiyuli.com/projects/icm/flashing_brush/) [[smoke[](http://caiyuli.com/projects/icm/sweepSmoke/) [[blow smoke ring[](http://caiyuli.com/projects/icm/blowTrack/)- [documentation] (http://caiyuli.com/blow-smoke-ring-icm-w9/)
 
 
 **Section 4 (3:20pm to 5:50pm)**
