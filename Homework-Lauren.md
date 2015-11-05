@@ -63,7 +63,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Yiting Liu - [sketch-frequency](http://yitingliu.com/icm/week9_soundVisualization/frequency/index.html) - [sketch-waveform](http://yitingliu.com/icm/week9_soundVisualization/frequency/index.html) - [documentation](http://www.yitingliu.com/icm/sound-visualization/)
 * Quest Kennelly - [sketch and blog post](http://www.questkennelly.com/index.php/icm-2/)
 * Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/week9-homework/)
-* Katie Temrowski - [sketch](http://katietworks.com/seaoflove/) - [documentation] ()
+* Katie Temrowski - [sketch](http://katietworks.com/seaoflove/) - [documentation] (http://www.katietworks.com/icm-sea-of-love)
 
 
 
