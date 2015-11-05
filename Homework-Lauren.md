@@ -62,6 +62,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Xuhui Xu - [sketch](http://www.alexxu1992.com/icm/assignments/7.%20Golden%20an%20Blue/sound%20for%20the%20pixel/)
 * Yiting Liu - [sketch-frequency](http://yitingliu.com/icm/week9_soundVisualization/frequency/index.html) - [sketch-waveform](http://yitingliu.com/icm/week9_soundVisualization/frequency/index.html) - [documentation](http://www.yitingliu.com/icm/sound-visualization/)
 * Quest Kennelly - [sketch and blog post](http://www.questkennelly.com/index.php/icm-2/)
+* Peiyu Luo - [sketch](http://www.peiyu-luo.com/Projects/week9-homework/)
 
 
 
