@@ -61,6 +61,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Nicole He - [sketch](http://nicole.pizza/itp/icm/week9-swipe/) - [documentation](http://nicole.pizza/itp/2015/11/04/icm-week-9-swipe-capture-clm-tracker/)
 * Xuhui Xu - [sketch](http://www.alexxu1992.com/icm/assignments/7.%20Golden%20an%20Blue/sound%20for%20the%20pixel/)
 * Yiting Liu - [sketch-frequency](http://yitingliu.com/icm/week9_soundVisualization/frequency/index.html) - [sketch-waveform](http://yitingliu.com/icm/week9_soundVisualization/frequency/index.html) - [documentation](http://www.yitingliu.com/icm/sound-visualization/)
+* Quest Kennelly - [sketch and blog post](http://www.questkennelly.com/index.php/icm-2/)
 
 
 
