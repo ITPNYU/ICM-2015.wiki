@@ -340,3 +340,4 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Francesca](http://www.franrodriguezsawaya.com/2015/11/04/final-idea-colors-history-of-peruvian-cumbia/) 
 * [Juan Jose](http://www.juanjoegusquiza.com/icm-final-project/)
 * [Danielle Butler] (http://www.danielleisadora.com/2015/11/04/icm-final-project-proposal/)
+* [Christina Choi] (http://itp.christinabc.com/final-proposal/)
