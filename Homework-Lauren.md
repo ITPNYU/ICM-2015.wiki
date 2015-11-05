@@ -69,6 +69,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Yue(Melody) Hu - [sketch](http://anyemelody.com/ICM/ninethwork/)
 * Isabel - [sketch] (http://www.isabel-donlon.com/p5jsprojects/slitscreentest/) [documentation] (http://www.isabel-donlon.com/blob/2015/11/05/emoji-face-mapping/)
 * Kylin - [sketch](http://kylinsays.com/projects/soundwave/)
+* Jae Woo Ha - [sketch](http://www.jaewooha.com/muqing/)
 
 
 **Section 4 (3:20pm to 5:50pm)**
