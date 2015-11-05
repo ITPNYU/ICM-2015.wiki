@@ -67,6 +67,8 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Katie Temrowski - [sketch](http://katietworks.com/seaoflove/) - [documentation] (http://www.katietworks.com/icm-sea-of-love)
 * Yuli Cai - [/flashing brush/](http://caiyuli.com/projects/icm/flashing_brush/)-[/smoke/](http://caiyuli.com/projects/icm/sweepSmoke/)-[/blow smoke ring/](http://caiyuli.com/projects/icm/blowTrack/)- [documentation] (http://caiyuli.com/blow-smoke-ring-icm-w9/)
 * Yue(Melody) Hu - [sketch](http://anyemelody.com/ICM/ninethwork/)
+* Isabel - [sketch] (http://www.isabel-donlon.com/p5jsprojects/slitscreentest/) [documentation] (http://www.isabel-donlon.com/blob/2015/11/05/emoji-face-mapping/)
+
 
 **Section 4 (3:20pm to 5:50pm)**
 * Name - [link](http://) - [documentation](http://)
