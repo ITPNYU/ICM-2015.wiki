@@ -78,7 +78,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Ella Dagan - [sketch](http://www.ella-dagan.com/HONY_MIX/), [documentation](http://www.ella-dagan.com/wp-admin/post.php?post=631&action=edit)
 * Jasmine Soltani - [sketch](http://www.itp.jasminesoltani.com/ICM/AmplifyOface/), [documentation](http://www.itp.jasminesoltani.com/2015/11/05/amplify-face/)
 * Jared Friedman - [sketch for phone] (http://gemuse.org/BreakLooseW6/), [sketch for computer - slightly less fancy] (http://gemuse.org/BreakLooseW5/)
-* Xingjian An - [sketch] (http://xingjianan.com/projects/week10_assignment/)
+* Xingjian An - [sketch] (http://xingjianan.com/projects/week10_assignment-/)
 * Kritchaya Twitchsri - [sketch] (http://ppaperplane.com/ICM/cheerup/)
 * Jamie Ruddy - [sketch](http://jamieruddyitp.com/projects/ICM/Film%20Strip), [documentation] (http://jamieruddyitp.com/?p=332)
 
