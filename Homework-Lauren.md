@@ -65,7 +65,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Name - [link](http://) - [documentation](http://)
 * Jamie Charry - [sketch 1](http://itp.jcharry.com/superSaiyan), [sketch 2](http://itp.jcharry.com/imageRandomizer) , [documentation](http://itp.jcharry.com/super-saiyan-photobooth/)
 * Anne Goodfriend - [sketch 1](http://annekgoodfriend.com/icm/4%20video%20capture/), [sketch 2](http://annekgoodfriend.com/icm/circle%20game%20with%20audio/)
-
+* Ella Dagan - [sketch](http://www.ella-dagan.com/HONY_MIX/), [documentation](http://www.ella-dagan.com/wp-admin/post.php?post=631&action=edit)
 ## Week 8
 
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
