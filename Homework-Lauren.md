@@ -80,6 +80,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Jared Friedman - [sketch for phone] (http://gemuse.org/BreakLooseW6/), [sketch for computer - slightly less fancy] (http://gemuse.org/BreakLooseW5/)
 * Xingjian An - [sketch] (http://xingjianan.com/projects/week10_assignment/)
 * Kritchaya Twitchsri - [sketch] (http://ppaperplane.com/ICM/cheerup/)
+* Jamie Ruddy - [sketch](http://jamieruddyitp.com/projects/ICM/Film%20Strip), [documentation] (http://jamieruddyitp.com/?p=332)
 
 ## Week 8
 
