@@ -147,6 +147,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Esther Hersh  - [sketch] (http://estherhershitp.com/obama_approval_rating/)
 * Jamal Combs - [documentation] (https://jamalcombs.wordpress.com)
 * Melody Hu - [sketch](http://anyemelody.com/ICM/eighthwork/)
+* Daniel Silber-Baker [sketch](http://languagerecreation.com/JsonApiHWWeek10/)
 
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [sketch](http://) - [blog post](http://)
