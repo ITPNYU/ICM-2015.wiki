@@ -35,6 +35,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 **Section 4 (3:20pm to 5:50pm)**
 * David Lockard- [proposal](http://www.davidlockard.net/computationalmedia/icm-final-project-proposal/) 
+* Anne Goodfriend- [proposal](http://annekgoodfriend.com/icm-final-project-proposal/) 
 
 ## Week 9 (due 11/5)
 
