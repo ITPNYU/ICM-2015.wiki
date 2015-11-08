@@ -40,7 +40,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Hao -
 * Viniyata - 
 * Jen -
-* Leon -
+* Leon - [proposal] (http://itp.leoneckert.com/fall2015/icm-final-proposal/)
 
 
 ## Week 9
