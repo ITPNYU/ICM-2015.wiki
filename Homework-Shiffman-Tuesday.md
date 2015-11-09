@@ -33,7 +33,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Skylar -
 
 #### Presenting Tuesday, Nov 10
-* Olivia -
+* Olivia - [Final Proposal - Make it Grow] (http://www.cuevainteractive.com/?p=310)
 * Chino -
 * Ying -
 * Gal -
