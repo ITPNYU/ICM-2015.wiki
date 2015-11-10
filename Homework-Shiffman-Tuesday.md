@@ -36,7 +36,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Olivia - [Final Proposal - Make it Grow] (http://www.cuevainteractive.com/?p=310)
 * Chino -
 * Ying -[Final Proposal](http://www.heying.info/final-proposal_icm/)
-* Gal -
+* Gal - [Final Proposal](http://www.gal-nissim.com/2015/11/10/final-proposal-ants-interaction/)
 * Hao -
 * Viniyata - [Project Proposal - Hypnosis] (http://itp.viniyatapany.com/fall2015/intro-to-computational-media/icm-final-project-proposal/)
 * Jen -
