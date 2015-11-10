@@ -37,7 +37,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Chino -
 * Ying -[Final Proposal](http://www.heying.info/final-proposal_icm/)
 * Gal - [Final Proposal](http://www.gal-nissim.com/2015/11/10/final-proposal-ants-interaction/)
-* Hao -
+* Hao -[Final Proposal](https://docs.google.com/presentation/d/1O7FITqfaqmzEKlU2LENh6y9Cf2VEGd6gtBB5m5k0hxQ/edit#slide=id.gd80b2bdd1_0_12) , [Inspiration] (https://www.youtube.com/watch?v=h_UhKcAy6xc)
 * Viniyata - [Project Proposal - Hypnosis] (http://itp.viniyatapany.com/fall2015/intro-to-computational-media/icm-final-project-proposal/)
 * Jen -
 * Leon - [keystroke fingerprints] (http://itp.leoneckert.com/fall2015/icm-final-proposal/)
