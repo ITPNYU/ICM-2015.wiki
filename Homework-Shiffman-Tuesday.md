@@ -38,7 +38,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Ying -
 * Gal -
 * Hao -
-* Viniyata - 
+* Viniyata - [Hypnosis] (http://itp.viniyatapany.com/fall2015/intro-to-computational-media/icm-final-project-proposal/)
 * Jen -
 * Leon - [keystroke fingerprints] (http://itp.leoneckert.com/fall2015/icm-final-proposal/)
 
