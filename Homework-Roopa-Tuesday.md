@@ -29,7 +29,7 @@ Please link your name below to your final project proposal. It's up to you to fi
 
 #### Post Proposal Here:
    - Aaron:(http://www.aaronparsekian.com/?p=230)
-   - Adi:
+   - Adi:[Proposal] (http://www.adiwiedersheim.com/2015/11/10/final-project-proposal-take-a-walk/)
    - Andrew: [Proposal](http://telichan.com/icm-week-10-final-project-proposal/)
    - Anqi:[Proposal](http://angelinazhao.com/computational_media/)
    - Eric: [Proposal](https://ericfrenchmonge.wordpress.com/2015/11/03/navigating-crowd-powered-projects/)
