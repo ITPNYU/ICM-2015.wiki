@@ -45,7 +45,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 
 #### Presenting Wednesday, Nov 11
-  * Satbir 
+  * Satbir [Proposal](http://www.ssmultani.com/wp-admin/post.php?post=224&action=edit)
   * Eve
   * Jess [Proposal](http://itp.jscottdutcher.com/?p=91)
   * Yan
