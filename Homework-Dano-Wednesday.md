@@ -41,6 +41,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Osama
   * Marcela [Proposal] (http://itp.marcelanowak.com/sound-visualization-final-project-idea/)
   * Jesse H [Proposal] (http://11bsouth.com/?p=211)
+  * Corbin
 
 
 
