@@ -39,7 +39,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Dana - 
   * Lindsey - [Project Proposal] (http://www.itp.lindseyfrances.com/Final/ICM%20Final%20Proposal.pdf)
   * Melanie -
-  * Serena - 
+  * Serena - [project proposal] (http://serenaparr.com/itp/2015/11/11/icm-final-project-proposal/)
   
 
 ## Week 9
