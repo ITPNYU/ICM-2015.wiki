@@ -35,7 +35,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Presenting Wednesday, Nov 11
   * Zoe - 
   * Xiqiao -
-  * Cristina - 
+  * Cristina - [Project Proposal] (http://www.ccannella.com/wp-content/uploads/2015/11/ICMpetmatch.pdf)
   * Dana - 
   * Lindsey - 
   * Melanie -
