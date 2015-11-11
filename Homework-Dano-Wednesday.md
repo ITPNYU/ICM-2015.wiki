@@ -52,6 +52,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Yan  [proposal](http://www.yanzpro.com/?p=518)
   * Jordan
   * gfunk
+  * [Aaron] (http://www.aaronmontoyamoraga.com/?p=593) / [Jesse D] (http://pancake.wtf/2015/11/03/icm-final-video-theremin/)
 
 ## WEEK 9  VIDEO AND SOUND
 
