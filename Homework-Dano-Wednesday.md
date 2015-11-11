@@ -49,7 +49,6 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Eve
   * Jess [Proposal](http://itp.jscottdutcher.com/?p=91)
   * Yan  [proposal](http://www.yanzpro.com/?p=518)
-  * Corbin
   * Jordan
   * gfunk
 
