@@ -52,6 +52,8 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Jasmine Soltani - [proposal](http://www.itp.jasminesoltani.com/2015/11/12/a-visualization-of-the-drone-strike-target-process/)
 * Jared Friedman - [proposal](http://www.gemuse.org/2015/11/12/amok-again/)
 * Jamie Ruddy - [proposal](http://jamieruddyitp.com/?p=348)
+
+
 ## Week 9 (due 11/5)
 
 Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  Each student will complete each assignment but only 1/2 will present each week. 
