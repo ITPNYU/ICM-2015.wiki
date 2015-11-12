@@ -36,7 +36,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Regina Vetka - [proposal] (http://www.blog.reginavetka.com/2015/11/12/icm-final-project-proposal/)
 * Xuhui Xu - [proposal] (http://www.alexxu1992.com/wp-admin/post.php?post=176&action=edit)
 * Quest Kennelly - [proposal](http://www.questkennelly.com/index.php/icm-2/)
-
+* Jae Woo Ha - [proposal] (http://www.jaewooha.com/2015/11/12/icm-final-proposal/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * David Lockard- [proposal](http://www.davidlockard.net/computationalmedia/icm-final-project-proposal/) 
