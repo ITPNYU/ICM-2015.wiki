@@ -34,7 +34,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Fengyi Franklin Zhu - [documentation] (http://www.fengyizhu.com/icm-final-proposal-command-process/)
 * Jamal Combs - [documentation] (https://jamalcombs.wordpress.com/2015/11/05/color-coding-the-five-boroughs/)
 * Regina Vetka - [proposal] (http://www.blog.reginavetka.com/2015/11/12/icm-final-project-proposal/)
-* Xuhui Xu - [proposal] (http://www.alexxu1992.com/wp-admin/post.php?post=176&action=edit)
+* Xuhui Xu - [proposal] (http://www.alexxu1992.com/2015/11/05/the-proposal-of-icm-final/)
 * Quest Kennelly - [proposal](http://www.questkennelly.com/index.php/icm-2/)
 * Jae Woo Ha - [proposal] (http://www.jaewooha.com/2015/11/12/icm-final-proposal/)
 * Nicole He - [proposal](http://nicole.pizza/itp/2015/11/12/icm-week-10-final-project-idea-true-love-tinder-robot/)
