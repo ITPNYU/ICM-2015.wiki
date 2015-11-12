@@ -39,6 +39,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * David Lockard- [proposal](http://www.davidlockard.net/computationalmedia/icm-final-project-proposal/) 
 * Anne Goodfriend- [proposal](http://annekgoodfriend.com/icm-final-project-proposal/) 
 * Jamie Charry - [proposal](http://itp.jcharry.com/we-feel-icm-final-project-idea/)
+* Ella Dagan -[propsal](http://www.ella-dagan.com/final-icm-project-planning/)
 
 ## Week 9 (due 11/5)
 
