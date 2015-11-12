@@ -54,7 +54,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Jamie Ruddy - [proposal](http://jamieruddyitp.com/?p=348)
 * Jenn Tis - [proposal](http://www.jennifertis.com/2015/11/12/icm-week-10-final-project-proposal/)
 * Xingjian An - [proposal](http://www.xingjianan.com/2015/11/10/icm-final-proposal/)
-* Daniel Silber-Baker [proposal](http://www.languagerecreation.com/2015/11/12/icm-final-project-proposal/) - [sketch](http://languagerecreation.com/TextElements/)
+* Daniel Silber-Baker [proposal](http://www.languagerecreation.com/2015/11/12/icm-final-project-proposal/) - [sketch](http://languagerecreation.com/TextElements/index.html)
 * Becca Ricks - [proposal](http://rebecca-ricks.com/2015/11/12/icm-project-proposal-mapping-jailed-journalists/)
 * Wipawe Sirikolkarn - [proposal](http://www.neon-sense.com/2015/11/12/icm-final-project-proposal/)
 * Kritchaya Twitchsri - [proposal](http://www.ppaperplane.com/2015/11/11/icm-final-project-proposal/)
