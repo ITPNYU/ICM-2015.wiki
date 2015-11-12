@@ -53,6 +53,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Jared Friedman - [proposal](http://www.gemuse.org/2015/11/12/amok-again/)
 * Jamie Ruddy - [proposal](http://jamieruddyitp.com/?p=348)
 * Jenn Tis - [proposal](http://www.jennifertis.com/2015/11/12/icm-week-10-final-project-proposal/)
+* Xingjian An - [proposal](http://www.xingjianan.com/2015/11/10/icm-final-proposal/)
 
 
 ## Week 9 (due 11/5)
