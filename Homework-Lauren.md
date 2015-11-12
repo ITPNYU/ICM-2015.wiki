@@ -39,6 +39,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Jae Woo Ha - [proposal] (http://www.jaewooha.com/2015/11/12/icm-final-proposal/)
 * Nicole He - [proposal](http://nicole.pizza/itp/2015/11/12/icm-week-10-final-project-idea-true-love-tinder-robot/)
 * Peiyu Luo, Yue(Melody) Hu - [proposal](http://www.peiyu-luo.com/2015/11/12/brainless-alive-icm-final-concept/)
+* Katie Temrowski - [proposal](http://www.katietworks.com/icm-final-proposal/)
 
 **Section 4 (3:20pm to 5:50pm)**
 * David Lockard- [proposal](http://www.davidlockard.net/computationalmedia/icm-final-project-proposal/) 
