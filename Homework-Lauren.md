@@ -52,6 +52,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Jasmine Soltani - [proposal](http://www.itp.jasminesoltani.com/2015/11/12/a-visualization-of-the-drone-strike-target-process/)
 * Jared Friedman - [proposal](http://www.gemuse.org/2015/11/12/amok-again/)
 * Jamie Ruddy - [proposal](http://jamieruddyitp.com/?p=348)
+* Jenn Tis - [proposal](http://www.jennifertis.com/2015/11/12/icm-week-10-final-project-proposal/)
 
 
 ## Week 9 (due 11/5)
