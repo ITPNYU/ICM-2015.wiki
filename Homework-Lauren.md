@@ -48,6 +48,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Jamie Charry - [proposal](http://itp.jcharry.com/we-feel-icm-final-project-idea/)
 * Ella Dagan -[propsal](http://www.ella-dagan.com/final-icm-project-planning/)
 * Jasmine Soltani - [proposal](http://www.itp.jasminesoltani.com/2015/11/12/a-visualization-of-the-drone-strike-target-process/)
+* Jared Friedman - [proposal](http://www.gemuse.org/2015/11/12/amok-again/)
 
 ## Week 9 (due 11/5)
 
