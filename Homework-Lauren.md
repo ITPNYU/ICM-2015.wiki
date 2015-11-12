@@ -57,6 +57,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Daniel Silber-Baker [proposal](http://www.languagerecreation.com/2015/11/12/icm-final-project-proposal/) - [sketch](http://languagerecreation.com/TextElements/)
 * Becca Ricks - [proposal](http://rebecca-ricks.com/2015/11/12/icm-project-proposal-mapping-jailed-journalists/)
 * Wipawe Sirikolkarn - [proposal](http://www.neon-sense.com/2015/11/12/icm-final-project-proposal/)
+* Kritchaya Twitchsri - [proposal](http://www.ppaperplane.com/2015/11/11/icm-final-project-proposal/)
 
 
 ## Week 9 (due 11/5)
