@@ -32,6 +32,8 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Add Proposals Here
 **Section 2 (12:10pm to 2:40pm)**
 * Jamal Combs - [documentation] (https://jamalcombs.wordpress.com/2015/11/05/color-coding-the-five-boroughs/)
+* Regina Vetka - [proposal] (http://www.blog.reginavetka.com/2015/11/12/icm-final-project-proposal/)
+
 
 **Section 4 (3:20pm to 5:50pm)**
 * David Lockard- [proposal](http://www.davidlockard.net/computationalmedia/icm-final-project-proposal/) 
