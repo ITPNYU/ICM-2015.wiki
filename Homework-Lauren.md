@@ -45,7 +45,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Kylin Chen [proposal] (https://docs.google.com/presentation/d/1HY-zxJoZZUj3o3CGO3JblNci_9rz4fEoaPnd0Dbi_48/edit#slide=id.p)
 
 **Section 4 (3:20pm to 5:50pm)**
-* David Lockard- [proposal](http://www.davidlockard.net/computationalmedia/icm-final-project-proposal/)[bonus video] (https://www.youtube.com/watch?v=Gln1JwDUI64)
+* David Lockard- [proposal](http://www.davidlockard.net/computationalmedia/icm-final-project-proposal/), [unrelated bonus video] (https://www.youtube.com/watch?v=Gln1JwDUI64)
 * Anne Goodfriend- [proposal](http://annekgoodfriend.com/icm-final-project-proposal/) 
 * Jamie Charry - [proposal](http://itp.jcharry.com/we-feel-icm-final-project-idea/)
 * Ella Dagan -[propsal](http://www.ella-dagan.com/final-icm-project-planning/)
