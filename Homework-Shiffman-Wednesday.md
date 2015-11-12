@@ -38,7 +38,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Cristina - [Project Proposal] (http://www.ccannella.com/wp-content/uploads/2015/11/ICMpetmatch.pdf)
   * Dana -  [Project Proposal] (http://www.blondishmoment.com/2015/11/10/icm8-final-project-proposal/)
   * Lindsey - [Project Proposal] (http://www.itp.lindseyfrances.com/Final/ICM%20Final%20Proposal.pdf)
-  * Melanie -
+  * Melanie - [DOPPELCAM] (http://www.artdelicorp.com/2015/11/12/dopplecam/?preview=true&preview_id=307&preview_nonce=3fef0b609d&post_format=standard)
   * Serena - [project proposal] (http://serenaparr.com/itp/2015/11/11/icm-final-project-proposal/)
   
 
