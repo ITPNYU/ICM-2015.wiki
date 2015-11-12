@@ -43,6 +43,8 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Isabel Donlon - proposal [proposal] (http://www.isabel-donlon.com/blob/2015/11/12/icm-final-project-proposal-idea-1/#more-270)
 * Yuli Cai - [proposal](http://caiyuli.com/icm-final-proposal/)
 * Kylin Chen [proposal] (https://docs.google.com/presentation/d/1HY-zxJoZZUj3o3CGO3JblNci_9rz4fEoaPnd0Dbi_48/edit#slide=id.p)
+* Yiting Liu -[proposal](http://www.yitingliu.com/icm/final-project-proposal/)
+
 
 **Section 4 (3:20pm to 5:50pm)**
 * David Lockard- [proposal](http://www.davidlockard.net/computationalmedia/icm-final-project-proposal/), [unrelated bonus video] (https://www.youtube.com/watch?v=Gln1JwDUI64)
