@@ -344,3 +344,6 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Leslie Ruckman] (http://www.leslieruckman.com/building-the-anternet-final-project-proposal/)
 * [rebecca leopold] (http://oldobjectsnewideas.com/leaves-pillars-blades-one/)
 * [Reema Shah] (http://www.reemachine.com/2015/11/04/final-project-proposals/)
+
+## Week 11
+* [Examples from Class] (http://www.walking-productions.com/icm_2015/week11/)
