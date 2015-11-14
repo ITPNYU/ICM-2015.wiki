@@ -47,7 +47,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenting Wednesday, Nov 11
   * Satbir [Proposal](http://www.ssmultani.com/2015/11/10/final-project-mylight/)
-  * Eve
+  * Eve [Proposal] (http://itpblog.evejweinberg.com/2015/11/10/calling-all-superheros-icm-final/)
   * Jess [Proposal](http://itp.jscottdutcher.com/?p=91)
   * Yan  [proposal](http://www.yanzpro.com/?p=518)
   * Jordan
