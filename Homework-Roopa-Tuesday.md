@@ -75,7 +75,7 @@ Please link your name below to your final project proposal. It's up to you to fi
 * Adi -- [documentation] (http://www.adiwiedersheim.com/2015/10/27/a-walk-in-the-woods/), [sketch] (http://www.adiwiedersheim.com/2015/10/27/a-walk-in-the-woods/) 
 * Aaron -- [documentation] (http://www.aaronparsekian.com/?p=213), [sketch] (http://www.aaronparsekian.com/projects/oscilloscope)
 * Madeline -- [documentation], [sketch] (http://www.madelinewelsh.com/projects/isitsweaterweather/) 
-* Anqi Zhao -- [documentation](http://angelinazhao.com/computational_media/game.html),[sketch](http://angelinazhao.com/languagelearning/)
+* Anqi Zhao -- [documentation](http://angelinazhao.com/computational_media/game.html),[sketch]
 ## Week 8
 * READ AND WATCH
   - Videos to come!
@@ -105,7 +105,7 @@ Please link your name below to your final project proposal. It's up to you to fi
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/10/20/icm-assignment-7/), [sketch](http://kasia.dreamhosters.com/homework/homework_7/govt/)
 * Lisa Jamhoury -- [documentation](http://lmj.io/magic-8/), [sketch](http://lmj.io/projects/icm/magic-8-ball/)
 * Eric French -- [documentation](https://ericfrenchmonge.wordpress.com/2015/10/20/building-buildings/), [sketch](http://computational.byethost18.com/hw7/)
-* Anqi Zhao -- [documentation](),[sketch](http://angelinazhao.com/chemical_game/chemical_game)
+* Anqi Zhao -- [documentation](),[sketch]
 * Andrew Telichan-Phillips -- [documentation](http://telichan.com/icm-homework-8-9/), [sketch] (ftp://anon%40telichan.com:anon0@telichan.com/ATP_hw8-9b%202/)
 
 ## Week 7
@@ -184,7 +184,7 @@ Please link your name below to your final project proposal. It's up to you to fi
 * Nicola -- [Documentation] (http://www.nicolacarpeggiani.com/?p=208), [sketch] (http://www.nicolacarpeggiani.com/project/ICM/week5/doublesine2/)
 * Nikita -- [Documentation] (http://www.nikitahuggins.com/2015/10/06/stars/), [sketch] (http://nikitahuggins.com/Projects/ICM/hw5_nikita/)
 * Naoki -- [Documentation] (http://www.naokiishizuka.com/?p=138), [sketch] (http://naokiishizuka.com/projects/icm/fifth_assignment/)
-* Anqi -- [documentation](http://angelinazhao.com/computational_media/game.html), [sketch](http://angelinazhao.com/computational_media/airCraft/)
+* Anqi -- [documentation](http://angelinazhao.com/computational_media/game.html), [sketch]
 * Sicong -- [documentation](http://wp.me/p6OCkX-3), [sketch](http://wp.me/p6OCkX-3)
 * Aaron -- [documentation](http://www.aaronparsekian.com/?p=160), [sketch](http://www.aaronparsekian.com/projects/ICMassignment5a)
 * Madeline -- [documentation](http://www.madelinewelsh.com/2015/10/06/icm-week-5-an-array-of-images-an-array-of-issues/), [sketch] (http://www.madelinewelsh.com/projects/homework_5.2/)
@@ -226,7 +226,7 @@ Please link your name below to your final project proposal. It's up to you to fi
 * Lisa -- [documentation](http://lmj.io/trumpong-improved/), [sketch](http://lmj.io/projects/icm/trumpong-revised/)
 * Nicola -- [documentation](http://www.nicolacarpeggiani.com/?p=183), [sketch](http:nicolacarpeggiani.com/projects/ICM/week4/Nicola_Carpeggiani_week4/After)
 * Yao -- [documentation](), [sketch](http://wangxinyao-design.com/icm/assignment4/)
-* Anqi Zhao -- [documentation] (http://angelinazhao.com/computational_media/),[sketch](http://angelinazhao.com/computational_media/graphic/lego_final/)
+* Anqi Zhao -- [documentation] (http://angelinazhao.com/computational_media/),[sketch]
 * Serena Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/29/white-xmas-in-sept/), [sketch](http://bucketlistxdesign.com/HW4_xmassnow_YuanXue/)
 * Madeline Welsh -- [documentation] (http://www.madelinewelsh.com/2015/09/29/icm-week-4-the-power-of-recursion/), [sketch] (http://www.madelinewelsh.com/projects/homework_4/)
 * Nilomee Jesrani [Documentation](http://www.nilomeejesrani.com/itp/category/computational-media/),[Sketch](http://www.nilomeejesrani.com/itp/Projects/Nilomee-HW4_pacman/)
@@ -278,7 +278,7 @@ Arrange to spend a half hour working side by side to start your assignments toge
 * Jasmine Lee -- [documentation](http://icm-with-jasmine.tumblr.com/post/129618946008/assignment-3), [sketch](http://www.jasmineclee.net/projects/icm/assignment3/)
 * Lisa Jamhoury -- [documentation](http://lmj.io/trumpong/), [sketch](http://lmj.io/projects/icm/trumpong/)
 * Nilomee Jesrani -- [documentation](http://www.nilomeejesrani.com/itp/assignment-3-say-cheese-game-design/),[sketch](http://www.nilomeejesrani.com/itp/Projects/HW3.2_Nilomee/)
-* Anqi Zhao --[documentation](http://angelinazhao.com/computational_media/game_design.html),[sketch](http://angelinazhao.com/computational_media/pong/)
+* Anqi Zhao --[documentation](http://angelinazhao.com/computational_media/game_design.html),[sketch]
 * Kasia Pilat -- [documentation](https://kasiacodes.wordpress.com/2015/09/22/itp-assignment-3/), [sketch](http://kasia.dreamhosters.com/homework/homework_3/attempt_2/)
 * Nikita Huggins -- [documentation](http://www.nikitahuggins.com/2015/09/22/gui-animation-interaction/), [sketch](http://nikitahuggins.com/Projects/ICM/homework_3.1nikita/)
 * Yuan (Serena) Xue -- [documentation](http://www.bucketlistxdesign.com/2015/09/22/breadboard-and-pop-music-inspired-gui/), [sketch](http://bucketlistxdesign.com/HW3_YuanXue/)
