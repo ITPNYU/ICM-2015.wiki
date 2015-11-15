@@ -76,6 +76,7 @@ Please link your name below to your final project proposal. It's up to you to fi
 * Aaron -- [documentation] (http://www.aaronparsekian.com/?p=213), [sketch] (http://www.aaronparsekian.com/projects/oscilloscope)
 * Madeline -- [documentation], [sketch] (http://www.madelinewelsh.com/projects/isitsweaterweather/) 
 * Anqi Zhao -- [documentation](http://angelinazhao.com/computational_media/game.html),[sketch]
+
 ## Week 8
 * READ AND WATCH
   - Videos to come!
