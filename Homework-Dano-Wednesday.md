@@ -50,7 +50,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * Eve [Proposal] (http://itpblog.evejweinberg.com/2015/11/10/calling-all-superheros-icm-final/)
   * Jess [Proposal](http://itp.jscottdutcher.com/?p=91)
   * Yan  [proposal](http://www.yanzpro.com/?p=518)
-  * Jordan
+  * Jordan - [Proposal] (http://jordanfrand.com/2015/11/15/icm-final-project-proposal/)
   * gfunk
   * [Aaron] (http://www.aaronmontoyamoraga.com/?p=593) / [Jesse D] (http://pancake.wtf/2015/11/10/icm-final-project-update/)
 
