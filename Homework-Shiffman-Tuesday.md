@@ -1,3 +1,16 @@
+## Final Project User Testing
+The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do two rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~10 minutes.   We'll rotate so that all "testers" will try each project and provide feedback.
+
+It's up to you to design your "user testing".  It can mean something different for different projects. For a game, it's pretty obvious what to do.  For a physical installation or performance or sound piece, this will be more difficult.   The "rule" that we will try to adhere to is no explaining of the project until after the user has viewed/interacted.
+
+If you are not sure how to design your testing, e-mail me or come and see me and we'll discuss.
+
+### Group A Presenters: 12:20 - 1:20
+* Olivia, Carrie, Ying, Yuchi, Viniyata, Nai-chen, Skylar
+
+### Group B Presenters: 1:40 - 2:40
+* Don, Angela, Gal, Hao, Yun, Jen, Chino, Leon
+
 ## Final Project Proposals
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
   1. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
