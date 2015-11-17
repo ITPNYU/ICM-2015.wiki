@@ -9,7 +9,7 @@ If you are not sure how to design your testing, e-mail me or come and see me and
 * Olivia, Carrie, Ying, Yuchi, Viniyata, Nai-chen, Skylar
 
 ### Group B Presenters: 1:40 - 2:40
-* Don[TEST](http://doyoki.com/project/icm/finaltest/), Angela, Gal, Hao, Yun, Jen, Chino, Leon
+* Don[TEST](http://doyoki.com/project/icm/finaltest/), Angela [test sketch] (http://angelaitp.com/PROJECTS/BarkArt%20Threshold%20+%20Time/), Gal, Hao, Yun, Jen, Chino, Leon
 
 ## Final Project Proposals
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
