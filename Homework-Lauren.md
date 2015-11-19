@@ -14,6 +14,7 @@
 This is the arbitrary randomized order, please shuffle your names as you wish. If you are presenting outside of room 50, please indicate below.
 
 **Section 2 (12:10 pm to 2:40pm)**
+* name - [documentation](http://) - [project link](http://) 
 * Kylin
 * Yuli
 * Izzy
