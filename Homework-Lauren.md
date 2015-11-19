@@ -1,17 +1,15 @@
 ## Final Project (due 12/3)
 
 ### Documentation
-* Please post your final project documentation to a web page (blog post is fine) and link next to your name below.
-* In class presentations will be approximately 7 minutes each (including questions and comments).
-* It's up to you to figure out how to best document your project, but I suggest you include the following:
-    * title
-    * brief written description
-    * visual documentation: sketch, images, video, etc.
-    * references: links to related projects, code samples, etc.
-    * source code (please cite your sources in the code comments)
+Please post your final project documentation to a web page (blog post is fine) and link next to your name below. It's up to you to figure out how to best document your project, but I suggest you include the following:
+* title
+* brief written description
+* visual documentation: sketch, images, video, etc.
+* references: links to related projects, code samples, etc.
+* source code (please cite your sources in the code comments)
 
 ### Final Projects
-This is the arbitrary randomized order, please shuffle your names as you wish. If you are presenting outside of room 50, please indicate below.
+This is the arbitrary randomized order, please shuffle your names as you wish. If you are presenting outside of room 50, please indicate below. In class presentations will be approximately 7 minutes each (including questions and comments).
 
 **Section 2 (12:10 pm to 2:40pm)**
 * name - [documentation](http://) - [project link](http://) 
