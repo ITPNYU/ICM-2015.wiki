@@ -19,7 +19,7 @@
 * Nicole
 * Melody + Perry
 * Jae Woo
-BREAK
+* **BREAK**
 * Franklin
 * Regina
 * Katie
