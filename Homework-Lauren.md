@@ -1,3 +1,19 @@
+## Final Project (due 12/3)
+
+### Documentation
+* Please post your final project documentation to a web page (blog post is fine) and link next to your name below.
+* In class presentations will be approximately 7 minutes each (including questions and comments).
+* It's up to you to figure out how to best document your project, but I suggest you include the following:
+    * title
+    * brief written description
+    * visual documentation: sketch, images, video, etc.
+    * references: links to related projects, code samples, etc.
+    * source code (please cite your sources in the code comments)
+
+### Final Projects
+* This is the arbitrary randomized order, please shuffle your names as you wish.
+* If you are presenting outside of room 50, please indicate below.
+
 ## Final Project User Testing (due 11/19)
 The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do two rounds.  For each round half the students will set up on a laptop (or whatever is appropriate) in the classroom and the other half will "view" or "interact with" or "listen to" your project and give feedback for ~5-7 minutes.   We'll rotate so that all "testers" will try each project and provide feedback.
 
