@@ -33,7 +33,24 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 
 
 **Section 4 (3:20 pm to 5:50pm)**
-* name
+* name - [documentation](http://) - [project link](http://) 
+* Wipe
+* An
+* Daniel
+* Becca
+* Jared
+* Anne
+* Kendra
+* Ella
+* **Break**
+* Jed
+* Jamie C
+* David
+* Jasmine
+* Kris
+* Jenn
+* Sunnie
+* Jamie R
 
 
 ## Final Project User Testing (due 11/19)
