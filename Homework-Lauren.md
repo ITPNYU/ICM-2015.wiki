@@ -28,7 +28,7 @@
 * Quest
 
 **Section 4 (3:20 pm to 5:50pm)**
-* name - [link](http://)
+* name
 
 ### Final Projects
 This is the arbitrary randomized order, please shuffle your names as you wish. If you are presenting outside of room 50, please indicate below.
