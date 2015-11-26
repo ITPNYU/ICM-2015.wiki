@@ -151,7 +151,7 @@ Note that half of you will present this week, the other half next. You should co
   * Paula - 
   * Ruta - [sketch](http://itpruta.com/ICM/w8_homework2_loadtable%20&%20google%20image/), [blog](http://www.itpruta.com/week9-data-homework/)
   * Lindsey -[sketch](http://www.itp.lindseyfrances.com/Week8/SweaterWeather/), [blog](http://www.itp.lindseyfrances.com/2015/10/21/icm-week-8-sweater-weather/) 
-  * Sabrina -
+  * Sabrina -[sketch-"age & exercise time"](http://sabrinaaa.com/ICM_Week_8/)
   * Soyeon - [sketch-today's weather](http://soyeonchung.net/icm/icm_week08/)
   * Melanie - 
   * Emmanuel - [sketch-Crime Rates](http://emmanuelklein.com/classes/icm/crimerates/)
