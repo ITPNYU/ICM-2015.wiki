@@ -14,7 +14,7 @@
 * Hao --	
 * Olivia --	
 * Leon --
-* Angela --	
+* Angela -- [documentation] (http://www.angelaitp.com/2015/11/27/barkart/), [sketch] (http://angelaitp.com/PROJECTS/BarkArt%20Final/)	
 * Viniyata --
 * Chino --	
 * Yuchi --
