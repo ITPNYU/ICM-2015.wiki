@@ -1,6 +1,6 @@
 ## Final Project Documentation
-* Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due Friday, December 18.
-* In class presentations will be approximately 7 minutes each.
+* Final project presentations are **Tuesday, December 1st**. In class presentations will be approximately 7 minutes each, I will be strict about the time to keep everything fair.  We also need 10 minutes at the end to do course evaluations.
+* Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **Friday, December 18**.
 * It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
     * Title
     * Brief written description
