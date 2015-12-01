@@ -23,8 +23,8 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 
 * jason -- 
 * Jordan -- 
-* Yan --
 * Marcela --
+* Yan --
 * Eve -- 
 * Osama -- 
 * Corbin
