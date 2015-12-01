@@ -11,7 +11,6 @@
 ### Schedule and links
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 50, please indicate below.
-
 * Hao --	
 * Olivia --	
 * Leon --
