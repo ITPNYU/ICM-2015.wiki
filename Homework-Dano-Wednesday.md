@@ -19,6 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     * Source code (please cite your sources in the code comments)
 
 #### Final Presentations Dec 2
+You can reorder yourself.  Please also say if we need to go on a field trip for your project.
 
 * jason -- 
 * Jordan -- 
@@ -27,14 +28,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Eve -- 
 * Osama -- 
 * Corbin
-* Jess  -- 
-* Aaron - 
-* Satbir -
+* Aaron/Jesse D --
+* (BREAK)
 * gfunkasa -- 
+* Jess  -- 
+* Satbir -
 * Ian -- 
 * Ondina -- 
 * Renata -- 
-* Jesse D --
 * Jesse H -- 
 
 ```
