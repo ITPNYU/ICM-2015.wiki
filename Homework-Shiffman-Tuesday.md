@@ -23,7 +23,7 @@
 * Yuchi --
 * Carrie --	
 * Ying --
-* Don --	
+* Don -- [progess1](http://doyoki.com/project/icm/finalfin3/),[final](http://doyoki.com/project/icm/finalfin2/),[visual interpretation](http://doyoki.com/project/icm/finalfin/)	
 * Jen --
 * Skylar --
 * Nai-chen --	
