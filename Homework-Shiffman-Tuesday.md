@@ -11,15 +11,16 @@
 ### Schedule and links
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 50, please indicate below.
+* Chelsea
 * Hao --	
 * Olivia --	
 * Leon --
 * Angela -- [documentation] (http://www.angelaitp.com/2015/11/27/barkart/), [sketch] (http://angelaitp.com/PROJECTS/BarkArt%20Final/)	
 * Viniyata --
 * Chino --	
-* Yuchi --
 * Gal (ITP lobby) --	
 * BREAK
+* Yuchi --
 * Carrie --	
 * Ying --
 * Don --	
