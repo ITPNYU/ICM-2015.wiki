@@ -349,3 +349,29 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 ## Week 12
 * [Examples from Class] (http://www.walking-productions.com/icm_2015/week11/)
+
+## Final Project Documentation
+* Final project presentations are **Wedneday, December 2nd**. In class presentations will be approximately 7 minutes each, I will be strict about the time to keep everything fair.  We also need 10 minutes at the end to do course evaluations.
+* Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **Friday, December 18**.
+* It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
+    * Title
+    * Brief written description - Include some background; why you built it.
+    * Visual Documentation: sketch running online, images, video, etc.
+    * References: links to any related projects, code samples, etc.
+    * Source code (please cite any sources in the code comments)
+
+### Schedule and links
+* [Francesca](http://Link to Presentation) 
+* [Kevin](http://Link to Presentation)
+* [EunJee](http://Link to Presentation)
+* [Zach](http://Link to Presentation)
+* [Ravyn](http://Link to Presentation)
+* [Shir+Xiwei](http://Link to Presentation) 
+* [Juan Jose](http://Link to Presentation)
+* [Danielle] (http://Link to Presentation)
+* [Christina] (http://Link to Presentation)
+* [Leslie] (http://Link to Presentation)
+* [Rebecca] (http://Link to Presentation)
+* [Reema] (http://Link to Presentation)
+* [Wangshu] (http://Link to Presentation)
+* [Ian](http://Link to Presentation)
