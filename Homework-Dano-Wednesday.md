@@ -25,7 +25,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 * Jordan -- 
 * Marcela --
 * Yan --
-* Eve -- 
+* Eve -- http://itpblog.evejweinberg.com/tag/first_semester_final/
 * Osama -- 
 * Corbin
 * Aaron/Jesse D --
