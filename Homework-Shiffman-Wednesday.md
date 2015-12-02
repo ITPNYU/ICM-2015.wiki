@@ -24,7 +24,7 @@
 * Mathura --	
 * Paula --
 * KC --	
-* Cristina --
+* Cristina -- [sketch] (ccannella.com/puppylove)
 * Melanie --	
 * Sabrina --
 
