@@ -28,7 +28,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 * Eve -- http://itpblog.evejweinberg.com/tag/first_semester_final/
 * Osama -- 
 * Corbin
-* Aaron/Jesse D --
+* Aaron/Jesse D -- [documentation] (http://pancake.wtf/2015/12/02/icm-final-update-12115/)
 * (BREAK)
 * gfunkasa -- 
 * Jess  -- 
