@@ -18,7 +18,7 @@
 * Xiqiao --
 * Zoe --	
 * Serena --
-* Michelle --
+* Michelle -- [Documentation] (http://www.techaboom.com/theitpbrain/), [sketch] (http://www.techaboom.com/inQuery_project/)
 * BREAK	
 * Ruta --
 * Mathura --	
