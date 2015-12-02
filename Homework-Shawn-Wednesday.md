@@ -367,9 +367,10 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Kevin](http://Link to Presentation)
 * [EunJee](http://Link to Presentation)
 * [Zach](http://Link to Presentation)
+* [Juan Jose](http://Link to Presentation)
+* BREAK
 * [Leslie] (http://Link to Presentation)
 * [Shir+Xiwei](http://Link to Presentation) 
-* [Juan Jose](http://Link to Presentation)
 * [Christina] (http://Link to Presentation)
 * [Ravyn](http://Link to Presentation)
 * [Rebecca] (http://Link to Presentation)
