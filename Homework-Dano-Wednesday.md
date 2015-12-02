@@ -22,7 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 You can reorder yourself.  Please also say if we need to go on a field trip for your project.
 
 * jason -- 
-* Jordan -- 
+* Jordan -- [sketch] (http://jordanfrand.com/Rhyme_Tinted_World/)
 * Marcela --
 * Yan --
 * Eve -- http://itpblog.evejweinberg.com/tag/first_semester_final/
