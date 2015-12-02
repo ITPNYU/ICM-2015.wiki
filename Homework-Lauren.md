@@ -21,8 +21,8 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Melody + Perry
 * Jae Woo
 * **BREAK**
-* Franklin
 * Regina
+* Franklin
 * Katie
 * Esther
 * Yiting
