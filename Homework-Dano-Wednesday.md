@@ -23,7 +23,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 
 * jason -- 
 * Jordan -- [sketch] (http://jordanfrand.com/Rhyme_Tinted_World/)
-* Marcela --
+* Marcela -- [blog] (http://itp.marcelanowak.com/icm-final-project-sound-vision/)
 * Yan --
 * Eve -- http://itpblog.evejweinberg.com/tag/first_semester_final/
 * Osama -- 
