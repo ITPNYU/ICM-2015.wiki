@@ -7,10 +7,16 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' shared Dropbox folder. 
 
-###Final Project Documentation
+##Final Project Documentation
 
-Post a link to your final project documentation here by **Monday, December 14**.
+Post a link to your final project documentation here by **Monday, December 14**. It's up to you to figure out how to best document your project; here are some loose guidelines if you aren't sure what to include.  
+   - Title
+   - Brief written description
+   - Visual Documentation: sketch running online, images, video, etc.
+   - References: links to related projects, code samples, etc.
+   - Source code (please cite your sources in the code comments)
 
+### Post your documentation here:
    - Aaron:
    - Adi:
    - Andrew:
