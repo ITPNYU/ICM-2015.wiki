@@ -38,7 +38,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 * Renata -- 
 * Jesse H -- 
 
-```
+
 ## Final Project Proposals
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
   1. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
