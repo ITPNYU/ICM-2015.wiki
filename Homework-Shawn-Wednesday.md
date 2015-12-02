@@ -375,3 +375,4 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Reema] (http://Link to Presentation)
 * [Wangshu] (http://Link to Presentation)
 * [Ian](http://Link to Presentation)
+* [Danielle](http://Link to Presentation)
