@@ -361,6 +361,8 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
     * Source code (please cite any sources in the code comments)
 
 ### Schedule and links
+* [Danielle] (http://Link to Presentation)
+* [Ian](http://Link to Presentation)
 * [Francesca](http://Link to Presentation) 
 * [Kevin](http://Link to Presentation)
 * [EunJee](http://Link to Presentation)
@@ -368,11 +370,9 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Ravyn](http://Link to Presentation)
 * [Shir+Xiwei](http://Link to Presentation) 
 * [Juan Jose](http://Link to Presentation)
-* [Danielle] (http://Link to Presentation)
 * [Christina] (http://Link to Presentation)
 * [Leslie] (http://Link to Presentation)
 * [Rebecca] (http://Link to Presentation)
 * [Reema] (http://Link to Presentation)
 * [Wangshu] (http://Link to Presentation)
-* [Ian](http://Link to Presentation)
 
