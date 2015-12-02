@@ -34,7 +34,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 * Jess  -- 
 * Satbir -
 * Ian -- 
-* Ondina -- 
+* Ondina -- [sketch] (http://www.ondinafrate.com/icm/Fibonacci%20Galaxy/), [documentation] (http://ondinafrate.com/2015/12/02/fibonacci-galaxy/)
 * Renata -- 
 * Jesse H -- 
 
