@@ -7,6 +7,27 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Post your sketch online with FTP.  Put the URL to it below.
 4. Place a **copy** of your p5.js project folder in our class' shared Dropbox folder. 
 
+###Final Project Documentation
+
+Post a link to your final project documentation here by **Monday, December 14**.
+
+   - Aaron:
+   - Adi:
+   - Andrew:
+   - Anqi:
+   - Eric:
+   - Jasmine:
+   - Kasia:
+   - Lisa:
+   - Madeline:
+   - Naoki:
+   - Nicola:
+   - Nikita: 
+   - Nilomee: 
+   - Serena: 
+   - Sicong:
+   - Xinyao:
+
 ## Week 10
 
 ###Final Project Proposals
