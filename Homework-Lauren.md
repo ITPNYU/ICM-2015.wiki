@@ -14,7 +14,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 **Section 2 (12:10 pm to 2:40pm)**
 * name - [documentation](http://) - [project link](http://) 
 * Regina
-* Katie
+* Katie - [Project] (http://katietworks.com/AZA/)
 * Jamal
 * Kylin
 * Yuli
