@@ -46,7 +46,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Ella
 * Jed [Documentation] (http://www.jeddwatson.com/2015/12/03/icm-final-shakespearean-insult-generator/) - [
 Project](http://www.jeddwatson.com/Projects%20ICM/Final/insultGenerator/)
-* Jasmine [Documentation](http://www.itp.jasminesoltani.com/2015/12/03/f3ea-find-fix-finish-exploit-analyze/) - [Project](http://www.itp.jasminesoltani.com/ICM/F3EA_intro/)
+* Jasmine - [Documentation](http://www.itp.jasminesoltani.com/2015/12/03/f3ea-find-fix-finish-exploit-analyze/) - [Project](http://www.itp.jasminesoltani.com/ICM/F3EA_intro/)
 * Kris
 * Jenn
 * Sunnie
