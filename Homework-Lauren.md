@@ -32,6 +32,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 
 **Section 4 (3:20 pm to 5:50pm)**
 * name - [documentation](http://) - [project link](http://) 
+* Jamie C - [documentation](http://itp.jcharry.com/public-question-a-day-final-documentation/) - [project](http://questionaday.herokuapp.com)
 * Wipe
 * An
 * Daniel
@@ -39,10 +40,9 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Jared
 * Anne
 * Kendra
-* Ella
 * **Break**
+* Ella
 * Jed
-* Jamie C - [documentation](http://itp.jcharry.com/public-question-a-day-final-documentation/) - [project](http://questionaday.herokuapp.com)
 * David
 * Jasmine
 * Kris
