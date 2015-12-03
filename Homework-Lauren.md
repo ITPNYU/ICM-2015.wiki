@@ -13,15 +13,15 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 
 **Section 2 (12:10 pm to 2:40pm)**
 * name - [documentation](http://) - [project link](http://) 
+* Regina
 * Kylin
 * Yuli
 * Izzy
 * Alex
 * Nicole - [documentation](http://nicole.pizza/itp/2015/12/03/icm-final-true-love-tinder-robot-v1/)
 * Melody + Perry - [documentation](http://anyemelody.com/2015/12/03/icm-final-presentation/)
-* Jae Woo - [project link](http://www.jaewooha.com/soundofinvestment/)
 * **BREAK**
-* Regina
+* Jae Woo - [project link](http://www.jaewooha.com/soundofinvestment/)
 * Franklin - [documentation](http://www.fengyizhu.com/print-15f/)
 * Katie
 * Esther
