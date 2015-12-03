@@ -43,7 +43,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Kendra
 * **Break**
 * Ella
-* Jed
+* Jed [Documentation] (http://www.jeddwatson.com/2015/12/03/icm-final-shakespearean-insult-generator/)[project](http://www.jeddwatson.com/Projects%20ICM/Final/insultGenerator/)
 * David
 * Jasmine
 * Kris
