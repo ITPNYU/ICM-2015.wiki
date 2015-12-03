@@ -35,6 +35,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Jamie C - [documentation](http://itp.jcharry.com/public-question-a-day-final-documentation/) - [project](http://questionaday.herokuapp.com)
 * Anne - [documentation](http://annekgoodfriend.com/map-me-final-presentation/), [project](http://annekgoodfriend.com/icm/Map.me/)
 * David [Documentation] (http://www.davidlockard.net/computationalmedia/icm-final/), [project](http://www.davidlockard.net/projects/final/)
+* Jamie R [Documentation] (http://jamieruddyitp.com/?p=389), [project](http://jamieruddyitp.com/projects/ICM/alien/)
 * Wipe
 * An
 * Daniel
@@ -50,7 +51,7 @@ Project](http://www.jeddwatson.com/Projects%20ICM/Final/insultGenerator/)
 * Kris
 * Jenn
 * Sunnie
-* Jamie R
+
 
 
 ## Final Project User Testing (due 11/19)
