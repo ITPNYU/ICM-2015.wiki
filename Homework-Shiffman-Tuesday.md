@@ -23,7 +23,7 @@
 * Yuchi -- [doc] (http://www.yuchima.com/2015/11/30/icm-final-presentation/)
 * Carrie --	
 * Ying --
-* Don -- [FINAL](http://www.doyoki.com/2015/12/02/space-travelling/)  ,  [ICM WEEKLY WORKS](https://doohickyy.wordpress.com/category/intro2icm/) 
+* Don -- [FINAL DOC](http://www.doyoki.com/2015/12/02/space-travelling/)  ,  [ICM WEEKLY WORKS](https://doohickyy.wordpress.com/category/intro2icm/) 
 * Jen --
 * Skylar --
 * Nai-chen --	
