@@ -40,7 +40,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Daniel
 * Becca
 * Jared [project] (http://www.gemuse.org/WordsAmokGame6/)
-* Ella
+* Ella [Documentation](http://www.ella-dagan.com/cheeks-chin-eyes-nose-lips-and-the-rest-of-us/), [project] (http://www.ella-dagan.com/final%20icm%20n/)
 * **Break**
 * Wippy [project](http://www.neon-sense.com/projects/final/) Documentation to come
 * Kendra
