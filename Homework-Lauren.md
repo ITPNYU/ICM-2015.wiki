@@ -39,7 +39,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * An [Documentation] (http://www.xingjianan.com/2015/12/02/icm-final/)
 * Daniel
 * Becca
-* Jared
+* Jared [project] (http://www.gemuse.org/WordsAmokGame6/)
 * Ella
 * **Break**
 * Wippy [project](http://www.neon-sense.com/projects/final/) Documentation to come
