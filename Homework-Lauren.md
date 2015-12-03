@@ -36,13 +36,13 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Anne - [documentation](http://annekgoodfriend.com/map-me-final-presentation/), [project](http://annekgoodfriend.com/icm/Map.me/)
 * David [Documentation] (http://www.davidlockard.net/computationalmedia/icm-final/), [project](http://www.davidlockard.net/projects/final/)
 * Jamie R [Documentation] (http://jamieruddyitp.com/?p=389), [project](http://jamieruddyitp.com/projects/ICM/alien/)
-* Wipe
 * An
 * Daniel
 * Becca
 * Jared
 * Anne
 * **Break**
+* Wippy [project](http://www.neon-sense.com/projects/final/) Documentation to come
 * Kendra
 * Ella
 * Jed [Documentation] (http://www.jeddwatson.com/2015/12/03/icm-final-shakespearean-insult-generator/) - [
