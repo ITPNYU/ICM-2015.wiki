@@ -36,7 +36,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Anne - [documentation](http://annekgoodfriend.com/map-me-final-presentation/), [project](http://annekgoodfriend.com/icm/Map.me/)
 * David [Documentation] (http://www.davidlockard.net/computationalmedia/icm-final/), [project](http://www.davidlockard.net/projects/final/)
 * Jamie R [Documentation] (http://jamieruddyitp.com/?p=389), [project](http://jamieruddyitp.com/projects/ICM/alien/)
-* An
+* An [Documentation] (http://www.xingjianan.com/2015/12/02/icm-final/)
 * Daniel
 * Becca
 * Jared
