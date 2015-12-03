@@ -34,17 +34,18 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * name - [documentation](http://) - [project link](http://) 
 * Jamie C - [documentation](http://itp.jcharry.com/public-question-a-day-final-documentation/) - [project](http://questionaday.herokuapp.com)
 * Anne - [documentation](http://annekgoodfriend.com/map-me-final-presentation/), [project](http://annekgoodfriend.com/icm/Map.me/)
+* David [Documentation] (http://www.davidlockard.net/computationalmedia/icm-final/)[project](http://www.davidlockard.net/projects/final/)
 * Wipe
 * An
 * Daniel
 * Becca
 * Jared
 * Anne
-* Kendra
 * **Break**
+* Kendra
 * Ella
 * Jed [Documentation] (http://www.jeddwatson.com/2015/12/03/icm-final-shakespearean-insult-generator/) - [project](http://www.jeddwatson.com/Projects%20ICM/Final/insultGenerator/)
-* David
+
 * Jasmine
 * Kris
 * Jenn
