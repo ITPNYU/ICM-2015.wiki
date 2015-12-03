@@ -17,7 +17,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Yuli
 * Izzy
 * Alex
-* Nicole
+* Nicole - [documentation](http://nicole.pizza/itp/2015/12/03/icm-final-true-love-tinder-robot-v1/)
 * Melody + Perry
 * Jae Woo
 * **BREAK**
