@@ -15,18 +15,18 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * name - [documentation](http://) - [project link](http://) 
 * Regina
 * Katie
+* Jamal
 * Kylin
 * Yuli
 * Izzy
 * Alex
-* Nicole - [documentation](http://nicole.pizza/itp/2015/12/03/icm-final-true-love-tinder-robot-v1/)
 * **BREAK**
+* Nicole - [documentation](http://nicole.pizza/itp/2015/12/03/icm-final-true-love-tinder-robot-v1/)
 * Melody + Perry - [documentation](http://anyemelody.com/2015/12/03/icm-final-presentation/)
 * Jae Woo - [project link](http://www.jaewooha.com/soundofinvestment/)
 * Franklin - [documentation](http://www.fengyizhu.com/print-15f/)
 * Esther
 * Yiting - [video](https://vimeo.com/147690864)
-* Jamal
 * Quest
 
 
