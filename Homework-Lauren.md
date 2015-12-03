@@ -48,7 +48,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 Project](http://www.jeddwatson.com/Projects%20ICM/Final/insultGenerator/)
 * Jasmine - [Documentation](http://www.itp.jasminesoltani.com/2015/12/03/f3ea-find-fix-finish-exploit-analyze/) - [Project](http://www.itp.jasminesoltani.com/ICM/F3EA_intro/)
 * Kris
-* Jenn
+* Jenn - [Documentation](http://www.jennifertis.com/2015/12/03/icm-final-presentation/) - [Project](http://jennifertis.com/HoboFinal3/)
 * Sunnie
 
 
