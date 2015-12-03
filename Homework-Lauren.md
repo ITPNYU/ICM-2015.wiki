@@ -15,7 +15,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * name - [documentation](http://) - [project link](http://) 
 * Regina
 * Katie - [Project] (http://katietworks.com/AZA/)
-* Jamal - [documentation] (https://wordpress.com/post/jamalcombs.wordpress.com/742)
+* Jamal - [documentation] (https://jamalcombs.wordpress.com/2015/12/03/final-icm-project-line-emotions/)
 * Kylin
 * Yuli
 * Izzy
