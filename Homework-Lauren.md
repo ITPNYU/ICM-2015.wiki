@@ -25,7 +25,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Franklin
 * Katie
 * Esther
-* Yiting
+* Yiting - [video](https://vimeo.com/147690864)
 * Jamal
 * Quest
 
