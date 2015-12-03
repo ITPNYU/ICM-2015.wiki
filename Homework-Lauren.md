@@ -22,7 +22,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Jae Woo
 * **BREAK**
 * Regina
-* Franklin
+* Franklin - [documentation](http://www.fengyizhu.com/print-15f/)
 * Katie
 * Esther
 * Yiting - [video](https://vimeo.com/147690864)
