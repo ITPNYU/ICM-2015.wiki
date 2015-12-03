@@ -25,7 +25,7 @@
 * Paula --
 * KC --	
 * Cristina -- [sketch] (ccannella.com/puppylove)
-* Melanie --	
+* Melanie --  [doppelcam] (http://doppel.camera)	
 * Sabrina --
 
 ## Final Project User Testing
