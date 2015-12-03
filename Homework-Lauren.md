@@ -42,7 +42,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Ella
 * **Break**
 * Jed
-* Jamie C
+* Jamie C - [documentation](http://itp.jcharry.com/public-question-a-day-final-documentation/) - [project](http://questionaday.herokuapp.com)
 * David
 * Jasmine
 * Kris
