@@ -1,8 +1,8 @@
 ## Final Project (due 12/3)
 
 ### Documentation
-Please post your final project documentation to a web page (blog post is fine) and link next to your name below. It's up to you to figure out how to best document your project, but I suggest you include the following:
-* title
+Please post your final project documentation to a web page (blog post is fine) and link next to your name below. It's up to you to figure out how to best document your project, but it needs to include at minimum:
+
 * brief written description
 * visual documentation: sketch, images, video, etc.
 * references: links to related projects, code samples, etc.
