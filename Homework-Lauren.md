@@ -27,7 +27,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Franklin - [documentation](http://www.fengyizhu.com/print-15f/)
 * Esther- Presenting outside the room
 * Yiting - [video](https://vimeo.com/147690864)
-* Quest
+* Quest - [Project] (http://www.questkennelly.com/index.php/icm-2/)
 
 
 **Section 4 (3:20 pm to 5:50pm)**
