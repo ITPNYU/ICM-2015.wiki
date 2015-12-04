@@ -23,7 +23,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * **BREAK**
 * Nicole - [documentation](http://nicole.pizza/itp/2015/12/03/icm-final-true-love-tinder-robot-v1/)
 * Melody + Perry - [documentation](http://anyemelody.com/2015/12/03/icm-final-presentation/)
-* Jae Woo - [project link](http://www.jaewooha.com/soundofinvestment/)
+* Jae Woo - [project & documentation link](http://www.jaewooha.com/soundofinvestment/)
 * Franklin - [documentation](http://www.fengyizhu.com/print-15f/)
 * Esther- Presenting outside the room
 * Yiting - [video](https://vimeo.com/147690864)
