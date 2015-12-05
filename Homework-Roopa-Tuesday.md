@@ -24,7 +24,7 @@ Post a link to your final project documentation here by **Monday, December 14**.
    - Eric:
    - Jasmine:
    - Kasia:
-   - Lisa:
+   - Lisa: [http://lmj.io/icm-final-presentation-beats-exposed/](http://lmj.io/icm-final-presentation-beats-exposed/)
    - Madeline:
    - Naoki:
    - Nicola:
