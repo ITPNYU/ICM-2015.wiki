@@ -17,7 +17,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Katie - [Project] (http://katietworks.com/AZA/) & [Documentation](http://www.katietworks.com/icm-final)
 * Jamal - [documentation] (https://jamalcombs.wordpress.com/2015/12/03/final-icm-project-line-emotions/)
 * Kylin
-* Yuli
+* Yuli - [documentation] (http://caiyuli.com/nature-geometry-icm-final/)
 * Izzy
 * Alex
 * **BREAK**
