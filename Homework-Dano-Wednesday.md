@@ -31,7 +31,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 * Aaron/Jesse D -- [documentation] (http://pancake.wtf/2015/12/02/icm-final-update-12115/)
 * (BREAK)
 * gfunkasa -- 
-* Jess  -- 
+* Jess  -- [sketch] (http://itp.jscottdutcher.com/wiki_pack2/), [documentation] (http://itp.jscottdutcher.com/?p=135)
 * Satbir -- [sketch](http://www.ssmultani.com/ICM/final_colorphoto), [doc pt1] (http://www.ssmultani.com/2015/12/01/icm-final-project-pt1-the-end-of-mylight/), [doc pt2] (http://www.ssmultani.com/2015/12/01/icm-final-project-pt2-playtesting/), [doc pt3] (http://www.ssmultani.com/2015/12/01/icm-final-project-pt3-colorphotos-colormefunny/)
 * Ian -- 
 * Ondina -- [sketch] (http://www.ondinafrate.com/icm/Fibonacci%20Galaxy/), [documentation] (http://ondinafrate.com/2015/12/02/fibonacci-galaxy/)
