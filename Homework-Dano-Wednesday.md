@@ -32,7 +32,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 * (BREAK)
 * gfunkasa -- 
 * Jess  -- 
-* Satbir -
+* Satbir -- [documentation pt1-pt3] (http://www.ssmultani.com/2015/12/01/icm-final-project-pt1-the-end-of-mylight/ , http://www.ssmultani.com/2015/12/01/icm-final-project-pt2-playtesting/ , http://www.ssmultani.com/2015/12/01/icm-final-project-pt3-colorphotos-colormefunny/)
 * Ian -- 
 * Ondina -- [sketch] (http://www.ondinafrate.com/icm/Fibonacci%20Galaxy/), [documentation] (http://ondinafrate.com/2015/12/02/fibonacci-galaxy/)
 * Renata -- 
