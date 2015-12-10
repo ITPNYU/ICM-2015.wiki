@@ -26,7 +26,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Jae Woo - [project & documentation link](http://www.jaewooha.com/soundofinvestment/)
 * Franklin - [documentation](http://www.fengyizhu.com/print-15f/)
 * Esther- Presenting outside the room
-* Yiting - [video](https://vimeo.com/147690864)
+* Yiting - [documentation](http://www.yitingliu.com/icm/a-flash-in-the-pan/)
 * Quest - [Project] (http://www.questkennelly.com/index.php/icm-2/)
 
 
