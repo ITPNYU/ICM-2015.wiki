@@ -36,7 +36,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Anne - [documentation](http://annekgoodfriend.com/map-me-final-presentation/), [project](http://annekgoodfriend.com/icm/Map.me/)
 * David [project](http://www.davidlockard.net/projects/final/), doc coming soon
 * Jamie R [Documentation] (http://jamieruddyitp.com/?p=389), [project](http://jamieruddyitp.com/projects/ICM/alien/)
-* An [Documentation] (http://www.xingjianan.com/2015/12/02/icm-final/)
+* An [Documentation] (http://www.xingjianan.com/2015/12/07/pcom-final-fake-painter/)
 * Daniel [project] (http://languagerecreation.com/_Transformation_FinalProject/)
 * Becca [project] (http://rebecca-ricks.com/blog/Human%20rights%20in%20the%20Arab%20region%20-%20test%202/)
 * Jared [project] (http://www.gemuse.org/WordsAmokGame6/)
