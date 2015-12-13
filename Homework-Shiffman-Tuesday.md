@@ -24,7 +24,7 @@
 * Carrie --	
 * Ying --
 * Don -- [FINAL DOC](http://www.doyoki.com/2015/12/02/space-travelling/)  ,  [ICM WEEKLY WORKS](https://doohickyy.wordpress.com/category/intro2icm/) 
-* Jen --
+* Jen -- [documentation](http://www.jkitppit.com/2015/12/13/idf-meme-generator/)
 * Skylar --
 * Nai-chen --	
 * Yun --
