@@ -23,7 +23,7 @@ Post a link to your final project documentation here by **Monday, December 14**.
    - Anqi:
    - Eric:
    - Jasmine: [documentation](http://icm-with-jasmine.tumblr.com/post/135073019233/most-sampled-final-documentation)
-   - Kasia:
+   - Kasia: [documentation](https://kasiacodes.wordpress.com/2015/12/14/final-project-documentation/)
    - Lisa: [http://lmj.io/icm-final-presentation-beats-exposed/](http://lmj.io/icm-final-presentation-beats-exposed/)
    - Madeline:
    - Naoki:
