@@ -21,7 +21,7 @@ Post a link to your final project documentation here by **Monday, December 14**.
    - Adi:
    - Andrew:
    - Anqi:
-   - Eric:
+   - Eric: [documentation](https://ericfrenchmonge.wordpress.com/2015/12/14/crowd-powered-news-network-project-database/)
    - Jasmine: [documentation](http://icm-with-jasmine.tumblr.com/post/135073019233/most-sampled-final-documentation)
    - Kasia: [documentation](https://kasiacodes.wordpress.com/2015/12/14/final-project-documentation/)
    - Lisa: [http://lmj.io/icm-final-presentation-beats-exposed/](http://lmj.io/icm-final-presentation-beats-exposed/)
