@@ -18,7 +18,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Jamal - [documentation] (https://jamalcombs.wordpress.com/2015/12/03/final-icm-project-line-emotions/)
 * Kylin
 * Yuli - [documentation] (http://caiyuli.com/nature-geometry-icm-final/)
-* Izzy
+* Izzy - [documentation] (http://www.isabel-donlon.com/blob/2015/12/15/icm-final-project/)
 * Alex
 * **BREAK**
 * Nicole - [documentation](http://nicole.pizza/itp/2015/12/03/icm-final-true-love-tinder-robot-v1/)
