@@ -26,7 +26,7 @@ Post a link to your final project documentation here by **Monday, December 14**.
    - Kasia: [documentation](https://kasiacodes.wordpress.com/2015/12/14/final-project-documentation/)
    - Lisa: [http://lmj.io/icm-final-presentation-beats-exposed/](http://lmj.io/icm-final-presentation-beats-exposed/)
    - Madeline:
-   - Naoki:
+   - Naoki: [documentation](http://www.naokiishizuka.com/?p=198)
    - Nicola:
    - Nikita: 
    - Nilomee: 
