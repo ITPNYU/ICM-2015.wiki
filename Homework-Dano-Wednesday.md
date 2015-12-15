@@ -36,7 +36,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 * Ian -- 
 * Ondina -- [sketch] (http://www.ondinafrate.com/icm/Fibonacci%20Galaxy/), [documentation] (http://ondinafrate.com/2015/12/02/fibonacci-galaxy/)
 * Renata -- 
-* Jesse H -- 
+* Jesse H -- [Documentation] (http://11bsouth.com/?p=215)
 
 
 ## Final Project Proposals
