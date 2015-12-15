@@ -17,7 +17,7 @@ Post a link to your final project documentation here by **Monday, December 14**.
    - Source code (please cite your sources in the code comments)
 
 ### Post your documentation here:
-   - Aaron:
+   - Aaron:[documentation] (http://www.aaronparsekian.com/?p=273)
    - Adi:
    - Andrew:[documentation] (http://telichan.com/icm-final-project-documentation/) [sketches] (http://telichan.com/ftp/ATP_myoJS_ICMFinalProject.zip)
    - Anqi:
