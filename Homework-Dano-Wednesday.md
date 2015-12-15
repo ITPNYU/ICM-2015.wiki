@@ -30,7 +30,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 * Corbin
 * Aaron/Jesse D -- [aaron's documentation](http://www.aaronmontoyamoraga.com/?p=674) / [jesse's documentation] (http://pancake.wtf/2015/12/02/icm-final-update-12115/)
 * (BREAK)
-* gfunkasa -- 
+* gfunkasa -- (http://www.bringyourownlasers.com/2015/12/14/final/)
 * Jess  -- [sketch] (http://itp.jscottdutcher.com/wiki_pack2/), [documentation] (http://itp.jscottdutcher.com/?p=135)
 * Satbir -- [sketch](http://www.ssmultani.com/ICM/final_colorphoto), [doc pt1] (http://www.ssmultani.com/2015/12/01/icm-final-project-pt1-the-end-of-mylight/), [doc pt2] (http://www.ssmultani.com/2015/12/01/icm-final-project-pt2-playtesting/), [doc pt3] (http://www.ssmultani.com/2015/12/01/icm-final-project-pt3-colorphotos-colormefunny/)
 * Ian -- 
