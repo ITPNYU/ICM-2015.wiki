@@ -18,14 +18,14 @@ Post a link to your final project documentation here by **Monday, December 14**.
 
 ### Post your documentation here:
    - Aaron:
-   - Adi:[documentation] (http://www.madelinewelsh.com/2015/12/15/final-project-documentation/)
+   - Adi:
    - Andrew:[documentation] (http://telichan.com/icm-final-project-documentation/) [sketches] (http://telichan.com/ftp/ATP_myoJS_ICMFinalProject.zip)
    - Anqi:
    - Eric: [documentation](https://ericfrenchmonge.wordpress.com/2015/12/14/crowd-powered-news-network-project-database/)
    - Jasmine: [documentation](http://icm-with-jasmine.tumblr.com/post/135073019233/most-sampled-final-documentation)
    - Kasia: [documentation](https://kasiacodes.wordpress.com/2015/12/14/final-project-documentation/)
    - Lisa: [http://lmj.io/icm-final-presentation-beats-exposed/](http://lmj.io/icm-final-presentation-beats-exposed/)
-   - Madeline:
+   - Madeline: [documentation] (http://www.madelinewelsh.com/2015/12/15/final-project-documentation/)
    - Naoki: [documentation](http://www.naokiishizuka.com/?p=198)
    - Nicola:[documentation] (http://www.nicolacarpeggiani.com/?p=279)
    - Nikita: [documentation](http://www.nikitahuggins.com/2015/12/15/icm-pcomp-final-sing-song/)
