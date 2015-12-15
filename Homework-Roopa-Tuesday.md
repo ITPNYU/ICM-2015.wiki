@@ -31,7 +31,7 @@ Post a link to your final project documentation here by **Monday, December 14**.
    - Nikita: 
    - Nilomee: 
    - Serena: 
-   - Sicong:https://sicongchenblog.wordpress.com/2015/12/12/wonderland/
+   - Sicong:[documentation](https://sicongchenblog.wordpress.com/2015/12/12/wonderland/)
    - Xinyao:
 
 ## Week 10
