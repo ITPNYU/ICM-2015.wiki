@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Final Presentations Dec 2
 You can reorder yourself.  Please also say if we need to go on a field trip for your project.
 
-* jason -- (http://www.jasonbeck.info/2015/12/15/interactive-wall-interface-built-with-processing-and-kinect/)
+* jason -- [Documentation](http://www.jasonbeck.info/2015/12/15/interactive-wall-interface-built-with-processing-and-kinect/)
 * Jordan -- [sketch] (http://jordanfrand.com/Rhyme_Tinted_World/)
 * Marcela -- [blog] (http://itp.marcelanowak.com/icm-final-project-sound-vision/)
 * Yan --
