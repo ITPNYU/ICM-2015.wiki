@@ -18,7 +18,7 @@
 * Angela -- [documentation] (http://www.angelaitp.com/2015/11/27/barkart/), [sketch] (http://angelaitp.com/PROJECTS/BarkArt%20Final/)	
 * Viniyata --
 * Chino --	
-* Gal (ITP lobby) --	
+* Gal (ITP lobby) -- [SurveillAnts](http://www.gal-nissim.com/2015/12/09/surveillants/)	
 * BREAK
 * Yuchi -- [doc] (http://www.yuchima.com/2015/11/30/icm-final-presentation/)
 * Carrie --	
