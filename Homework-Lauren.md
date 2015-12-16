@@ -95,7 +95,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Peiyu Luo, Yue(Melody) Hu - [proposal](http://www.peiyu-luo.com/2015/11/12/brainless-alive-icm-final-concept/)
 * Katie Temrowski - [proposal](http://www.katietworks.com/icm-final-proposal/)
 * Isabel Donlon - proposal [proposal] (http://www.isabel-donlon.com/blob/2015/11/12/icm-final-project-proposal-idea-1/#more-270)
-* Yuli Cai - [proposal](http://caiyuli.com/icm-final-proposal/)
+* Yuli Cai - [proposal](http://itp.caiyuli.com/icm-final-proposal/)
 * Kylin Chen [proposal] (https://docs.google.com/presentation/d/1HY-zxJoZZUj3o3CGO3JblNci_9rz4fEoaPnd0Dbi_48/edit#slide=id.p)
 * Yiting Liu -[proposal](http://www.yitingliu.com/icm/final-project-proposal/)
 
@@ -221,7 +221,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Xuhui Xu - [sketch](http://www.alexxu1992.com/icm/assignments/8.%20Connect%20to%20the%20API/Connect%20the%20Data%20online/)
 * Fengyi Zhu - [sketch](http://\/www.fengyizhu.com/project/Wind/)
 * Katie Temrowski - [sketch 1](http://www.katietworks.com/ALPHABET%20PROJECT) [sketch 2](http://www.katietworks.com/Data) [documentation](http://www.katietworks.com/icm-data/)
-* Yuli Cai - [sketch](http://caiyuli.com/projects/icm/w7Data_windSimulation/) - [documentation](http://caiyuli.com/wind-simulation-icm-w7/)
+* Yuli Cai - [sketch](http://caiyuli.com/projects/icm/w7Data_windSimulation/) - [documentation](http://itp.caiyuli.com/wind-simulation-icm-w7/)
 * Peiyu Luo- [sketch](http://www.peiyu-luo.com/Projects/week8-3/)
 * Jae Woo HA - [sketch & documentation] (http://www.jaewooha.com/category/icm/)
 * Esther Hersh  - [sketch] (http://estherhershitp.com/obama_approval_rating/)
@@ -486,7 +486,7 @@ function draw() {
 * Nicole He - [documentation](http://nicole.pizza/itp/2015/09/13/icm-week-2-the-beach/), [sketch](http://nicole.pizza/itp/icm/week2-beach/)
 * Yiting Liu - [documentation](http://www.yitingliu.com/icm/icm-week2-homework/), [sketch](http://www.yitingliu.com/icm/week2_homework)
 * Regina Vetka - [documentation](http://www.blog.reginavetka.com/2015/09/14/animation-i/), [sketch](http://www.blog.reginavetka.com/projects/animation/) 
-* Yuli Cai - [documentation](http://caiyuli.com/2015/09/14/icm-2nd-week-living/), [sketch](http://caiyuli.com/caiyuli.com/projects/icm/w2_Living) 
+* Yuli Cai - [documentation](http://itp.caiyuli.com/icm-2nd-week-living/), [sketch](http://caiyuli.com/caiyuli.com/projects/icm/w2_Living) 
 * Perry Luo - [documentation](http://www.peiyu-luo.com/2015/09/16/icm-week2/), [sketch](http://www.peiyu-luo.com/Projects/week2HomeWork/ 
 * Fengyi Franklin Zhu - [documentation](http://www.fengyizhu.com/archives/277), [sketch](http://fengyizhu.com/project/ICM_A2_G/)
 * Katie Temrowski - [documentation](http://www.katietworks.com/icm-sketch-2-color-overload/), [sketch: Project Color Overload](http://www.katietworks.com/ICM_Color_Overload/) - lots of colors! beware haha!
