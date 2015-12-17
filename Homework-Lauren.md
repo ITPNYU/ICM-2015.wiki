@@ -25,7 +25,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Melody + Perry - [documentation](http://anyemelody.com/2015/12/03/icm-final-presentation/)
 * Jae Woo - [project & documentation link](http://www.jaewooha.com/soundofinvestment/)
 * Franklin - [documentation](http://www.fengyizhu.com/print-15f/)
-* Esther- Presenting outside the room
+* Esther- [documentation](http://www.estherhershitp.com/cray-cray/)
 * Yiting - [documentation](http://www.yitingliu.com/icm/a-flash-in-the-pan/)
 * Quest - [Project] (http://www.questkennelly.com/index.php/icm-2/)
 
