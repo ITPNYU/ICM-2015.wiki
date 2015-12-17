@@ -367,7 +367,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Kevin](http://Link to Presentation)
 * [EunJee](http://Link to Presentation)
 * Zach: [documentation] (http://zachcoble.com/itp/icm-final-documentation/), [code] (https://github.com/coblezc/icm-final)
-* [Juan Jose](http://Link to Presentation)
+* [Juan Jose][http://www.juanjoegusquiza.com/icm-final-project-2/]
 * BREAK: [documentation](https://www.youtube.com/watch?v=t2ZUaFsyBuU)
 * [Leslie] (http://Link to Presentation)
 * [Shir+Xiwei](http://Link to Presentation) 
@@ -376,4 +376,3 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Rebecca] (http://Link to Presentation)
 * [Reema] (http://Link to Presentation)
 * [Wangshu] (http://Link to Presentation)
-
