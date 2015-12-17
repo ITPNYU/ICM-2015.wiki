@@ -14,7 +14,7 @@
 * Chelsea
 * Hao --	
 * Olivia --	
-* Leon --
+* Leon -- [keyprints](http://itp.leoneckert.com/uncategorized/keyprints-icm-final/)
 * Angela -- [documentation] (http://www.angelaitp.com/2015/11/27/barkart/), [sketch] (http://angelaitp.com/PROJECTS/BarkArt%20Final/)	
 * Viniyata --
 * Chino --	
