@@ -16,7 +16,7 @@
 * Olivia --	
 * Leon -- [keyprints](http://itp.leoneckert.com/uncategorized/keyprints-icm-final/)
 * Angela -- [documentation] (http://www.angelaitp.com/2015/11/27/barkart/), [sketch] (http://angelaitp.com/PROJECTS/BarkArt%20Final/)	
-* Viniyata --
+* Viniyata -- [Documentation] (http://itp.viniyatapany.com/)
 * Chino --	
 * Gal (ITP lobby) -- [SurveillAnts](http://www.gal-nissim.com/2015/12/09/surveillants/)	
 * BREAK
