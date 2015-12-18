@@ -38,7 +38,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Jamie R [Documentation] (http://jamieruddyitp.com/?p=389), [project](http://jamieruddyitp.com/projects/ICM/alien/)
 * An [Documentation] (http://www.xingjianan.com/2015/12/07/pcom-final-fake-painter/)
 * Daniel [project] (http://languagerecreation.com/_Transformation_FinalProject/)
-* Becca [project] (http://rebecca-ricks.com/blog/Human%20rights%20in%20the%20Arab%20region%20-%20test%202/)
+* Becca [documentation] (http://rebecca-ricks.com/2015/12/18/internet-freedom-in-the-arab-world-an-interactive-map/),[project] (http://rebecca-ricks.com/blog/Human%20rights%20in%20the%20Arab%20region%20-%20test%202/)
 * Jared [project] (http://www.gemuse.org/WordsAmokGame6/)
 * Ella [Documentation](http://www.ella-dagan.com/cheeks-chin-eyes-nose-lips-and-the-rest-of-us/), [project] (http://www.ella-dagan.com/final%20icm%20n/)
 * **Break**
