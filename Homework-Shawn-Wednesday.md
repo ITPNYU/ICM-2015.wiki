@@ -370,8 +370,8 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Juan Jose][http://www.juanjoegusquiza.com/icm-final-project-2/]
 * BREAK: [documentation](https://www.youtube.com/watch?v=t2ZUaFsyBuU)
 * [Leslie][documentation](http://www.leslieruckman.com/surveillants/)
-* [Shir+Xiwei](http://Link to Presentation) 
-* [Shir](http://www.shirdaviditp.com/icm-week-14-final-project-presentation)
+* [Xiwei+Shir](http://Link to Presentation) 
+* [Shir+Xiwei](http://www.shirdaviditp.com/icm-week-14-final-project-presentation)
 * [Christina] (http://Link to Presentation)
 * [Ravyn](http://Link to Presentation)
 * [Rebecca] (http://Link to Presentation)
