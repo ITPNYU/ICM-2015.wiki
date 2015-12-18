@@ -374,5 +374,5 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Christina] (http://Link to Presentation)
 * [Ravyn](http://Link to Presentation)
 * [Rebecca] (http://Link to Presentation)
-* [Reema] [documentation] (http://www.reemachine.com/2015/12/18/icm-final-project-bare-minimum/)
+* Reema [documentation] (http://www.reemachine.com/2015/12/18/icm-final-project-bare-minimum/)
 * [Wangshu] (http://Link to Presentation)
