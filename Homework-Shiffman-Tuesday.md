@@ -26,7 +26,7 @@
 * Don -- [FINAL DOC](http://www.doyoki.com/2015/12/02/space-travelling/)  ,  [ICM WEEKLY WORKS](https://doohickyy.wordpress.com/category/intro2icm/) 
 * Jen -- [documentation](http://www.jkitppit.com/2015/12/13/idf-meme-generator/)
 * Skylar --
-* Nai-chen --	
+* Nai-chen --	[documentation](http://www.ync616.com/2015/12/18/icm-final-project-documentation/), [final project](http://ync616.com/presedentPractice1201/)
 * Yun --
 
 ## Final Project User Testing
