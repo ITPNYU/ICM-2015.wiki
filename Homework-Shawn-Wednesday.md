@@ -300,7 +300,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Ravyn Whitley** [documentation] (http://www.ravynwhitley.com/week-9-video-and-sound/), [sketch](http://www.ravynwhitley.com/week9hw/)
 * **Rebecca M Leopold**
 * **Reema Shah**
-* Shir David 
+* Shir David [documentation](http://www.shirdaviditp.com/icm-week-9-controlling-sound/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Piano_08/)
 * Wangshu Sun [documentation](http://www.sunwangshu.com/2015/10/27/week09-icm-capture-mirror/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week09/) -- Capture Mirror
 * Xiwei Huang [sketch1](http://xiweihuang.com/icm/hw/week8soundcubes/),[sketch2](http://xiweihuang.com/icm/hw/week8soundcubes version2/)
 * **Zach Coble** [documentation](http://zachcoble.com/itp/icm-week9-documentation/), [sketch](http://zachcoble.com/itp/icm-week9-sketch/)
