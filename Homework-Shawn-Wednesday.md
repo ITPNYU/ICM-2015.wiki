@@ -267,7 +267,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Leslie E Ruckman [documentation](), [sketch](http://leslieruckman.com/projects/ruckman_week7/)
 * **Ravyn L Whitley** [documentation](http://www.ravynwhitley.com/data/), [sketch](http://www.ravynwhitley.com/week8/)
 * Rebecca M Leopold [documentation](http://oldobjectsnewideas.com/data/), [sketch1] (http://oldobjectsnewideas.com/_icm/10232015_weather/), [sketch2](http://oldobjectsnewideas.com/_icm/10202015_redwingblack/)
-* Reema Shah [documentation] (http://www.reemachine.com/icm-week9), [sketch] (http://www.reemachine.com/shah_week9) <-- Work in progress!
+* Reema Shah 
 * **Shir David** [documentation](http://www.shirdaviditp.com/icm-week-7-working-with-data/), [sketch] (http://www.shirdaviditp.com/Projects/ICM/Shir_David_Week_07/Cities/)
 * **Wangshu Sun** [documentation](http://www.sunwangshu.com/2015/10/21/week-08-the-curiosity-rover/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week08/) -- the Curiosity Rover
 * **Xiwei Huang** [sketch] http://xiweihuang.com/icm/hw/week7data/
@@ -299,7 +299,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Leslie E Ruckman** [sketch] (http://leslieruckman.com/projects/ruckman_week8/)
 * **Ravyn Whitley** [documentation] (http://www.ravynwhitley.com/week-9-video-and-sound/), [sketch](http://www.ravynwhitley.com/week9hw/)
 * **Rebecca M Leopold**
-* **Reema Shah**
+* **Reema Shah** [documentation] (http://www.reemachine.com/icm-week9), [sketch] (http://www.reemachine.com/shah_week9) <-- Work in progress!
 * Shir David [documentation](http://www.shirdaviditp.com/icm-week-9-controlling-sound/), [sketch](http://www.shirdaviditp.com/Projects/ICM/Piano_08/)
 * Wangshu Sun [documentation](http://www.sunwangshu.com/2015/10/27/week09-icm-capture-mirror/), [sketch](http://sunwangshu.com/projects/fall-2015/icm/week09/) -- Capture Mirror
 * Xiwei Huang [sketch1](http://xiweihuang.com/icm/hw/week8soundcubes/),[sketch2](http://xiweihuang.com/icm/hw/week8soundcubes version2/)
