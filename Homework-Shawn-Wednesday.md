@@ -371,6 +371,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * BREAK: [documentation](https://www.youtube.com/watch?v=t2ZUaFsyBuU)
 * [Leslie][documentation](http://www.leslieruckman.com/surveillants/)
 * [Shir+Xiwei](http://Link to Presentation) 
+* [Shir](http://www.shirdaviditp.com/icm-week-14-final-project-presentation)
 * [Christina] (http://Link to Presentation)
 * [Ravyn](http://Link to Presentation)
 * [Rebecca] (http://Link to Presentation)
