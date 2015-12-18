@@ -12,7 +12,7 @@
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 15, please indicate below.
 * Soy -- [blog] (http://www.soyeonchung.net/2015/12/02/icm-final/)	
-* Dana --	
+* Dana -- [documentation] (http://www.blondishmoment.com/2015/12/16/icm-final/)	
 * Emmanuel --
 * Lindsey --	
 * Xiqiao --
