@@ -362,7 +362,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 ### Schedule and links
 * [Danielle] (http://Link to Presentation)
-* [Ian](http://Link to Presentation)
+* [Ian](http://www.iancgibson.com/military-issue-video-code-audio-sources/)
 * [Francesca](http://Link to Presentation) 
 * [Kevin](http://Link to Presentation)
 * [EunJee](http://Link to Presentation)
