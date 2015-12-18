@@ -13,7 +13,7 @@
 * If you are presenting outside of room 50, please indicate below.
 * Chelsea
 * Hao --	
-* Olivia --	
+* Olivia -- [documentation] http://www.cuevainteractive.com/make-it-grow-final-documentation/	
 * Leon -- [keyprints](http://itp.leoneckert.com/uncategorized/keyprints-icm-final/)
 * Angela -- [documentation] (http://www.angelaitp.com/2015/11/27/barkart/), [sketch] (http://angelaitp.com/PROJECTS/BarkArt%20Final/)	
 * Viniyata -- [Documentation] (http://itp.viniyatapany.com/)
