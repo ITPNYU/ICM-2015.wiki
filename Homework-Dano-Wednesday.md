@@ -24,7 +24,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 * jason -- [Documentation](http://www.jasonbeck.info/2015/12/15/interactive-wall-interface-built-with-processing-and-kinect/)
 * Jordan -- [sketch] (http://jordanfrand.com/Rhyme_Tinted_World/)
 * Marcela -- [blog] (http://itp.marcelanowak.com/icm-final-project-sound-vision/)
-* Yan --
+* Yan --[Documentation](http://www.yanzpro.com/?p=560)
 * Eve -- http://itpblog.evejweinberg.com/tag/first_semester_final/
 * Osama -- 
 * Corbin
