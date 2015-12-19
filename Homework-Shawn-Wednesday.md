@@ -364,7 +364,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * [Danielle] (http://Link to Presentation)
 * [Ian](http://iancgibson.com/military-issue-video-code-audio-sources/)
 * [Francesca](http://Link to Presentation) 
-* [Kevin](http://Link to Presentation)
+* [Kevin](http://www.itp.kevings.com/circle-jerk/)
 * [EunJee](http://Link to Presentation)
 * Zach: [documentation] (http://zachcoble.com/itp/icm-final-documentation/), [code] (https://github.com/coblezc/icm-final)
 * [Juan Jose][http://www.juanjoegusquiza.com/icm-final-project-2/]
