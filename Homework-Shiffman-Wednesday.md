@@ -21,7 +21,7 @@
 * Michelle -- [Documentation] (http://www.techaboom.com/theitpbrain/), [sketch] (http://www.techaboom.com/inQuery_project/)
 * BREAK	
 * Ruta -- [documentation] (http://www.itpruta.com/icm-final-project-documentation/), [sketch] (http://itpruta.com/ICM/1202%20FINAL_ICM/)
-* Mathura --	[sketch](http://mathuramg.com/CirclesMove)
+* Mathura --	[documentation] (http://mathuramg.com/itp/icm/2015/12/18/icm-11.html), [sketch](http://mathuramg.com/CirclesMove)
 * Paula --
 * KC --	
 * Cristina -- [sketch] (ccannella.com/puppylove)
