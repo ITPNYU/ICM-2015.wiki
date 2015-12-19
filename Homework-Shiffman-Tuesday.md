@@ -21,7 +21,7 @@
 * Gal (ITP lobby) -- [SurveillAnts](http://www.gal-nissim.com/2015/12/09/surveillants/)	
 * BREAK
 * Yuchi -- [doc] (http://www.yuchima.com/2015/11/30/icm-final-presentation/)
-* Carrie --	
+* Carrie --[doc] (http://www.carrie-yuezhang.com/2015/12/11/boom-cha-cha/)	
 * Ying --
 * Don -- [FINAL DOC](http://www.doyoki.com/2015/12/02/space-travelling/)  ,  [ICM WEEKLY WORKS](https://doohickyy.wordpress.com/category/intro2icm/) 
 * Jen -- [documentation](http://www.jkitppit.com/2015/12/13/idf-meme-generator/)
