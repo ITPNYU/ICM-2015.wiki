@@ -25,7 +25,7 @@ You can reorder yourself.  Please also say if we need to go on a field trip for 
 * Jordan -- [sketch] (http://jordanfrand.com/Rhyme_Tinted_World/)
 * Marcela -- [blog] (http://itp.marcelanowak.com/icm-final-project-sound-vision/)
 * Yan --[Documentation](http://www.yanzpro.com/?p=560)
-* Eve -- http://itpblog.evejweinberg.com/tag/first_semester_final/
+* Eve -- http://itpblog.evejweinberg.com/tag/first_semester_final/, microsite: http://superhero.evejweinberg.com/
 * Osama -- 
 * Corbin
 * Aaron/Jesse D -- [aaron's documentation](http://www.aaronmontoyamoraga.com/?p=674) / [jesse's documentation] (http://pancake.wtf/2015/12/02/icm-final-update-12115/)
