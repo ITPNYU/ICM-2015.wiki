@@ -25,9 +25,9 @@
 * Ying --
 * Don -- [FINAL DOC](http://www.doyoki.com/2015/12/02/space-travelling/)  ,  [ICM WEEKLY WORKS](https://doohickyy.wordpress.com/category/intro2icm/) 
 * Jen -- [documentation](http://www.jkitppit.com/2015/12/13/idf-meme-generator/)
-* Skylar -- [doc](http://www.portfolio.yunllii.com/2015/12/21/group-chat-history-visualization/)
+* Skylar -- 
 * Nai-chen --	[documentation](http://www.ync616.com/2015/12/18/icm-final-project-documentation/), [final project](http://ync616.com/presedentPractice1201/)
-* Yun --
+* Yun -- [doc](http://www.yunllii.com/2015/12/23/icm-final-group-chat-history-visualization/)
 
 ## Final Project User Testing
 The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do two rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes.   We'll rotate so that all "testers" will try each project and provide feedback.
