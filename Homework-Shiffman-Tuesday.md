@@ -12,7 +12,7 @@
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 50, please indicate below.
 * Chelsea
-* Hao --	
+* Hao -- [documentation] (http://www.haodoyouturnthison.com/2015/12/icm_final-interactive-music-experience/)	
 * Olivia -- [documentation] (http://www.cuevainteractive.com/make-it-grow-final-documentation/) [video] (http://www.cuevainteractive.com/wp-content/uploads/2015/12/final_make_it_grow.mov)	
 * Leon -- [keyprints](http://itp.leoneckert.com/uncategorized/keyprints-icm-final/)
 * Angela -- [documentation] (http://www.angelaitp.com/2015/11/27/barkart/), [sketch] (http://angelaitp.com/PROJECTS/BarkArt%20Final/)	
