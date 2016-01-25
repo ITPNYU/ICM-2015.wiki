@@ -16,7 +16,7 @@
 * Emmanuel --
 * Lindsey -- [sketch] (http://www.itp.lindseyfrances.com/TheFort/ReactiveRoom_121715/), [blog] (http://www.itp.lindseyfrances.com/2015/12/19/the-fort/)	
 * Xiqiao -- 
-* Zoe --	
+* Zoe -- [documentation](http://www.zoebachman.net/itp/?p=360)	
 * Serena --
 * Michelle -- [Documentation] (http://www.techaboom.com/theitpbrain/), [sketch] (http://www.techaboom.com/inQuery_project/)
 * BREAK	
