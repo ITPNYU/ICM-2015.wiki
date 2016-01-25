@@ -24,7 +24,7 @@
 * Mathura --	[documentation] (http://mathuramg.com/itp/icm/2015/12/18/icm-11.html), [sketch](http://mathuramg.com/CirclesMove)
 * Paula --
 * KC --	
-* Cristina -- [sketch] (ccannella.com/puppylove)
+* Cristina -- [sketch](ccannella.com/puppylove), [documentation](http://www.ccannella.com/2015/12/11/icm-petmatch-final-project/)
 * Melanie --  [doppelcam] (http://doppel.camera)	
 * Sabrina --
 
