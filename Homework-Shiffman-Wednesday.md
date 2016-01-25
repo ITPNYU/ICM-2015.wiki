@@ -13,7 +13,7 @@
 * If you are presenting outside of room 15, please indicate below.
 * Soy -- [blog] (http://www.soyeonchung.net/2015/12/02/icm-final/)	
 * Dana -- [documentation] (http://www.blondishmoment.com/2015/12/16/icm-final/), [sketch] (http://www.blondishmoment.com/icm/blk%20market%20vending/)
-* Emmanuel --
+* Emmanuel -- [documentation](http://www.emmanuelklein.com/?p=225)
 * Lindsey -- [sketch] (http://www.itp.lindseyfrances.com/TheFort/ReactiveRoom_121715/), [blog] (http://www.itp.lindseyfrances.com/2015/12/19/the-fort/)	
 * Xiqiao -- 
 * Zoe -- [documentation](http://www.zoebachman.net/itp/?p=360)	
