@@ -23,7 +23,7 @@
 * Ruta -- [documentation] (http://www.itpruta.com/icm-final-project-documentation/), [sketch] (http://itpruta.com/ICM/1202%20FINAL_ICM/)
 * Mathura --	[documentation] (http://mathuramg.com/itp/icm/2015/12/18/icm-11.html), [sketch](http://mathuramg.com/CirclesMove)
 * Paula --
-* KC --	
+* KC --	[documentation](http://kclathrop.com/winter-show-2015-post-reflection/)
 * Cristina -- [sketch](ccannella.com/puppylove), [documentation](http://www.ccannella.com/2015/12/11/icm-petmatch-final-project/)
 * Melanie --  [doppelcam] (http://doppel.camera)	
 * Sabrina --
