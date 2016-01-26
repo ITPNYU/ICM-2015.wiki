@@ -25,8 +25,8 @@
 * Paula --
 * KC --	[documentation](http://kclathrop.com/winter-show-2015-post-reflection/)
 * Cristina -- [sketch](ccannella.com/puppylove), [documentation](http://www.ccannella.com/2015/12/11/icm-petmatch-final-project/)
-* Melanie --  [doppelcam] (http://doppel.camera)	
-* Sabrina --
+* Melanie --  [doppelcam](http://doppel.camera)	
+* Sabrina -- [documentation](http://sabrinaaa.com/2015/12/16/in-bud-final/)
 
 ## Final Project User Testing
 The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do two rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes.   We'll rotate so that all "testers" will try each project and provide feedback.
