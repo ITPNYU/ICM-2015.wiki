@@ -11,7 +11,7 @@
 ### Schedule and links
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 50, please indicate below.
-* Chelsea
+* Chelsea -- [documentation](http://www.chelseapfohl.nyc/2015/12/09/secret-life-of-plants-singing-plant/)
 * Hao -- [documentation] (http://www.haodoyouturnthison.com/2015/12/icm_final-interactive-music-experience/)	
 * Olivia -- [documentation] (http://www.cuevainteractive.com/make-it-grow-final-documentation/) [video] (http://www.cuevainteractive.com/wp-content/uploads/2015/12/final_make_it_grow.mov)	
 * Leon -- [keyprints](http://itp.leoneckert.com/uncategorized/keyprints-icm-final/)
