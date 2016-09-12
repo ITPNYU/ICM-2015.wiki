@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Christina Choi -- [documentation] (http://www.itp.christinabc.com/class/icm), [sketch] (http://itp.christinabc.com/projects/goldengate/)
 * Danielle Butler -- [DanielleIsadora.com, ](http://www.danielleisadora.com/)[Creature](http://www.danielleisadora.com/creature2/)
 * Reema Shah -- [documentation] (http://www.reemachine.com/?p=38), [sketch] (http://www.reemachine.com/shah_week1/)
-* Regina Cantu -- [documentation] (), [sketch] (https://alpha.editor.p5js.org/projects/BkSvii7h)
+* Regina Cantu -- [documentation] (), [some colorful shapes standing on each other] (https://alpha.editor.p5js.org/projects/BkSvii7h) -- This is the weirdest environment!
 
 ## Week 2
 1. Create a sketch that includes (all of these):
