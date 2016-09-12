@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a way to change position of an object to a new place like Null object in AE? - Shir
 * What systems can I use to better to understand the outcomes of my curves and more efficiently place objects in relationship to one another? -Danielle
 * How can programatically repeat shapes across a line or curve? - Leslie
+* How can you loop a color change that is visible without using key down or mouse down, make it automatic (if?) - Regina
 
 ### Add Your Homework
 * Shawn Van Every -- [documentation](http://www.walking-productions.com/notslop/), [sketch](http://www.walking-productions.com/icm_2015/week1/) -- Isn't it beautiful?
@@ -46,6 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Christina Choi -- [documentation] (http://www.itp.christinabc.com/class/icm), [sketch] (http://itp.christinabc.com/projects/goldengate/)
 * Danielle Butler -- [DanielleIsadora.com, ](http://www.danielleisadora.com/)[Creature](http://www.danielleisadora.com/creature2/)
 * Reema Shah -- [documentation] (http://www.reemachine.com/?p=38), [sketch] (http://www.reemachine.com/shah_week1/)
+* Regina Cantu -- [documentation] (), [sketch] (https://alpha.editor.p5js.org/projects/BkSvii7h)
 
 ## Week 2
 1. Create a sketch that includes (all of these):
